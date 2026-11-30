@@ -2,35 +2,35 @@
 
 This report describes the final playlist after curation and after the second full published-URL recheck.
 
-Rows: 281
-Unique channel names: 240
-Unique URLs: 281
-Failed unique URLs after slow retry: 65
-Slow retry attempted unique URLs: 67
-Slow retry recovered unique URLs: 2
-Refilled rows from checked candidate pool: 43
-Unresolved refill rows: 68
+Rows: 263
+Unique channel names: 225
+Unique URLs: 263
+Failed unique URLs after slow retry: 120
+Slow retry attempted unique URLs: 127
+Slow retry recovered unique URLs: 7
+Refilled rows from checked candidate pool: 14
+Unresolved refill rows: 125
 Core live-progress check required: True
 Broadcast live-progress check required: True
 Live-progress groups: 卫视频道, 地方频道, 央视频道
-Final recheck elapsed: 477.9s
+Final recheck elapsed: 776.8s
 Source map available: True
 Stability tracked URLs after pending observation: 489
-Pending stability OK/fail updates: 281/68
+Pending stability OK/fail updates: 263/125
 Strict quality filter dropped rows before recheck: 0
 Channel limit trimmed rows before recheck: 0
 Group limit trimmed rows before recheck: 0
-Family compact playlist: 275 rows / 240 names / 275 URLs
+Family compact playlist: 258 rows / 225 names / 258 URLs
 
 ## Groups
 
 | Group | Rows |
 |---|---:|
-| 央视频道 | 27 |
-| 卫视频道 | 29 |
-| 地方频道 | 133 |
-| 影视剧场 | 64 |
-| 少儿动漫 | 1 |
+| 央视频道 | 29 |
+| 卫视频道 | 28 |
+| 地方频道 | 111 |
+| 影视剧场 | 66 |
+| 少儿动漫 | 2 |
 | 体育纪实 | 18 |
 | 综合娱乐 | 9 |
 
@@ -38,17 +38,17 @@ Family compact playlist: 275 rows / 240 names / 275 URLs
 
 - TXT files: ku9-family.txt, live-family.txt
 - M3U file: family.m3u
-- Rows: 275
-- Unique names: 240
-- Unique URLs: 275
+- Rows: 258
+- Unique names: 225
+- Unique URLs: 258
 
 | Group | Rows |
 |---|---:|
-| 央视频道 | 27 |
-| 卫视频道 | 29 |
-| 地方频道 | 130 |
-| 影视剧场 | 63 |
-| 少儿动漫 | 1 |
+| 央视频道 | 29 |
+| 卫视频道 | 28 |
+| 地方频道 | 109 |
+| 影视剧场 | 65 |
+| 少儿动漫 | 2 |
 | 体育纪实 | 16 |
 | 综合娱乐 | 9 |
 
@@ -56,7 +56,7 @@ Family compact playlist: 275 rows / 240 names / 275 URLs
 
 | Source | Rows |
 |---|---:|
-| zbds_iptv4_txt | 244 |
+| zbds_iptv4_txt | 226 |
 | oktv_comprehensive_php | 19 |
 | iptv_org_cn | 11 |
 | free_tv_world | 7 |
@@ -67,21 +67,21 @@ Family compact playlist: 275 rows / 240 names / 275 URLs
 - iptv_org_cn: 11
 - oktv_comprehensive_php: 9
 - free_tv_world: 6
-- zbds_iptv4_txt: 1
+- zbds_iptv4_txt: 3
 
 ### 卫视频道
-- zbds_iptv4_txt: 19
+- zbds_iptv4_txt: 18
 - oktv_comprehensive_php: 10
 
 ### 地方频道
-- zbds_iptv4_txt: 132
+- zbds_iptv4_txt: 110
 - free_tv_world: 1
 
 ### 影视剧场
-- zbds_iptv4_txt: 64
+- zbds_iptv4_txt: 66
 
 ### 少儿动漫
-- zbds_iptv4_txt: 1
+- zbds_iptv4_txt: 2
 
 ### 体育纪实
 - zbds_iptv4_txt: 18
@@ -95,6 +95,7 @@ Family compact playlist: 275 rows / 240 names / 275 URLs
 - 央视频道 / CCTV-1 / oktv_comprehensive_php / http://173.208.212.130:8181/720p/cctv1.m3u8
 - 央视频道 / CCTV-2 / iptv_org_cn / http://74.91.26.218:82/live/cctv2hd.m3u8
 - 央视频道 / CCTV-2 / oktv_comprehensive_php / http://173.208.212.130:8181/720p/cctv2.m3u8
+- 央视频道 / CCTV-3 / zbds_iptv4_txt / http://gmxw.7766.org:808/hls/91/index.m3u8
 - 央视频道 / CCTV-3 / iptv_org_cn / http://74.91.26.218:82/live/cctv3hd.m3u8
 - 央视频道 / CCTV-3 / oktv_comprehensive_php / http://173.208.212.130:8181/720p/cctv3.m3u8
 - 央视频道 / CCTV-4中文国际（亚） / free_tv_world / http://74.91.26.218:82/live/cctv4hd.m3u8
@@ -105,6 +106,7 @@ Family compact playlist: 275 rows / 240 names / 275 URLs
 - 央视频道 / CCTV-8 / zbds_iptv4_txt / http://gmxw.7766.org:808/hls/96/index.m3u8
 - 央视频道 / CCTV-8 / iptv_org_cn / http://74.91.26.218:82/live/cctv8hd.m3u8
 - 央视频道 / CCTV-8 / oktv_comprehensive_php / http://173.208.212.130:8181/720p/cctv8.m3u8
+- 央视频道 / CCTV-8 / zbds_iptv4_txt / http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 - 央视频道 / CCTV-9 / free_tv_world / http://74.91.26.218:82/live/cctv9hd.m3u8
 - 央视频道 / CCTV-9 / iptv_org_cn / https://xykt-fix.github.io/Y77.m3u8
 - 央视频道 / CCTV-10 / iptv_org_cn / http://74.91.26.218:82/live/cctv10hd.m3u8
@@ -135,7 +137,6 @@ Family compact playlist: 275 rows / 240 names / 275 URLs
 - 卫视频道 / 人间卫视 / zbds_iptv4_txt / https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
 - 卫视频道 / 内蒙古卫视 / zbds_iptv4_txt / http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 - 卫视频道 / 吉林卫视 / zbds_iptv4_txt / http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-- 卫视频道 / 天津卫视 / zbds_iptv4_txt / http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 - 卫视频道 / 天津卫视 / oktv_comprehensive_php / http://173.208.212.130:8181/720p/tjws.m3u8
 - 卫视频道 / 安多卫视 / zbds_iptv4_txt / https://liveout.xntv.tv/a65jur/96iln2.m3u8
 - 卫视频道 / 安徽卫视 / zbds_iptv4_txt / http://gmxw.7766.org:808/hls/40/index.m3u8
@@ -152,7 +153,6 @@ Family compact playlist: 275 rows / 240 names / 275 URLs
 - 地方频道 / 万荣综合 / zbds_iptv4_txt / http://60.222.246.220:19433/hls1.m3u8
 - 地方频道 / 上虞文化影院 / zbds_iptv4_txt / http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 - 地方频道 / 上虞新商都 / zbds_iptv4_txt / http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
-- 地方频道 / 上虞新闻综合 / zbds_iptv4_txt / http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
 - 地方频道 / 东莞新闻综合 / zbds_iptv4_txt / https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 - 地方频道 / 乐至综合 / zbds_iptv4_txt / http://175.155.106.72:89/live1/live1.m3u8?zsicd
 - 地方频道 / 九台综合 / zbds_iptv4_txt / http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
@@ -174,10 +174,10 @@ Family compact playlist: 275 rows / 240 names / 275 URLs
 
 ## Playback and backup evidence
 
-- Single-line channels: 205
-- Channels with distinct-host backups: 17
-- Line-count distribution: {'1': 205, '2': 29, '3': 6}
-- Media measurement types: {'partial_segment_estimate': 129, 'complete_segment': 69, 'unmeasured': 83}
+- Single-line channels: 194
+- Channels with distinct-host backups: 16
+- Line-count distribution: {'1': 194, '2': 25, '3': 5, '4': 1}
+- Media measurement types: {'partial_segment_estimate': 132, 'complete_segment': 43, 'unmeasured': 88}
 - Selection mode: availability. Availability mode keeps all verified URLs and ignores runner/local speed; configured source/history preference and independent hosts determine order.
 - Temporary local priority: {'active': False, 'observed_urls': 0, 'published_urls_covered': 0, 'generated_at_utc': '2026-10-29T08:16:23.521454+00:00', 'expires_at_utc': '2026-10-31T08:16:23.521454Z', 'scope': 'current local computer; not television', 'stale_reason': 'expires_at_utc reached'}
 - Partial-segment estimates are not full-segment or prolonged TV playback tests. Failed lines are never retained as backups.
