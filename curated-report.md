@@ -2,8 +2,8 @@
 
 This report is generated immediately after curation and before the final published URL recheck. See `final-publish-report.md` for the TV-facing result after recheck.
 
-Pre-recheck candidate lines: 352
-Published channel names: 281
+Pre-recheck candidate lines: 365
+Published channel names: 292
 Stability history URLs loaded: 489
 Home priority URLs loaded: ok=0, failed=0, enabled=False
 
@@ -23,9 +23,9 @@ Home priority URLs loaded: ok=0, failed=0, enabled=False
 - none
 
 ## Groups
-- 央视频道: 28
-- 卫视频道: 26
-- 地方频道: 185
+- 央视频道: 34
+- 卫视频道: 27
+- 地方频道: 191
 - 影视剧场: 66
 - 少儿动漫: 1
 - 体育纪实: 18
@@ -36,25 +36,25 @@ Home priority URLs loaded: ok=0, failed=0, enabled=False
 
 | Source | Lines |
 |---|---:|
-| zbds_iptv4_txt | 315 |
-| oktv_comprehensive_php | 21 |
+| zbds_iptv4_txt | 320 |
+| oktv_comprehensive_php | 29 |
 | iptv_org_cn | 10 |
 | free_tv_world | 6 |
 
 ## Top sources per group
 
 ### 央视频道
-- oktv_comprehensive_php: 11
+- oktv_comprehensive_php: 17
 - iptv_org_cn: 10
 - free_tv_world: 6
 - zbds_iptv4_txt: 1
 
 ### 卫视频道
-- zbds_iptv4_txt: 16
-- oktv_comprehensive_php: 10
+- zbds_iptv4_txt: 15
+- oktv_comprehensive_php: 12
 
 ### 地方频道
-- zbds_iptv4_txt: 185
+- zbds_iptv4_txt: 191
 
 ### 影视剧场
 - zbds_iptv4_txt: 66

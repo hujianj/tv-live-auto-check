@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03 10:16:32",
-  "generated_utc": "2026-12-03T10:16:32Z",
-  "generated_beijing": "2026-12-03 18:16:32 Asia/Shanghai",
+  "generated": "2026-12-04 10:16:31",
+  "generated_utc": "2026-12-04T10:16:31Z",
+  "generated_beijing": "2026-12-04 18:16:31 Asia/Shanghai",
   "source_config_sha256": "d7df04e0cbbeee155fb35dcd96b7691823858da8b0f6461a3216a8da5893b352",
   "sources_configured_total": 43,
   "sources_enabled_total": 34,
@@ -11,7 +11,7 @@
   "sources_fetched_ok": 32,
   "sources_contributing": 28,
   "sources_contributing_semantics": "legacy: fetched and parsed rows before permission/scope filtering; not media-eligible or finally published sources",
-  "upstream_fetch_bytes": 6654948,
+  "upstream_fetch_bytes": 6631034,
   "resource_budgets": {
     "max_candidates_per_source": 50000,
     "max_total_candidates": 250000,
@@ -22,18 +22,18 @@
   },
   "probe_scheduling": {
     "strategy": "host_aware_bounded_futures",
-    "initial_host_count": 113,
+    "initial_host_count": 117,
     "workers": 192,
     "workers_per_host": 8
   },
-  "parsed_candidates": 31661,
-  "eligible_candidates": 894,
-  "policy_excluded_candidates": 30767,
+  "parsed_candidates": 31587,
+  "eligible_candidates": 893,
+  "policy_excluded_candidates": 30694,
   "policy_exclusions": {
-    "source permission pending or restricted": 17684,
+    "source permission pending or restricted": 17589,
     "foreign_or_non_chinese_channel": 144,
     "chinese_channel_identity_unconfirmed": 372,
-    "foreign_channel_origin": 12400,
+    "foreign_channel_origin": 12422,
     "cgtn_url": 1,
     "latin_noise_name": 9,
     "outside user-requested exact public URL selection": 157
@@ -51,8 +51,8 @@
   "checked_candidates": 516,
   "broad_media_probe_checked": 516,
   "broad_checked_all_unique": true,
-  "strict_video_checked_unique": 385,
-  "strict_progress_checked_unique": 272,
+  "strict_video_checked_unique": 391,
+  "strict_progress_checked_unique": 278,
   "checked_all_unique": true,
   "first_pass_validation": {
     "require_video_track": false,
@@ -60,21 +60,21 @@
     "hls_segment_checks": 2,
     "core_hls_segment_checks": 3
   },
-  "playable_channel_names": 291,
-  "playable_unique_urls": 365,
-  "playable_name_url_lines": 380,
-  "playable_urls_found": 380,
-  "all_playable_lines": 380,
-  "pre_curated_published_lines": 380,
-  "primary_published_lines": 271,
+  "playable_channel_names": 301,
+  "playable_unique_urls": 378,
+  "playable_name_url_lines": 393,
+  "playable_urls_found": 393,
+  "all_playable_lines": 393,
+  "pre_curated_published_lines": 393,
+  "primary_published_lines": 285,
   "full_catalog": true,
   "limits_applied_after_strict_recheck": false,
-  "pre_recheck_curated_lines": 352,
-  "pre_recheck_curated_channel_names": 281,
+  "pre_recheck_curated_lines": 365,
+  "pre_recheck_curated_channel_names": 292,
   "pre_recheck_curated_groups": {
-    "央视频道": 28,
-    "卫视频道": 26,
-    "地方频道": 185,
+    "央视频道": 34,
+    "卫视频道": 27,
+    "地方频道": 191,
     "影视剧场": 66,
     "少儿动漫": 1,
     "体育纪实": 18,
@@ -83,14 +83,14 @@
   },
   "pre_recheck_curated_sources": {
     "iptv_org_cn": 10,
-    "oktv_comprehensive_php": 21,
+    "oktv_comprehensive_php": 29,
     "free_tv_world": 6,
-    "zbds_iptv4_txt": 315
+    "zbds_iptv4_txt": 320
   },
   "pre_recheck_per_group_unique_names": {
-    "央视频道": 17,
-    "卫视频道": 16,
-    "地方频道": 138,
+    "央视频道": 19,
+    "卫视频道": 20,
+    "地方频道": 143,
     "影视剧场": 65,
     "少儿动漫": 1,
     "体育纪实": 16,
@@ -108,7 +108,7 @@
     "active": false,
     "fresh": false,
     "stale_reason": "expires_at_utc reached",
-    "age_hours": 842.003,
+    "age_hours": 866.002,
     "max_age_hours": 48,
     "generated_at_utc": "2026-10-29T08:16:23.521454+00:00",
     "expires_at_utc": "2026-10-31T08:16:23.521454Z",
@@ -132,16 +132,16 @@
       "地方频道",
       "央视频道"
     ],
-    "previous_rows_eligible": 191,
-    "added_to_candidate_pool": 33,
+    "previous_rows_eligible": 189,
+    "added_to_candidate_pool": 26,
     "requires_current_media_recheck": true
   },
-  "curated_published_lines": 271,
-  "curated_channel_names": 230,
+  "curated_published_lines": 285,
+  "curated_channel_names": 239,
   "curated_groups": {
-    "央视频道": 28,
-    "卫视频道": 25,
-    "地方频道": 123,
+    "央视频道": 33,
+    "卫视频道": 29,
+    "地方频道": 128,
     "影视剧场": 66,
     "少儿动漫": 1,
     "体育纪实": 18,
@@ -150,14 +150,14 @@
   },
   "curated_sources": {
     "iptv_org_cn": 10,
-    "oktv_comprehensive_php": 20,
-    "zbds_iptv4_txt": 234,
-    "free_tv_world": 7
+    "oktv_comprehensive_php": 29,
+    "free_tv_world": 7,
+    "zbds_iptv4_txt": 239
   },
   "per_group_unique_names": {
-    "央视频道": 17,
-    "卫视频道": 17,
-    "地方频道": 104,
+    "央视频道": 19,
+    "卫视频道": 21,
+    "地方频道": 107,
     "影视剧场": 65,
     "少儿动漫": 1,
     "体育纪实": 16,
@@ -210,17 +210,16 @@
     }
   },
   "final_primary_file": "live-curated.txt",
-  "final_primary_published_lines": 271,
+  "final_primary_published_lines": 285,
   "publication_policy": "available_channels",
   "curated_group_sources": {
     "央视频道|iptv_org_cn": 10,
-    "央视频道|oktv_comprehensive_php": 10,
-    "央视频道|zbds_iptv4_txt": 2,
+    "央视频道|oktv_comprehensive_php": 17,
     "央视频道|free_tv_world": 6,
-    "卫视频道|oktv_comprehensive_php": 10,
-    "卫视频道|zbds_iptv4_txt": 15,
+    "卫视频道|oktv_comprehensive_php": 12,
+    "卫视频道|zbds_iptv4_txt": 17,
     "地方频道|free_tv_world": 1,
-    "地方频道|zbds_iptv4_txt": 122,
+    "地方频道|zbds_iptv4_txt": 127,
     "影视剧场|zbds_iptv4_txt": 66,
     "少儿动漫|zbds_iptv4_txt": 1,
     "体育纪实|zbds_iptv4_txt": 18,
@@ -236,13 +235,13 @@
       "live-family.txt"
     ],
     "m3u_file": "family.m3u",
-    "lines": 264,
-    "unique_names": 230,
-    "unique_urls": 264,
+    "lines": 278,
+    "unique_names": 239,
+    "unique_urls": 278,
     "groups": {
-      "央视频道": 28,
-      "卫视频道": 25,
-      "地方频道": 119,
+      "央视频道": 33,
+      "卫视频道": 29,
+      "地方频道": 124,
       "影视剧场": 65,
       "少儿动漫": 1,
       "体育纪实": 16,
@@ -257,7 +256,7 @@
     "history_file": "stability-state.json",
     "state_artifact_only": true,
     "state_update_mode": "deferred_until_maintenance_success",
-    "observation_id": "47084112360:9db664a90409a771ed3d1d1dd3046ba684c99914",
+    "observation_id": "47314109133:b18490581b470feebaa0897f80f625c45f7ade1f",
     "observation_applied": false,
     "tracked_urls_before": 489,
     "tracked_urls_after": 489,
@@ -266,11 +265,11 @@
     "streak_cap": 10,
     "last_seen_granularity": "beijing_week_start",
     "new_urls": 0,
-    "updated_urls": 385,
-    "ok_updates": 271,
-    "fail_updates": 114,
+    "updated_urls": 391,
+    "ok_updates": 285,
+    "fail_updates": 106,
     "trimmed_urls": 0,
-    "last_updated_beijing": "2026-12-03T18:28:24+08:00",
+    "last_updated_beijing": "2026-12-04T18:29:06+08:00",
     "current_adjustment_min": -90,
     "current_adjustment_max": 140,
     "observation_pending": true
@@ -279,28 +278,28 @@
     "publication_policy": "available_channels",
     "backup_trimmed_rows": 0,
     "failure_ratio_is_blocking": false,
-    "post_retry_failed_url_ratio": 0.28125,
+    "post_retry_failed_url_ratio": 0.26301369863013696,
     "warnings": [
       "High strict-check failure ratio; only verified survivors are included."
     ],
     "enabled": true,
     "status": "ok",
     "outputs_rewritten": true,
-    "candidate_after_rows": 271,
+    "candidate_after_rows": 285,
     "policy_version": 1,
-    "checked_unique_urls": 385,
-    "initial_checked_unique_urls": 352,
-    "before_rows": 352,
-    "after_rows": 271,
-    "removed_rows": 99,
-    "net_row_delta": -81,
-    "first_pass_failed_unique_urls": 108,
-    "slow_retry_attempted_unique_urls": 108,
-    "slow_retry_recovered_unique_urls": 9,
-    "post_retry_failed_unique_urls": 99,
-    "initial_failed_unique_urls": 99,
-    "refill_failed_unique_urls": 15,
-    "failed_unique_urls": 114,
+    "checked_unique_urls": 391,
+    "initial_checked_unique_urls": 365,
+    "before_rows": 365,
+    "after_rows": 285,
+    "removed_rows": 96,
+    "net_row_delta": -80,
+    "first_pass_failed_unique_urls": 102,
+    "slow_retry_attempted_unique_urls": 102,
+    "slow_retry_recovered_unique_urls": 6,
+    "post_retry_failed_unique_urls": 96,
+    "initial_failed_unique_urls": 96,
+    "refill_failed_unique_urls": 10,
+    "failed_unique_urls": 106,
     "core_progress_required": true,
     "broadcast_progress_required": true,
     "progress_required_groups": [
@@ -311,36 +310,36 @@
     "require_video_track": true,
     "require_frame_decode": true,
     "minimum_decoded_frames": 3,
-    "frame_decoded_unique_urls": 271,
-    "video_track_verified_unique_urls": 271,
+    "frame_decoded_unique_urls": 285,
+    "video_track_verified_unique_urls": 285,
     "audio_only_rejected_unique_urls": 0,
-    "unknown_track_rejected_unique_urls": 5,
+    "unknown_track_rejected_unique_urls": 2,
     "public_network_policy_enabled": true,
     "refill": {
       "enabled": true,
-      "channels_with_deficit": 99,
-      "target_rows": 132,
-      "attempted_unique_urls": 33,
-      "playable_unique_urls": 18,
-      "refilled_rows": 18,
-      "unresolved_rows": 114,
-      "historical_candidates_available": 33,
-      "historical_target_rows": 33,
-      "historical_attempted_unique_urls": 33,
-      "historical_playable_unique_urls": 18,
-      "historical_refilled_rows": 18,
+      "channels_with_deficit": 91,
+      "target_rows": 122,
+      "attempted_unique_urls": 26,
+      "playable_unique_urls": 16,
+      "refilled_rows": 16,
+      "unresolved_rows": 106,
+      "historical_candidates_available": 26,
+      "historical_target_rows": 26,
+      "historical_attempted_unique_urls": 26,
+      "historical_playable_unique_urls": 16,
+      "historical_refilled_rows": 16,
       "initial_retry": {
         "configured_attempts": 1,
         "timeout_seconds": 14,
         "workers": 8,
-        "first_pass_failed_unique_urls": 108,
-        "initial_failed_unique_urls": 108,
-        "attempted_unique_urls": 108,
-        "recovered_unique_urls": 9,
-        "still_failed_unique_urls": 99
+        "first_pass_failed_unique_urls": 102,
+        "initial_failed_unique_urls": 102,
+        "attempted_unique_urls": 102,
+        "recovered_unique_urls": 6,
+        "still_failed_unique_urls": 96
       },
-      "initial_failed_url_ratio": 0.28125,
-      "unresolved_target_row_ratio": 0.2961038961038961
+      "initial_failed_url_ratio": 0.26301369863013696,
+      "unresolved_target_row_ratio": 0.2710997442455243
     },
     "historical_fallback": {
       "enabled": true,
@@ -349,86 +348,90 @@
         "地方频道",
         "央视频道"
       ],
-      "candidates_available": 33,
-      "target_rows": 33,
-      "attempted_unique_urls": 33,
-      "playable_unique_urls": 18,
-      "refilled_rows": 18
+      "candidates_available": 26,
+      "target_rows": 26,
+      "attempted_unique_urls": 26,
+      "playable_unique_urls": 16,
+      "refilled_rows": 16
     },
     "slow_retry": {
       "configured_attempts": 1,
       "timeout_seconds": 14,
       "workers": 8,
-      "first_pass_failed_unique_urls": 108,
-      "initial_failed_unique_urls": 108,
-      "attempted_unique_urls": 108,
-      "recovered_unique_urls": 9,
-      "still_failed_unique_urls": 99
+      "first_pass_failed_unique_urls": 102,
+      "initial_failed_unique_urls": 102,
+      "attempted_unique_urls": 102,
+      "recovered_unique_urls": 6,
+      "still_failed_unique_urls": 96
     },
-    "elapsed_seconds": 711.2
+    "elapsed_seconds": 754.4
   },
   "playback_redundancy": {
-    "channel_count": 230,
-    "line_count": 271,
+    "channel_count": 239,
+    "line_count": 285,
     "channels_by_line_count": {
-      "1": 197,
-      "2": 26,
-      "3": 6,
+      "1": 199,
+      "2": 35,
+      "3": 4,
       "4": 1
     },
-    "single_line_channels": 197,
-    "channels_with_independent_host_backups": 15,
+    "single_line_channels": 199,
+    "channels_with_independent_host_backups": 20,
     "primary_host_counts": {
       "live.metshop.top": 71,
       "l.cztvcloud.com": 19,
-      "74.91.26.218": 12,
+      "74.91.26.218": 14,
+      "173.208.212.130": 11,
       "stream5.jlntv.cn": 10,
-      "173.208.212.130": 7,
       "jwcdnqx.hebyun.com.cn": 7,
+      "stream.hrbtv.net": 7,
       "stream8.jlntv.cn": 7,
-      "stream.hrbtv.net": 6,
       "play.kankanlive.com": 6,
       "live-auth.51kandianshi.com": 5,
       "live.zohi.tv": 4,
-      "gmxw.7766.org": 3,
       "stream10.jlntv.cn": 3,
       "jrlive.jrntv.com": 3,
       "ali-xwl.cztv.com": 2,
       "218.84.12.186": 2,
       "tvfile.jyrmt.cn": 2,
       "zbbf2.ahbztv.com": 2,
+      "liveout.btzx.com.cn": 2,
       "nklive.nbs.cn": 2,
       "live.xysrmt.cn": 2,
-      "live.wjyanghu.com": 2,
+      "live.spccmc.com": 2,
       "dash2.antik.sk": 1,
       "69.30.245.50": 1,
       "bp-resource-dfl.bestv.cn": 1,
       "hlsal-ldvt.qing.mgtv.com": 1,
       "61.216.67.119": 1,
       "play1-qk.nmtv.cn": 1,
+      "221.7.175.154": 1,
+      "gmxw.7766.org": 1,
       "119.39.9.8": 1,
       "srs.iyb983.cn": 1,
       "112.27.5.218": 1,
+      "hls-qhmh.lanzhousobey.cn": 1,
       "live.qthnews.org.cn": 1,
       "60.222.246.220": 1,
       "stream.sun0769.com": 1,
       "175.155.106.72": 1,
       "live.zzyxxw.com": 1,
-      "liveout.btzx.com.cn": 1,
       "615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn": 1,
+      "l2fpdktp.live.sxmty.com": 1,
       "m3u8channel-bx.yunxya.com": 1,
       "www.guzhenm.com": 1,
       "p2.vzan.com": 1,
       "dspdhls.appcoo.com": 1,
+      "lbyzztfe.live.sxmty.com": 1,
+      "tntgjhjb.live.sxmty.com": 1,
       "183.11.239.36": 1,
       "live1.gatv.com.cn": 1,
       "tencentplaybusiness.gztv.com": 1,
       "live.gdtv.ah.cn": 1,
       "hlscdn.liangtv.cn": 1,
       "stream11.jlntv.cn": 1,
-      "1yp7hc5p.live.sxmty.com": 1,
-      "live.spccmc.com": 1,
       "zb.gxlbamc.com": 1,
+      "live.wjyanghu.com": 1,
       "59.175.226.142": 1,
       "live.iwcmt.cn": 1,
       "qmmqvzoz.live.sxmty.com": 1,
@@ -443,7 +446,6 @@
       "live.jinchuanrmt.com": 1,
       "139.203.180.9": 1,
       "183.64.174.171": 1,
-      "zjtv-wshls.homecdn.com": 1,
       "cm-wshls.homecdn.com": 1,
       "www.wxhcgbds.com": 1,
       "hplayer1.juyun.tv": 1,
@@ -455,9 +457,9 @@
       "61.221.215.25": 1
     },
     "media_measurements": {
-      "partial_segment_estimate": 146,
-      "complete_segment": 42,
-      "unmeasured": 83
+      "partial_segment_estimate": 160,
+      "complete_segment": 39,
+      "unmeasured": 86
     },
     "measurement_scope": "current runner network; worst sampled HLS segment margin, not TV playback guarantee",
     "selection_mode": "availability",
@@ -476,7 +478,7 @@
   "coverage": {
     "status": "incomplete",
     "target_channels": 52,
-    "covered_target_channels": 30,
+    "covered_target_channels": 36,
     "minimum_unique_urls_per_important_channel": 1,
     "min_sources_per_important_name": 1,
     "publication_policy": "available_channels",
@@ -497,9 +499,9 @@
       },
       {
         "name": "CCTV-3",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "count": 3
+        "published_rows": 2,
+        "unique_urls": 2,
+        "count": 2
       },
       {
         "name": "CCTV-4",
@@ -509,9 +511,9 @@
       },
       {
         "name": "CCTV-5",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "count": 1
       },
       {
         "name": "CCTV-6",
@@ -521,15 +523,15 @@
       },
       {
         "name": "CCTV-7",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "count": 2
       },
       {
         "name": "CCTV-8",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "count": 3
+        "published_rows": 2,
+        "unique_urls": 2,
+        "count": 2
       },
       {
         "name": "CCTV-9",
@@ -539,27 +541,27 @@
       },
       {
         "name": "CCTV-10",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "count": 2
       },
       {
         "name": "CCTV-11",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "count": 2
       },
       {
         "name": "CCTV-12",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "count": 2
       },
       {
         "name": "CCTV-13",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "count": 2
       },
       {
         "name": "CCTV-14",
@@ -587,9 +589,9 @@
       },
       {
         "name": "CCTV-5+",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "count": 1
       }
     ],
     "required_cctv_variants": [
@@ -609,15 +611,15 @@
       },
       {
         "name": "河北卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "count": 1
       },
       {
         "name": "河南卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "count": 1
       },
       {
         "name": "北京卫视",
@@ -681,9 +683,9 @@
       },
       {
         "name": "吉林卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "count": 1
       },
       {
         "name": "黑龙江卫视",
@@ -777,9 +779,9 @@
       },
       {
         "name": "青海卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "count": 1
       },
       {
         "name": "宁夏卫视",
@@ -807,15 +809,10 @@
       }
     ],
     "missing_cctv": [
-      "CCTV-4",
-      "CCTV-5",
-      "CCTV-5+"
+      "CCTV-4"
     ],
     "missing_satellite": [
       "辽宁卫视",
-      "河北卫视",
-      "河南卫视",
-      "吉林卫视",
       "黑龙江卫视",
       "湖北卫视",
       "广西卫视",
@@ -827,7 +824,6 @@
       "西藏卫视",
       "陕西卫视",
       "甘肃卫视",
-      "青海卫视",
       "宁夏卫视",
       "兵团卫视",
       "厦门卫视"
@@ -838,14 +834,14 @@
     "status": "ok",
     "channel_scope_violation_count": 0,
     "channel_scope_violation_sample": [],
-    "rows": 271,
-    "unique_channel_identities": 230,
-    "unique_names": 230,
-    "unique_urls": 271,
+    "rows": 285,
+    "unique_channel_identities": 239,
+    "unique_names": 239,
+    "unique_urls": 285,
     "groups": {
-      "央视频道": 28,
-      "卫视频道": 25,
-      "地方频道": 123,
+      "央视频道": 33,
+      "卫视频道": 29,
+      "地方频道": 128,
       "影视剧场": 66,
       "少儿动漫": 1,
       "体育纪实": 18,
@@ -871,10 +867,10 @@
       },
       {
         "name": "CCTV-3",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "unique_hosts": 3,
-        "count": 3
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-4",
@@ -885,10 +881,10 @@
       },
       {
         "name": "CCTV-5",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
       },
       {
         "name": "CCTV-6",
@@ -899,17 +895,17 @@
       },
       {
         "name": "CCTV-7",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-8",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "unique_hosts": 3,
-        "count": 3
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-9",
@@ -920,31 +916,31 @@
       },
       {
         "name": "CCTV-10",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-11",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-12",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-13",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-14",
@@ -976,10 +972,10 @@
       },
       {
         "name": "CCTV-5+",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
       }
     ],
     "important_satellite": [
@@ -992,17 +988,17 @@
       },
       {
         "name": "河北卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
       },
       {
         "name": "河南卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
       },
       {
         "name": "北京卫视",
@@ -1076,10 +1072,10 @@
       },
       {
         "name": "吉林卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
       },
       {
         "name": "黑龙江卫视",
@@ -1188,10 +1184,10 @@
       },
       {
         "name": "青海卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
       },
       {
         "name": "宁夏卫视",
@@ -1229,46 +1225,11 @@
         "unique_urls": 0,
         "unique_hosts": 0,
         "count": 0
-      },
-      {
-        "name": "CCTV-5",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
-        "name": "CCTV-5+",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
       }
     ],
     "missing_satellite_quality": [
       {
         "name": "辽宁卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
-        "name": "河北卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
-        "name": "河南卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
-        "name": "吉林卫视",
         "published_rows": 0,
         "unique_urls": 0,
         "unique_hosts": 0,
@@ -1346,13 +1307,6 @@
       },
       {
         "name": "甘肃卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
-        "name": "青海卫视",
         "published_rows": 0,
         "unique_urls": 0,
         "unique_hosts": 0,
@@ -1397,10 +1351,17 @@
       },
       {
         "name": "CCTV-3",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "unique_hosts": 3,
-        "count": 3
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-5",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
       },
       {
         "name": "CCTV-6",
@@ -1411,17 +1372,17 @@
       },
       {
         "name": "CCTV-7",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-8",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "unique_hosts": 3,
-        "count": 3
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-9",
@@ -1432,31 +1393,31 @@
       },
       {
         "name": "CCTV-10",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-11",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-12",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-13",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-14",
@@ -1485,9 +1446,30 @@
         "unique_urls": 2,
         "unique_hosts": 2,
         "count": 2
+      },
+      {
+        "name": "CCTV-5+",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
       }
     ],
     "weak_satellite": [
+      {
+        "name": "河北卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "河南卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
       {
         "name": "北京卫视",
         "published_rows": 1,
@@ -1559,6 +1541,13 @@
         "count": 1
       },
       {
+        "name": "吉林卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
         "name": "安徽卫视",
         "published_rows": 2,
         "unique_urls": 2,
@@ -1587,6 +1576,13 @@
         "count": 1
       },
       {
+        "name": "青海卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
         "name": "新疆卫视",
         "published_rows": 2,
         "unique_urls": 2,
@@ -1595,9 +1591,9 @@
       }
     ],
     "host_diversity": {
-      "unique_hosts": 75,
-      "top_host_share": 0.2656826568265683,
-      "top5_host_share": 0.5313653136531366,
+      "unique_hosts": 78,
+      "top_host_share": 0.25263157894736843,
+      "top5_host_share": 0.5368421052631579,
       "max_top_host_share": 0.5,
       "max_top5_host_share": 0.8,
       "warn_top_host_share": 0.3,
@@ -1609,52 +1605,52 @@
         {
           "host": "live.metshop.top",
           "rows": 72,
-          "share": 0.2656826568265683
+          "share": 0.25263157894736843
+        },
+        {
+          "host": "173.208.212.130",
+          "rows": 29,
+          "share": 0.10175438596491228
         },
         {
           "host": "l.cztvcloud.com",
           "rows": 28,
-          "share": 0.1033210332103321
-        },
-        {
-          "host": "173.208.212.130",
-          "rows": 20,
-          "share": 0.07380073800738007
+          "share": 0.09824561403508772
         },
         {
           "host": "74.91.26.218",
           "rows": 14,
-          "share": 0.05166051660516605
+          "share": 0.04912280701754386
         },
         {
           "host": "stream5.jlntv.cn",
           "rows": 10,
-          "share": 0.03690036900369004
+          "share": 0.03508771929824561
+        },
+        {
+          "host": "stream.hrbtv.net",
+          "rows": 8,
+          "share": 0.028070175438596492
         },
         {
           "host": "stream8.jlntv.cn",
           "rows": 8,
-          "share": 0.02952029520295203
+          "share": 0.028070175438596492
         },
         {
           "host": "jwcdnqx.hebyun.com.cn",
           "rows": 7,
-          "share": 0.025830258302583026
-        },
-        {
-          "host": "stream.hrbtv.net",
-          "rows": 7,
-          "share": 0.025830258302583026
+          "share": 0.02456140350877193
         },
         {
           "host": "play.kankanlive.com",
           "rows": 6,
-          "share": 0.02214022140221402
+          "share": 0.021052631578947368
         },
         {
           "host": "live-auth.51kandianshi.com",
           "rows": 5,
-          "share": 0.01845018450184502
+          "share": 0.017543859649122806
         }
       ]
     },
@@ -1667,42 +1663,7 @@
         "count": 0
       },
       {
-        "name": "CCTV-5",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
-        "name": "CCTV-5+",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
         "name": "辽宁卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
-        "name": "河北卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
-        "name": "河南卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
-        "name": "吉林卫视",
         "published_rows": 0,
         "unique_urls": 0,
         "unique_hosts": 0,
@@ -1780,13 +1741,6 @@
       },
       {
         "name": "甘肃卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
-        "name": "青海卫视",
         "published_rows": 0,
         "unique_urls": 0,
         "unique_hosts": 0,
@@ -1830,265 +1784,18 @@
         "count": 2
       },
       {
-        "name": "CCTV-6",
-        "published_rows": 2,
-        "unique_urls": 2,
-        "unique_hosts": 2,
-        "count": 2
-      },
-      {
-        "name": "CCTV-7",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "CCTV-9",
-        "published_rows": 2,
-        "unique_urls": 2,
-        "unique_hosts": 2,
-        "count": 2
-      },
-      {
-        "name": "CCTV-10",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "CCTV-11",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "CCTV-12",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "CCTV-13",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "CCTV-14",
-        "published_rows": 2,
-        "unique_urls": 2,
-        "unique_hosts": 2,
-        "count": 2
-      },
-      {
-        "name": "CCTV-15",
-        "published_rows": 2,
-        "unique_urls": 2,
-        "unique_hosts": 2,
-        "count": 2
-      },
-      {
-        "name": "CCTV-16",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "CCTV-17",
-        "published_rows": 2,
-        "unique_urls": 2,
-        "unique_hosts": 2,
-        "count": 2
-      },
-      {
-        "name": "北京卫视",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "东方卫视",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "unique_hosts": 2,
-        "count": 3
-      },
-      {
-        "name": "浙江卫视",
-        "published_rows": 2,
-        "unique_urls": 2,
-        "unique_hosts": 2,
-        "count": 2
-      },
-      {
-        "name": "江苏卫视",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "湖南卫视",
-        "published_rows": 2,
-        "unique_urls": 2,
-        "unique_hosts": 2,
-        "count": 2
-      },
-      {
-        "name": "广东卫视",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "深圳卫视",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "天津卫视",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "山西卫视",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "内蒙古卫视",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "安徽卫视",
-        "published_rows": 2,
-        "unique_urls": 2,
-        "unique_hosts": 2,
-        "count": 2
-      },
-      {
-        "name": "东南卫视",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "江西卫视",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "山东卫视",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
-      },
-      {
-        "name": "新疆卫视",
-        "published_rows": 2,
-        "unique_urls": 2,
-        "unique_hosts": 1,
-        "count": 2
-      }
-    ],
-    "strict_filter_residue": [],
-    "strict_filter_residue_count": 0,
-    "latin_noise_review_count": 0,
-    "latin_noise_review_sample": [],
-    "channel_limit_violations": [],
-    "channel_limit_violation_count": 0,
-    "group_limit_violations": [],
-    "identity_group_conflicts": [],
-    "identity_group_conflict_count": 0,
-    "url_identity_conflicts": [],
-    "url_identity_conflict_count": 0,
-    "failures": [],
-    "warnings": [
-      "core CCTV channels below independent URL minimum: CCTV-4=0, CCTV-5=0, CCTV-5+=0",
-      "important satellite channels below independent URL minimum: 辽宁卫视=0, 河北卫视=0, 河南卫视=0, 吉林卫视=0, 黑龙江卫视=0, 湖北卫视=0, 广西卫视=0, 海南卫视=0, 重庆卫视=0, 四川卫视=0, 贵州卫视=0, 云南卫视=0, 西藏卫视=0, 陕西卫视=0, 甘肃卫视=0, 青海卫视=0, 宁夏卫视=0, 兵团卫视=0, 厦门卫视=0",
-      "core channels below independent host minimum: CCTV-4=0, CCTV-5=0, CCTV-5+=0, 辽宁卫视=0, 河北卫视=0, 河南卫视=0, 吉林卫视=0, 黑龙江卫视=0, 湖北卫视=0, 广西卫视=0, 海南卫视=0, 重庆卫视=0, 四川卫视=0, 贵州卫视=0, 云南卫视=0, 西藏卫视=0, 陕西卫视=0, 甘肃卫视=0, 青海卫视=0, 宁夏卫视=0, 兵团卫视=0, 厦门卫视=0",
-      "core CCTV channels below independent URL warning target: CCTV-1=2, CCTV-2=2, CCTV-3=3, CCTV-6=2, CCTV-7=1, CCTV-8=3, CCTV-9=2, CCTV-10=1, CCTV-11=1, CCTV-12=1, CCTV-13=1, CCTV-14=2, CCTV-15=2, CCTV-16=1, CCTV-17=2",
-      "important satellite channels below independent URL warning target: 北京卫视=1, 东方卫视=3, 浙江卫视=2, 江苏卫视=1, 湖南卫视=2, 广东卫视=1, 深圳卫视=1, 天津卫视=1, 山西卫视=1, 内蒙古卫视=1, 安徽卫视=2, 东南卫视=1, 江西卫视=1, 山东卫视=1, 新疆卫视=2",
-      "core channels below independent host warning target: CCTV-1=2, CCTV-2=2, CCTV-6=2, CCTV-7=1, CCTV-9=2, CCTV-10=1, CCTV-11=1, CCTV-12=1, CCTV-13=1, CCTV-14=2, CCTV-15=2, CCTV-16=1, CCTV-17=2, 北京卫视=1, 东方卫视=2, 浙江卫视=2, 江苏卫视=1, 湖南卫视=2, 广东卫视=1, 深圳卫视=1, 天津卫视=1, 山西卫视=1, 内蒙古卫视=1, 安徽卫视=2, 东南卫视=1, 江西卫视=1, 山东卫视=1, 新疆卫视=1"
-    ]
-  },
-  "family_quality_audit": {
-    "publication_policy": "available_channels",
-    "warnings": [
-      "family CCTV below independent URL minimum: CCTV-4=0, CCTV-5=0, CCTV-5+=0",
-      "family satellite below independent URL minimum: 辽宁卫视=0, 河北卫视=0, 河南卫视=0, 吉林卫视=0, 黑龙江卫视=0, 湖北卫视=0, 广西卫视=0, 海南卫视=0, 重庆卫视=0, 四川卫视=0, 贵州卫视=0, 云南卫视=0, 西藏卫视=0, 陕西卫视=0, 甘肃卫视=0, 青海卫视=0, 宁夏卫视=0, 兵团卫视=0, 厦门卫视=0"
-    ],
-    "status": "ok",
-    "rows": 264,
-    "unique_names": 230,
-    "unique_channel_identities": 230,
-    "unique_urls": 264,
-    "groups": {
-      "央视频道": 28,
-      "卫视频道": 25,
-      "地方频道": 119,
-      "影视剧场": 65,
-      "少儿动漫": 1,
-      "体育纪实": 16,
-      "音乐综艺": 1,
-      "综合娱乐": 9
-    },
-    "required_cctv": [
-      {
-        "name": "CCTV-1",
-        "published_rows": 2,
-        "unique_urls": 2,
-        "unique_hosts": 2,
-        "count": 2
-      },
-      {
-        "name": "CCTV-2",
-        "published_rows": 2,
-        "unique_urls": 2,
-        "unique_hosts": 2,
-        "count": 2
-      },
-      {
         "name": "CCTV-3",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "unique_hosts": 3,
-        "count": 3
-      },
-      {
-        "name": "CCTV-4",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-5",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
       },
       {
         "name": "CCTV-6",
@@ -2099,17 +1806,17 @@
       },
       {
         "name": "CCTV-7",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-8",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "unique_hosts": 3,
-        "count": 3
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-9",
@@ -2120,31 +1827,31 @@
       },
       {
         "name": "CCTV-10",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-11",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-12",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-13",
-        "published_rows": 1,
-        "unique_urls": 1,
-        "unique_hosts": 1,
-        "count": 1
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "CCTV-14",
@@ -2176,33 +1883,24 @@
       },
       {
         "name": "CCTV-5+",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      }
-    ],
-    "important_satellite": [
-      {
-        "name": "辽宁卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
       },
       {
         "name": "河北卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
       },
       {
         "name": "河南卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
       },
       {
         "name": "北京卫视",
@@ -2276,10 +1974,322 @@
       },
       {
         "name": "吉林卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "安徽卫视",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "东南卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "江西卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "山东卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "青海卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "新疆卫视",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 1,
+        "count": 2
+      }
+    ],
+    "strict_filter_residue": [],
+    "strict_filter_residue_count": 0,
+    "latin_noise_review_count": 0,
+    "latin_noise_review_sample": [],
+    "channel_limit_violations": [],
+    "channel_limit_violation_count": 0,
+    "group_limit_violations": [],
+    "identity_group_conflicts": [],
+    "identity_group_conflict_count": 0,
+    "url_identity_conflicts": [],
+    "url_identity_conflict_count": 0,
+    "failures": [],
+    "warnings": [
+      "core CCTV channels below independent URL minimum: CCTV-4=0",
+      "important satellite channels below independent URL minimum: 辽宁卫视=0, 黑龙江卫视=0, 湖北卫视=0, 广西卫视=0, 海南卫视=0, 重庆卫视=0, 四川卫视=0, 贵州卫视=0, 云南卫视=0, 西藏卫视=0, 陕西卫视=0, 甘肃卫视=0, 宁夏卫视=0, 兵团卫视=0, 厦门卫视=0",
+      "core channels below independent host minimum: CCTV-4=0, 辽宁卫视=0, 黑龙江卫视=0, 湖北卫视=0, 广西卫视=0, 海南卫视=0, 重庆卫视=0, 四川卫视=0, 贵州卫视=0, 云南卫视=0, 西藏卫视=0, 陕西卫视=0, 甘肃卫视=0, 宁夏卫视=0, 兵团卫视=0, 厦门卫视=0",
+      "core CCTV channels below independent URL warning target: CCTV-1=2, CCTV-2=2, CCTV-3=2, CCTV-5=1, CCTV-6=2, CCTV-7=2, CCTV-8=2, CCTV-9=2, CCTV-10=2, CCTV-11=2, CCTV-12=2, CCTV-13=2, CCTV-14=2, CCTV-15=2, CCTV-16=1, CCTV-17=2, CCTV-5+=1",
+      "important satellite channels below independent URL warning target: 河北卫视=1, 河南卫视=1, 北京卫视=1, 东方卫视=3, 浙江卫视=2, 江苏卫视=1, 湖南卫视=2, 广东卫视=1, 深圳卫视=1, 天津卫视=1, 山西卫视=1, 内蒙古卫视=1, 吉林卫视=1, 安徽卫视=2, 东南卫视=1, 江西卫视=1, 山东卫视=1, 青海卫视=1, 新疆卫视=2",
+      "core channels below independent host warning target: CCTV-1=2, CCTV-2=2, CCTV-3=2, CCTV-5=1, CCTV-6=2, CCTV-7=2, CCTV-8=2, CCTV-9=2, CCTV-10=2, CCTV-11=2, CCTV-12=2, CCTV-13=2, CCTV-14=2, CCTV-15=2, CCTV-16=1, CCTV-17=2, CCTV-5+=1, 河北卫视=1, 河南卫视=1, 北京卫视=1, 东方卫视=2, 浙江卫视=2, 江苏卫视=1, 湖南卫视=2, 广东卫视=1, 深圳卫视=1, 天津卫视=1, 山西卫视=1, 内蒙古卫视=1, 吉林卫视=1, 安徽卫视=2, 东南卫视=1, 江西卫视=1, 山东卫视=1, 青海卫视=1, 新疆卫视=1"
+    ]
+  },
+  "family_quality_audit": {
+    "publication_policy": "available_channels",
+    "warnings": [
+      "family CCTV below independent URL minimum: CCTV-4=0",
+      "family satellite below independent URL minimum: 辽宁卫视=0, 黑龙江卫视=0, 湖北卫视=0, 广西卫视=0, 海南卫视=0, 重庆卫视=0, 四川卫视=0, 贵州卫视=0, 云南卫视=0, 西藏卫视=0, 陕西卫视=0, 甘肃卫视=0, 宁夏卫视=0, 兵团卫视=0, 厦门卫视=0"
+    ],
+    "status": "ok",
+    "rows": 278,
+    "unique_names": 239,
+    "unique_channel_identities": 239,
+    "unique_urls": 278,
+    "groups": {
+      "央视频道": 33,
+      "卫视频道": 29,
+      "地方频道": 124,
+      "影视剧场": 65,
+      "少儿动漫": 1,
+      "体育纪实": 16,
+      "音乐综艺": 1,
+      "综合娱乐": 9
+    },
+    "required_cctv": [
+      {
+        "name": "CCTV-1",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-2",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-3",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-4",
         "published_rows": 0,
         "unique_urls": 0,
         "unique_hosts": 0,
         "count": 0
+      },
+      {
+        "name": "CCTV-5",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "CCTV-6",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-7",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-8",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-9",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-10",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-11",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-12",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-13",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-14",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-15",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-16",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "CCTV-17",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "CCTV-5+",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      }
+    ],
+    "important_satellite": [
+      {
+        "name": "辽宁卫视",
+        "published_rows": 0,
+        "unique_urls": 0,
+        "unique_hosts": 0,
+        "count": 0
+      },
+      {
+        "name": "河北卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "河南卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "北京卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "东方卫视",
+        "published_rows": 3,
+        "unique_urls": 3,
+        "unique_hosts": 2,
+        "count": 3
+      },
+      {
+        "name": "浙江卫视",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "江苏卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "湖南卫视",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
+        "name": "广东卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "深圳卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "天津卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "山西卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "内蒙古卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
+      },
+      {
+        "name": "吉林卫视",
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
       },
       {
         "name": "黑龙江卫视",
@@ -2388,10 +2398,10 @@
       },
       {
         "name": "青海卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
+        "published_rows": 1,
+        "unique_urls": 1,
+        "unique_hosts": 1,
+        "count": 1
       },
       {
         "name": "宁夏卫视",
@@ -2431,46 +2441,11 @@
         "unique_urls": 0,
         "unique_hosts": 0,
         "count": 0
-      },
-      {
-        "name": "CCTV-5",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
-        "name": "CCTV-5+",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
       }
     ],
     "missing_satellite_quality": [
       {
         "name": "辽宁卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
-        "name": "河北卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
-        "name": "河南卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
-        "name": "吉林卫视",
         "published_rows": 0,
         "unique_urls": 0,
         "unique_hosts": 0,
@@ -2554,13 +2529,6 @@
         "count": 0
       },
       {
-        "name": "青海卫视",
-        "published_rows": 0,
-        "unique_urls": 0,
-        "unique_hosts": 0,
-        "count": 0
-      },
-      {
         "name": "宁夏卫视",
         "published_rows": 0,
         "unique_urls": 0,
@@ -2588,26 +2556,26 @@
   },
   "tv_coverage": {
     "schema_version": 1,
-    "generated_utc": "2026-12-03T10:16:32Z",
+    "generated_utc": "2026-12-04T10:16:31Z",
     "subscription": "ku9-live.txt",
     "verified_subscription": "live-curated.txt",
-    "channel_count": 252,
-    "line_count": 311,
-    "verified_lines": 271,
-    "verified_channels": 230,
-    "review_lines": 40,
-    "review_channels": 22,
+    "channel_count": 255,
+    "line_count": 307,
+    "verified_lines": 285,
+    "verified_channels": 239,
+    "review_lines": 22,
+    "review_channels": 16,
     "missing_required_channels": [],
     "classification": "verified and pending_tv_review are counted separately",
     "selection": "all verified URLs; all eligible real URLs only for core channels without verified URLs",
     "speed_filter_enabled": false
   },
   "guard_channel_coverage": {
-    "total": 230,
+    "total": 239,
     "groups": {
-      "央视频道": 17,
-      "卫视频道": 17,
-      "地方频道": 104,
+      "央视频道": 19,
+      "卫视频道": 21,
+      "地方频道": 107,
       "影视剧场": 65,
       "少儿动漫": 1,
       "体育纪实": 16,
@@ -2620,11 +2588,11 @@
     "schema_version": 3,
     "coverage_metric": "canonical_channels",
     "channel_coverage": {
-      "total": 230,
+      "total": 239,
       "groups": {
-        "央视频道": 17,
-        "卫视频道": 17,
-        "地方频道": 104,
+        "央视频道": 19,
+        "卫视频道": 21,
+        "地方频道": 107,
         "影视剧场": 65,
         "少儿动漫": 1,
         "体育纪实": 16,
@@ -2640,9 +2608,9 @@
     },
     "source_outages_block_publication": false,
     "status": "ok",
-    "baseline_lines": 273,
-    "current_lines": 271,
-    "total_drop_ratio": 0.007326007326007326,
+    "baseline_lines": 271,
+    "current_lines": 285,
+    "total_drop_ratio": -0.05166051660516605,
     "min_lines": 1,
     "max_total_drop_ratio": 0.2,
     "max_failed_sources": 5,
@@ -2658,28 +2626,28 @@
     "recheck_policy_version": 1,
     "group_deltas": {
       "央视频道": {
-        "baseline": 27,
-        "current": 28,
-        "delta": 1,
-        "drop_ratio": -0.037037037037037035
+        "baseline": 28,
+        "current": 33,
+        "delta": 5,
+        "drop_ratio": -0.17857142857142858
       },
       "卫视频道": {
-        "baseline": 26,
-        "current": 25,
-        "delta": -1,
-        "drop_ratio": 0.038461538461538464
+        "baseline": 25,
+        "current": 29,
+        "delta": 4,
+        "drop_ratio": -0.16
       },
       "地方频道": {
-        "baseline": 127,
-        "current": 123,
-        "delta": -4,
-        "drop_ratio": 0.031496062992125984
+        "baseline": 123,
+        "current": 128,
+        "delta": 5,
+        "drop_ratio": -0.04065040650406504
       },
       "影视剧场": {
-        "baseline": 67,
+        "baseline": 66,
         "current": 66,
-        "delta": -1,
-        "drop_ratio": 0.014925373134328358
+        "delta": 0,
+        "drop_ratio": 0.0
       },
       "少儿动漫": {
         "baseline": 1,
@@ -2688,10 +2656,10 @@
         "drop_ratio": 0.0
       },
       "体育纪实": {
-        "baseline": 15,
+        "baseline": 18,
         "current": 18,
-        "delta": 3,
-        "drop_ratio": -0.2
+        "delta": 0,
+        "drop_ratio": 0.0
       },
       "音乐综艺": {
         "baseline": 1,
@@ -2742,7 +2710,6 @@
     "candidate_zero_parsed_sources": [],
     "failures": [],
     "warnings": [
-      "group 央视频道 unique channels 17 < minimum 18",
       "candidate-only sources unavailable (non-blocking): ['mursor_yy', 'mursor_bililive', 'freetv_huya', 'freetv_douyu']"
     ]
   },
@@ -2756,41 +2723,41 @@
     ],
     "manifest_file": "publish-manifest.json",
     "files": {
-      "live-curated.txt": 18170,
-      "live.txt": 18170,
-      "live-verified.txt": 18170,
-      "ku9-live.txt": 21883,
-      "live.m3u": 35087,
-      "ku9-family.txt": 17685,
-      "live-family.txt": 17685,
-      "family.m3u": 34171,
-      "final-publish-report.md": 11417,
-      "coverage-report.md": 2205,
-      "quality-audit-report.md": 4711,
-      "publish-guard-report.md": 1585,
-      "published-recheck-report.md": 31709,
-      "source-report.md": 8159,
-      "check-report.md": 8159,
+      "live-curated.txt": 19201,
+      "live.txt": 19201,
+      "live-verified.txt": 19201,
+      "ku9-live.txt": 21354,
+      "live.m3u": 36985,
+      "ku9-family.txt": 18716,
+      "live-family.txt": 18716,
+      "family.m3u": 36069,
+      "final-publish-report.md": 10971,
+      "coverage-report.md": 2175,
+      "quality-audit-report.md": 4725,
+      "publish-guard-report.md": 1532,
+      "published-recheck-report.md": 30344,
+      "source-report.md": 8171,
+      "check-report.md": 8171,
       "curated-report.md": 1836,
       "sources_status.csv": 4184,
-      "tv-coverage.m3u": 49701,
-      "tv-review-report.json": 18096,
-      "tv-review-report.md": 10356
+      "tv-coverage.m3u": 48689,
+      "tv-review-report.json": 9991,
+      "tv-review-report.md": 5761
     },
     "txt_alias_same_hash": true,
     "family_txt_alias_same_hash": true,
     "txt_alias_hashes": {
-      "live-curated.txt": "fd0e4fda17801b7f64cf09fc6d23f73fdcf13dfa16db6aef67271f6ad9310290",
-      "live.txt": "fd0e4fda17801b7f64cf09fc6d23f73fdcf13dfa16db6aef67271f6ad9310290",
-      "live-verified.txt": "fd0e4fda17801b7f64cf09fc6d23f73fdcf13dfa16db6aef67271f6ad9310290"
+      "live-curated.txt": "9ec46b83cb436933a413f311bfd3ccee1c9cc55126c21c1571caac33f2d14f50",
+      "live.txt": "9ec46b83cb436933a413f311bfd3ccee1c9cc55126c21c1571caac33f2d14f50",
+      "live-verified.txt": "9ec46b83cb436933a413f311bfd3ccee1c9cc55126c21c1571caac33f2d14f50"
     },
     "family_txt_alias_hashes": {
-      "ku9-family.txt": "c1f4db4dfc99bb84fb1e2845b4764a6dad3dc944b71ccf8a7b3a4f4ff224d570",
-      "live-family.txt": "c1f4db4dfc99bb84fb1e2845b4764a6dad3dc944b71ccf8a7b3a4f4ff224d570"
+      "ku9-family.txt": "b47d5247810f782a5ffcf8f920a0f637a96d9641d18fe7f8a955a91e01f9ffd9",
+      "live-family.txt": "b47d5247810f782a5ffcf8f920a0f637a96d9641d18fe7f8a955a91e01f9ffd9"
     },
-    "working_tree_payload_bytes": 333139,
-    "unique_payload_blob_bytes": 270955,
-    "duplicate_txt_worktree_bytes": 36340,
+    "working_tree_payload_bytes": 325993,
+    "unique_payload_blob_bytes": 260704,
+    "duplicate_txt_worktree_bytes": 38402,
     "max_unique_payload_blob_bytes": 2500000,
     "forbidden_tracked_artifacts": [],
     "failures": [],
