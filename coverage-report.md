@@ -14,15 +14,15 @@ Fail on missing important satellite: False
 |---|---:|---:|---|
 | CCTV-1 | 2 | 2 | OK |
 | CCTV-2 | 2 | 2 | OK |
-| CCTV-3 | 2 | 2 | OK |
+| CCTV-3 | 3 | 3 | OK |
 | CCTV-4 | 0 | 0 | MISSING |
 | CCTV-5 | 0 | 0 | MISSING |
 | CCTV-6 | 2 | 2 | OK |
-| CCTV-7 | 2 | 2 | OK |
-| CCTV-8 | 3 | 3 | OK |
+| CCTV-7 | 1 | 1 | OK |
+| CCTV-8 | 2 | 2 | OK |
 | CCTV-9 | 1 | 1 | OK |
-| CCTV-10 | 2 | 2 | OK |
-| CCTV-11 | 2 | 2 | OK |
+| CCTV-10 | 1 | 1 | OK |
+| CCTV-11 | 1 | 1 | OK |
 | CCTV-12 | 1 | 1 | OK |
 | CCTV-13 | 1 | 1 | OK |
 | CCTV-14 | 2 | 2 | OK |
@@ -50,7 +50,7 @@ Fail on missing important satellite: False
 | 内蒙古卫视 | 1 | 1 | OK |
 | 吉林卫视 | 1 | 1 | OK |
 | 黑龙江卫视 | 0 | 0 | MISSING |
-| 安徽卫视 | 2 | 2 | OK |
+| 安徽卫视 | 1 | 1 | OK |
 | 东南卫视 | 1 | 1 | OK |
 | 江西卫视 | 1 | 1 | OK |
 | 山东卫视 | 1 | 1 | OK |
@@ -66,7 +66,7 @@ Fail on missing important satellite: False
 | 甘肃卫视 | 0 | 0 | MISSING |
 | 青海卫视 | 1 | 1 | OK |
 | 宁夏卫视 | 0 | 0 | MISSING |
-| 新疆卫视 | 2 | 2 | OK |
+| 新疆卫视 | 1 | 1 | OK |
 | 兵团卫视 | 0 | 0 | MISSING |
 | 厦门卫视 | 0 | 0 | MISSING |
 
