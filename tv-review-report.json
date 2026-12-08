@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-07T01:53:45Z",
+  "generated_utc": "2026-12-08T20:28:49Z",
   "subscription": "ku9-live.txt",
   "verified_subscription": "live-curated.txt",
-  "channel_count": 255,
-  "line_count": 309,
-  "verified_lines": 274,
-  "verified_channels": 235,
-  "review_lines": 35,
+  "channel_count": 249,
+  "line_count": 298,
+  "verified_lines": 270,
+  "verified_channels": 229,
+  "review_lines": 28,
   "review_channels": 20,
   "missing_required_channels": [],
   "classification": "verified and pending_tv_review are counted separately",
@@ -19,7 +19,7 @@
       "name": "CCTV-4",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226428/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:52:52.427817+00:00",
+      "checked_at": "2026-12-08T20:28:01.898716+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -29,7 +29,7 @@
       "name": "CCTV-5",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:52:52.653083+00:00",
+      "checked_at": "2026-12-08T20:28:01.899625+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -39,7 +39,7 @@
       "name": "CCTV-5",
       "url": "http://173.208.212.130:8181/720p/cctv5.m3u8",
       "source": "oktv_comprehensive_php",
-      "checked_at": "2026-12-07T01:52:42.217712+00:00",
+      "checked_at": "2026-12-08T20:27:51.352427+00:00",
       "check_ok": false,
       "check_detail": "URLError(ConnectionRefusedError(111, 'Connection refused'))",
       "status": "pending_tv_review"
@@ -47,9 +47,19 @@
     {
       "group": "央视频道",
       "name": "CCTV-5+",
+      "url": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "source": "zbds_iptv4_txt",
+      "checked_at": "2026-12-08T20:27:51.466824+00:00",
+      "check_ok": false,
+      "check_detail": "segment bad 200 application/octet-stream; charset=utf-8 bytes=131072 checked=1 expansions=2 unknown/mpeg-ts: TS packets found but PAT/PMT video track not observed",
+      "status": "pending_tv_review"
+    },
+    {
+      "group": "央视频道",
+      "name": "CCTV-5+",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:52:53.404008+00:00",
+      "checked_at": "2026-12-08T20:28:02.651122+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -59,7 +69,7 @@
       "name": "CCTV-5+",
       "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p",
       "source": "iptv_org_cn",
-      "checked_at": "2026-12-07T01:52:41.247180+00:00",
+      "checked_at": "2026-12-08T20:27:52.201691+00:00",
       "check_ok": false,
       "check_detail": "<HTTPError 404: 'Not Found'>",
       "status": "pending_tv_review"
@@ -69,9 +79,9 @@
       "name": "CCTV-5+",
       "url": "http://173.208.212.130:8181/720p/cctv5p.m3u8",
       "source": "oktv_comprehensive_php",
-      "checked_at": "2026-12-07T01:52:42.576495+00:00",
+      "checked_at": "2026-12-08T20:32:22.296441+00:00",
       "check_ok": false,
-      "check_detail": "URLError(ConnectionRefusedError(111, 'Connection refused'))",
+      "check_detail": "final slow retry failed attempt=1 first=URLError(ConnectionRefusedError(111, 'Connection refused')); last=URLError(ConnectionRefusedError(111, 'Connection refused'))",
       "status": "pending_tv_review"
     },
     {
@@ -79,7 +89,7 @@
       "name": "辽宁卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226546/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:22.460759+00:00",
+      "checked_at": "2026-12-08T20:28:31.926214+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -89,7 +99,7 @@
       "name": "河北卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226406/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:16.453801+00:00",
+      "checked_at": "2026-12-08T20:28:25.914480+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -99,7 +109,7 @@
       "name": "河北卫视",
       "url": "http://173.208.212.130:8181/720p/hews.m3u8",
       "source": "oktv_comprehensive_php",
-      "checked_at": "2026-12-07T01:52:41.795913+00:00",
+      "checked_at": "2026-12-08T20:27:51.093109+00:00",
       "check_ok": false,
       "check_detail": "URLError(ConnectionRefusedError(111, 'Connection refused'))",
       "status": "pending_tv_review"
@@ -109,7 +119,7 @@
       "name": "河南卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:16.453726+00:00",
+      "checked_at": "2026-12-08T20:28:25.915635+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -119,7 +129,7 @@
       "name": "河南卫视",
       "url": "http://173.208.212.130:8181/720p/haws.m3u8",
       "source": "oktv_comprehensive_php",
-      "checked_at": "2026-12-07T01:52:41.844376+00:00",
+      "checked_at": "2026-12-08T20:27:51.104531+00:00",
       "check_ok": false,
       "check_detail": "URLError(ConnectionRefusedError(111, 'Connection refused'))",
       "status": "pending_tv_review"
@@ -129,7 +139,7 @@
       "name": "云南卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226444/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:52:59.676450+00:00",
+      "checked_at": "2026-12-08T20:28:08.991194+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -139,7 +149,7 @@
       "name": "兵团卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226439/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:04.432837+00:00",
+      "checked_at": "2026-12-08T20:28:13.906164+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -149,29 +159,9 @@
       "name": "厦门卫视",
       "url": "http://ott.mobaibox.com/PLTV/3/224/3221226996/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:52:52.722054+00:00",
+      "checked_at": "2026-12-08T20:28:01.884087+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
-      "status": "pending_tv_review"
-    },
-    {
-      "group": "卫视频道",
-      "name": "四川卫视",
-      "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "source": "zbds_iptv4_txt",
-      "checked_at": "2026-12-07T01:52:42.573730+00:00",
-      "check_ok": false,
-      "check_detail": "direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested",
-      "status": "pending_tv_review"
-    },
-    {
-      "group": "卫视频道",
-      "name": "四川卫视",
-      "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "source": "zbds_iptv4_txt",
-      "checked_at": "2026-12-07T01:52:42.576366+00:00",
-      "check_ok": false,
-      "check_detail": "direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested",
       "status": "pending_tv_review"
     },
     {
@@ -179,7 +169,7 @@
       "name": "四川卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226338/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:05.418136+00:00",
+      "checked_at": "2026-12-08T20:28:14.664137+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -187,39 +177,9 @@
     {
       "group": "卫视频道",
       "name": "宁夏卫视",
-      "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "source": "zbds_iptv4_txt",
-      "checked_at": "2026-12-07T01:52:42.217309+00:00",
-      "check_ok": false,
-      "check_detail": "direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested",
-      "status": "pending_tv_review"
-    },
-    {
-      "group": "卫视频道",
-      "name": "宁夏卫视",
-      "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "source": "zbds_iptv4_txt",
-      "checked_at": "2026-12-07T01:52:42.259147+00:00",
-      "check_ok": false,
-      "check_detail": "direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested",
-      "status": "pending_tv_review"
-    },
-    {
-      "group": "卫视频道",
-      "name": "宁夏卫视",
-      "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "source": "zbds_iptv4_txt",
-      "checked_at": "2026-12-07T01:52:42.337691+00:00",
-      "check_ok": false,
-      "check_detail": "direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested",
-      "status": "pending_tv_review"
-    },
-    {
-      "group": "卫视频道",
-      "name": "宁夏卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225632/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:05.683545+00:00",
+      "checked_at": "2026-12-08T20:28:14.997687+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -229,7 +189,7 @@
       "name": "广西卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226549/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:10.673436+00:00",
+      "checked_at": "2026-12-08T20:28:19.913384+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -239,7 +199,7 @@
       "name": "海南卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:16.680518+00:00",
+      "checked_at": "2026-12-08T20:28:25.919680+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -249,7 +209,7 @@
       "name": "湖北卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:17.557225+00:00",
+      "checked_at": "2026-12-08T20:28:26.883614+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -259,7 +219,7 @@
       "name": "甘肃卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225633/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:22.455259+00:00",
+      "checked_at": "2026-12-08T20:28:31.921550+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -269,7 +229,7 @@
       "name": "西藏卫视",
       "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
       "source": "zbds_iptv4_txt",
-      "checked_at": "2026-12-07T01:52:43.043784+00:00",
+      "checked_at": "2026-12-08T20:27:51.559126+00:00",
       "check_ok": false,
       "check_detail": "segment bad 200 application/octet-stream; charset=utf-8 bytes=131072 checked=1 expansions=2 unknown/mpeg-ts: TS packets found but PAT/PMT video track not observed",
       "status": "pending_tv_review"
@@ -277,19 +237,9 @@
     {
       "group": "卫视频道",
       "name": "西藏卫视",
-      "url": "https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "source": "zbds_iptv4_txt",
-      "checked_at": "2026-12-07T01:52:42.131305+00:00",
-      "check_ok": false,
-      "check_detail": "direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested",
-      "status": "pending_tv_review"
-    },
-    {
-      "group": "卫视频道",
-      "name": "西藏卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225638/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:22.455175+00:00",
+      "checked_at": "2026-12-08T20:28:31.916268+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -297,19 +247,9 @@
     {
       "group": "卫视频道",
       "name": "贵州卫视",
-      "url": "https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "source": "zbds_iptv4_txt",
-      "checked_at": "2026-12-07T01:52:42.345927+00:00",
-      "check_ok": false,
-      "check_detail": "direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested",
-      "status": "pending_tv_review"
-    },
-    {
-      "group": "卫视频道",
-      "name": "贵州卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:22.459766+00:00",
+      "checked_at": "2026-12-08T20:28:31.921877+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -319,7 +259,7 @@
       "name": "重庆卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:22.687584+00:00",
+      "checked_at": "2026-12-08T20:28:31.921652+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -327,19 +267,9 @@
     {
       "group": "卫视频道",
       "name": "陕西卫视",
-      "url": "https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-      "source": "zbds_iptv4_txt",
-      "checked_at": "2026-12-07T01:52:42.356610+00:00",
-      "check_ok": false,
-      "check_detail": "direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested",
-      "status": "pending_tv_review"
-    },
-    {
-      "group": "卫视频道",
-      "name": "陕西卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225625/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:23.438923+00:00",
+      "checked_at": "2026-12-08T20:28:32.683643+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -349,7 +279,7 @@
       "name": "黑龙江卫视",
       "url": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8",
       "source": "zbds_iptv4_txt",
-      "checked_at": "2026-12-07T01:52:45.986364+00:00",
+      "checked_at": "2026-12-08T20:27:55.317286+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
@@ -359,13 +289,13 @@
       "name": "黑龙江卫视",
       "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8",
       "source": "burningc4_ipv4",
-      "checked_at": "2026-12-07T01:53:23.702000+00:00",
+      "checked_at": "2026-12-08T20:28:33.015181+00:00",
       "check_ok": false,
       "check_detail": "URLError(OSError(101, 'Network is unreachable'))",
       "status": "pending_tv_review"
     }
   ],
   "excluded_candidate_rows": {
-    "ambiguous_url_identity": 26
+    "ambiguous_url_identity": 28
   }
 }
