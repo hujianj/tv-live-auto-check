@@ -1,9 +1,9 @@
 # 电视完整订阅与待复核报告
 
-生成时间：2026-12-13T23:49:23Z
-电视订阅：246 个频道 / 299 条地址。
-严格实测通过：228 个频道 / 270 条地址。
-待电视自行复核：18 个频道 / 29 条真实候选地址。
+生成时间：2026-12-15T05:09:50Z
+电视订阅：256 个频道 / 315 条地址。
+严格实测通过：235 个频道 / 278 条地址。
+待电视自行复核：21 个频道 / 37 条真实候选地址。
 
 待复核地址不是检测成功地址，不进入稳定历史或严格清单。频道名保持不变，便于播放器聚合线路。
 有任意严格成功线路的频道，不补入失败线路；没有成功线路的央视/卫视保留全部合规候选。
@@ -13,32 +13,40 @@
 无
 
 ## 待复核地址
-- CCTV-4 | burningc4_ipv4 | 2026-12-13T23:48:35.646850+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226428/index.m3u8
-- 辽宁卫视 | burningc4_ipv4 | 2026-12-13T23:49:05.681477+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226546/index.m3u8
-- 云南卫视 | burningc4_ipv4 | 2026-12-13T23:48:41.654783+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226444/index.m3u8
-- 兵团卫视 | burningc4_ipv4 | 2026-12-13T23:48:47.655751+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226439/index.m3u8
-- 厦门卫视 | burningc4_ipv4 | 2026-12-13T23:48:35.414696+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ott.mobaibox.com/PLTV/3/224/3221226996/index.m3u8
-- 吉林卫视 | zbds_iptv4_txt | 2026-12-13T23:59:21.271594+00:00 | TimeoutError('URL total budget exceeded') (core retry after first=TimeoutError('URL total budget exceeded while reading media')) | http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-- 吉林卫视 | burningc4_ipv4 | 2026-12-13T23:48:47.660446+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8
-- 四川卫视 | zbds_iptv4_txt | 2026-12-13T23:48:24.607487+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-- 四川卫视 | zbds_iptv4_txt | 2026-12-13T23:48:24.638439+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-- 四川卫视 | burningc4_ipv4 | 2026-12-13T23:48:47.661653+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226338/index.m3u8
-- 宁夏卫视 | zbds_iptv4_txt | 2026-12-13T23:48:24.261925+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-- 宁夏卫视 | zbds_iptv4_txt | 2026-12-13T23:48:24.255679+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-- 宁夏卫视 | zbds_iptv4_txt | 2026-12-13T23:48:24.427604+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-- 宁夏卫视 | burningc4_ipv4 | 2026-12-13T23:48:47.661752+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225632/index.m3u8
-- 广西卫视 | burningc4_ipv4 | 2026-12-13T23:48:53.664674+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226549/index.m3u8
-- 海南卫视 | burningc4_ipv4 | 2026-12-13T23:48:59.673608+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
-- 湖北卫视 | burningc4_ipv4 | 2026-12-13T23:48:59.672990+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8
-- 甘肃卫视 | zbds_iptv4_txt | 2026-12-13T23:48:25.759443+00:00 | segment bad 200 application/octet-stream; charset=utf-8 bytes=131072 checked=1 expansions=2 unknown/mpeg-ts: TS packets found but PAT/PMT video track not observed | http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
-- 甘肃卫视 | burningc4_ipv4 | 2026-12-13T23:49:05.681322+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225633/index.m3u8
-- 西藏卫视 | zbds_iptv4_txt | 2026-12-13T23:48:28.901086+00:00 | segment bad 200 application/octet-stream; charset=utf-8 bytes=131072 checked=2 expansions=4 unknown/mpeg-ts: TS packets found but PAT/PMT video track not observed | http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
-- 西藏卫视 | zbds_iptv4_txt | 2026-12-13T23:48:24.270864+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-- 西藏卫视 | burningc4_ipv4 | 2026-12-13T23:49:05.681991+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225638/index.m3u8
-- 贵州卫视 | zbds_iptv4_txt | 2026-12-13T23:48:24.425128+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-- 贵州卫视 | burningc4_ipv4 | 2026-12-13T23:49:05.682331+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8
-- 重庆卫视 | burningc4_ipv4 | 2026-12-13T23:49:05.682400+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8
-- 陕西卫视 | zbds_iptv4_txt | 2026-12-13T23:48:24.418784+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-- 陕西卫视 | burningc4_ipv4 | 2026-12-13T23:49:05.682555+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225625/index.m3u8
-- 青海卫视 | burningc4_ipv4 | 2026-12-13T23:49:05.682061+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225628/index.m3u8
-- 黑龙江卫视 | burningc4_ipv4 | 2026-12-13T23:49:05.681929+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
+- CCTV-4 | burningc4_ipv4 | 2026-12-15T05:09:02.958470+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226428/index.m3u8
+- CCTV-5 | oktv_comprehensive_php | 2026-12-15T05:20:47.008562+00:00 | URLError(ConnectionRefusedError(111, 'Connection refused')) | http://173.208.212.130:8181/720p/cctv5.m3u8
+- CCTV-5 | burningc4_ipv4 | 2026-12-15T05:09:03.410034+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8
+- CCTV-5+ | burningc4_ipv4 | 2026-12-15T05:09:03.969683+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8
+- CCTV-5+ | oktv_comprehensive_php | 2026-12-15T05:20:47.181410+00:00 | URLError(ConnectionRefusedError(111, 'Connection refused')) | http://173.208.212.130:8181/720p/cctv5p.m3u8
+- CCTV-5+ | iptv_org_cn | 2026-12-15T05:08:51.765352+00:00 | <HTTPError 404: 'Not Found'> | https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
+- 辽宁卫视 | burningc4_ipv4 | 2026-12-15T05:09:32.984539+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226546/index.m3u8
+- 河北卫视 | oktv_comprehensive_php | 2026-12-15T05:20:47.353979+00:00 | URLError(ConnectionRefusedError(111, 'Connection refused')) | http://173.208.212.130:8181/720p/hews.m3u8
+- 河北卫视 | burningc4_ipv4 | 2026-12-15T05:09:26.975526+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226406/index.m3u8
+- 河南卫视 | oktv_comprehensive_php | 2026-12-15T05:20:47.393596+00:00 | URLError(ConnectionRefusedError(111, 'Connection refused')) | http://173.208.212.130:8181/720p/haws.m3u8
+- 河南卫视 | burningc4_ipv4 | 2026-12-15T05:09:26.975949+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8
+- 云南卫视 | burningc4_ipv4 | 2026-12-15T05:09:10.282564+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226444/index.m3u8
+- 兵团卫视 | burningc4_ipv4 | 2026-12-15T05:09:14.959385+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226439/index.m3u8
+- 厦门卫视 | burningc4_ipv4 | 2026-12-15T05:09:02.974231+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ott.mobaibox.com/PLTV/3/224/3221226996/index.m3u8
+- 四川卫视 | zbds_iptv4_txt | 2026-12-15T05:08:53.128850+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+- 四川卫视 | zbds_iptv4_txt | 2026-12-15T05:08:53.130548+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+- 四川卫视 | burningc4_ipv4 | 2026-12-15T05:09:15.983731+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226338/index.m3u8
+- 宁夏卫视 | zbds_iptv4_txt | 2026-12-15T05:08:52.660334+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+- 宁夏卫视 | zbds_iptv4_txt | 2026-12-15T05:08:52.771067+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+- 宁夏卫视 | zbds_iptv4_txt | 2026-12-15T05:08:52.860031+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+- 宁夏卫视 | burningc4_ipv4 | 2026-12-15T05:09:16.289770+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225632/index.m3u8
+- 广西卫视 | burningc4_ipv4 | 2026-12-15T05:09:21.423284+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226549/index.m3u8
+- 海南卫视 | burningc4_ipv4 | 2026-12-15T05:09:27.430424+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
+- 湖北卫视 | burningc4_ipv4 | 2026-12-15T05:09:28.187341+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8
+- 甘肃卫视 | zbds_iptv4_txt | 2026-12-15T05:08:54.185098+00:00 | segment bad 200 application/octet-stream; charset=utf-8 bytes=131072 checked=1 expansions=2 unknown/mpeg-ts: TS packets found but PAT/PMT video track not observed | http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
+- 甘肃卫视 | burningc4_ipv4 | 2026-12-15T05:09:32.984204+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225633/index.m3u8
+- 西藏卫视 | zbds_iptv4_txt | 2026-12-15T05:08:54.853408+00:00 | segment bad 200 application/octet-stream; charset=utf-8 bytes=131072 checked=1 expansions=2 unknown/mpeg-ts: TS packets found but PAT/PMT video track not observed | http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+- 西藏卫视 | zbds_iptv4_txt | 2026-12-15T05:08:52.627429+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+- 西藏卫视 | burningc4_ipv4 | 2026-12-15T05:09:32.984044+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225638/index.m3u8
+- 贵州卫视 | zbds_iptv4_txt | 2026-12-15T05:08:52.936756+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+- 贵州卫视 | burningc4_ipv4 | 2026-12-15T05:09:32.984402+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8
+- 重庆卫视 | burningc4_ipv4 | 2026-12-15T05:09:33.437125+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8
+- 陕西卫视 | zbds_iptv4_txt | 2026-12-15T05:08:52.942059+00:00 | direct video/mp4 bytes=65536 unknown/mp4/fmp4: MP4 container found but no track type observed required=media progress=not-required; frame decode not requested | https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+- 陕西卫视 | burningc4_ipv4 | 2026-12-15T05:09:34.005654+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225625/index.m3u8
+- 青海卫视 | burningc4_ipv4 | 2026-12-15T05:09:34.194561+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225628/index.m3u8
+- 黑龙江卫视 | zbds_iptv4_txt | 2026-12-15T05:08:56.958973+00:00 | URLError(OSError(101, 'Network is unreachable')) | https://idclive.hljtv.com:4430/live/hljws_own.m3u8
+- 黑龙江卫视 | burningc4_ipv4 | 2026-12-15T05:09:34.311852+00:00 | URLError(OSError(101, 'Network is unreachable')) | http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
