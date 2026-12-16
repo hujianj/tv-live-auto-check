@@ -1,6 +1,6 @@
 # Core channel coverage report
 
-Coverage status: incomplete (31/52 target channels)
+Coverage status: incomplete (32/52 target channels)
 A successful maintenance job does not mean all requested channels are available.
 
 Minimum independent URLs per important channel: 1
@@ -16,11 +16,11 @@ Fail on missing important satellite: False
 | CCTV-2 | 2 | 2 | OK |
 | CCTV-3 | 3 | 3 | OK |
 | CCTV-4 | 0 | 0 | MISSING |
-| CCTV-5 | 0 | 0 | MISSING |
+| CCTV-5 | 1 | 1 | OK |
 | CCTV-6 | 2 | 2 | OK |
 | CCTV-7 | 2 | 2 | OK |
-| CCTV-8 | 3 | 3 | OK |
-| CCTV-9 | 1 | 1 | OK |
+| CCTV-8 | 2 | 2 | OK |
+| CCTV-9 | 2 | 2 | OK |
 | CCTV-10 | 2 | 2 | OK |
 | CCTV-11 | 2 | 2 | OK |
 | CCTV-12 | 1 | 1 | OK |
