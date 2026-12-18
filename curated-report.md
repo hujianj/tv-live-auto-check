@@ -2,8 +2,8 @@
 
 This report is generated immediately after curation and before the final published URL recheck. See `final-publish-report.md` for the TV-facing result after recheck.
 
-Pre-recheck candidate lines: 360
-Published channel names: 284
+Pre-recheck candidate lines: 353
+Published channel names: 276
 Stability history URLs loaded: 490
 Home priority URLs loaded: ok=0, failed=0, enabled=False
 
@@ -16,48 +16,48 @@ Home priority URLs loaded: ok=0, failed=0, enabled=False
 
 ### Drop counts
 
-- ambiguous_url_identity: 25
+- ambiguous_url_identity: 26
 
 ### Group limit trims
 
 - none
 
 ## Groups
-- 央视频道: 30
-- 卫视频道: 30
-- 地方频道: 190
-- 影视剧场: 65
+- 央视频道: 35
+- 卫视频道: 28
+- 地方频道: 179
+- 影视剧场: 67
 - 少儿动漫: 1
 - 体育纪实: 18
-- 音乐综艺: 18
+- 音乐综艺: 17
 - 综合娱乐: 8
 
 ## Final published lines by source
 
 | Source | Lines |
 |---|---:|
-| zbds_iptv4_txt | 322 |
-| oktv_comprehensive_php | 22 |
+| zbds_iptv4_txt | 310 |
+| oktv_comprehensive_php | 27 |
 | iptv_org_cn | 10 |
 | free_tv_world | 6 |
 
 ## Top sources per group
 
 ### 央视频道
-- oktv_comprehensive_php: 12
+- oktv_comprehensive_php: 16
 - iptv_org_cn: 10
 - free_tv_world: 6
-- zbds_iptv4_txt: 2
+- zbds_iptv4_txt: 3
 
 ### 卫视频道
-- zbds_iptv4_txt: 20
-- oktv_comprehensive_php: 10
+- zbds_iptv4_txt: 17
+- oktv_comprehensive_php: 11
 
 ### 地方频道
-- zbds_iptv4_txt: 190
+- zbds_iptv4_txt: 179
 
 ### 影视剧场
-- zbds_iptv4_txt: 65
+- zbds_iptv4_txt: 67
 
 ### 少儿动漫
 - zbds_iptv4_txt: 1
@@ -66,7 +66,7 @@ Home priority URLs loaded: ok=0, failed=0, enabled=False
 - zbds_iptv4_txt: 18
 
 ### 音乐综艺
-- zbds_iptv4_txt: 18
+- zbds_iptv4_txt: 17
 
 ### 综合娱乐
 - zbds_iptv4_txt: 8
