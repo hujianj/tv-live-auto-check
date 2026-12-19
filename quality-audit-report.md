@@ -1,17 +1,17 @@
 # Final playlist quality audit
 
 Status: ok
-Rows: 251
-Unique channel names: 218
-Unique canonical channel identities: 218
-Unique URLs: 251
+Rows: 267
+Unique channel names: 225
+Unique canonical channel identities: 225
+Unique URLs: 267
 Strict filter residue count: 0
 Latin/noise-like review count: 0
 Channel unique URL limit violations: 0
 URL identity conflicts: 0
-Unique stream hosts: 72
-Top stream host share: 28.3%
-Top five stream host share: 50.6%
+Unique stream hosts: 74
+Top stream host share: 27.0%
+Top five stream host share: 53.9%
 
 ## Core CCTV quality
 
@@ -24,17 +24,17 @@ Minimum independent hosts per core channel: 1
 | CCTV-2 | 2 | 2 | 2 | OK |
 | CCTV-3 | 3 | 3 | 3 | OK |
 | CCTV-4 | 0 | 0 | 0 | LOW |
-| CCTV-5 | 1 | 1 | 1 | OK |
+| CCTV-5 | 2 | 2 | 2 | OK |
 | CCTV-6 | 2 | 2 | 2 | OK |
 | CCTV-7 | 2 | 2 | 2 | OK |
-| CCTV-8 | 2 | 2 | 2 | OK |
-| CCTV-9 | 1 | 1 | 1 | OK |
+| CCTV-8 | 3 | 3 | 3 | OK |
+| CCTV-9 | 2 | 2 | 2 | OK |
 | CCTV-10 | 2 | 2 | 2 | OK |
 | CCTV-11 | 2 | 2 | 2 | OK |
-| CCTV-12 | 1 | 1 | 1 | OK |
-| CCTV-13 | 1 | 1 | 1 | OK |
+| CCTV-12 | 2 | 2 | 2 | OK |
+| CCTV-13 | 2 | 2 | 2 | OK |
 | CCTV-14 | 2 | 2 | 2 | OK |
-| CCTV-15 | 2 | 2 | 2 | OK |
+| CCTV-15 | 3 | 3 | 3 | OK |
 | CCTV-16 | 1 | 1 | 1 | OK |
 | CCTV-17 | 2 | 2 | 2 | OK |
 | CCTV-5+ | 0 | 0 | 0 | LOW |
@@ -47,16 +47,16 @@ Minimum important satellite independent URLs: 1
 |---|---:|---:|---:|---|
 | 辽宁卫视 | 0 | 0 | 0 | LOW |
 | 河北卫视 | 0 | 0 | 0 | LOW |
-| 河南卫视 | 0 | 0 | 0 | LOW |
+| 河南卫视 | 1 | 1 | 1 | OK |
 | 北京卫视 | 1 | 1 | 1 | OK |
-| 东方卫视 | 3 | 3 | 2 | OK |
+| 东方卫视 | 2 | 2 | 1 | OK |
 | 浙江卫视 | 2 | 2 | 2 | OK |
 | 江苏卫视 | 1 | 1 | 1 | OK |
 | 湖南卫视 | 2 | 2 | 2 | OK |
 | 广东卫视 | 1 | 1 | 1 | OK |
-| 深圳卫视 | 1 | 1 | 1 | OK |
+| 深圳卫视 | 2 | 2 | 2 | OK |
 | 天津卫视 | 1 | 1 | 1 | OK |
-| 山西卫视 | 0 | 0 | 0 | LOW |
+| 山西卫视 | 1 | 1 | 1 | OK |
 | 内蒙古卫视 | 1 | 1 | 1 | OK |
 | 吉林卫视 | 1 | 1 | 1 | OK |
 | 黑龙江卫视 | 0 | 0 | 0 | LOW |
@@ -84,28 +84,28 @@ Minimum important satellite independent URLs: 1
 
 | Host | Rows | Share |
 |---|---:|---:|
-| live.metshop.top | 71 | 28.3% |
-| 173.208.212.130 | 22 | 8.8% |
-| 74.91.26.218 | 14 | 5.6% |
-| jwcdnqx.hebyun.com.cn | 10 | 4.0% |
-| stream5.jlntv.cn | 10 | 4.0% |
-| stream.hrbtv.net | 8 | 3.2% |
-| stream8.jlntv.cn | 8 | 3.2% |
-| l.cztvcloud.com | 8 | 3.2% |
-| play.kankanlive.com | 5 | 2.0% |
-| live-auth.51kandianshi.com | 5 | 2.0% |
+| live.metshop.top | 72 | 27.0% |
+| 173.208.212.130 | 26 | 9.7% |
+| l.cztvcloud.com | 22 | 8.2% |
+| 74.91.26.218 | 14 | 5.2% |
+| stream5.jlntv.cn | 10 | 3.7% |
+| stream.hrbtv.net | 8 | 3.0% |
+| stream8.jlntv.cn | 7 | 2.6% |
+| gmxw.7766.org | 6 | 2.2% |
+| jwcdnqx.hebyun.com.cn | 5 | 1.9% |
+| play.kankanlive.com | 5 | 1.9% |
 
 ## Family playlist audit
 
 Status: ok
-Rows: 246
-Unique URLs: 246
+Rows: 262
+Unique URLs: 262
 
 ## Warnings
 
 - core CCTV channels below independent URL minimum: CCTV-4=0, CCTV-5+=0
-- important satellite channels below independent URL minimum: 辽宁卫视=0, 河北卫视=0, 河南卫视=0, 山西卫视=0, 黑龙江卫视=0, 湖北卫视=0, 广西卫视=0, 海南卫视=0, 重庆卫视=0, 四川卫视=0, 贵州卫视=0, 云南卫视=0, 西藏卫视=0, 陕西卫视=0, 青海卫视=0, 宁夏卫视=0, 兵团卫视=0, 厦门卫视=0
-- core channels below independent host minimum: CCTV-4=0, CCTV-5+=0, 辽宁卫视=0, 河北卫视=0, 河南卫视=0, 山西卫视=0, 黑龙江卫视=0, 湖北卫视=0, 广西卫视=0, 海南卫视=0, 重庆卫视=0, 四川卫视=0, 贵州卫视=0, 云南卫视=0, 西藏卫视=0, 陕西卫视=0, 青海卫视=0, 宁夏卫视=0, 兵团卫视=0, 厦门卫视=0
-- core CCTV channels below independent URL warning target: CCTV-1=2, CCTV-2=2, CCTV-3=3, CCTV-5=1, CCTV-6=2, CCTV-7=2, CCTV-8=2, CCTV-9=1, CCTV-10=2, CCTV-11=2, CCTV-12=1, CCTV-13=1, CCTV-14=2, CCTV-15=2, CCTV-16=1, CCTV-17=2
-- important satellite channels below independent URL warning target: 北京卫视=1, 东方卫视=3, 浙江卫视=2, 江苏卫视=1, 湖南卫视=2, 广东卫视=1, 深圳卫视=1, 天津卫视=1, 内蒙古卫视=1, 吉林卫视=1, 安徽卫视=2, 东南卫视=1, 江西卫视=1, 山东卫视=1, 甘肃卫视=1, 新疆卫视=1
-- core channels below independent host warning target: CCTV-1=2, CCTV-2=2, CCTV-5=1, CCTV-6=2, CCTV-7=2, CCTV-8=2, CCTV-9=1, CCTV-10=2, CCTV-11=2, CCTV-12=1, CCTV-13=1, CCTV-14=2, CCTV-15=2, CCTV-16=1, CCTV-17=2, 北京卫视=1, 东方卫视=2, 浙江卫视=2, 江苏卫视=1, 湖南卫视=2, 广东卫视=1, 深圳卫视=1, 天津卫视=1, 内蒙古卫视=1, 吉林卫视=1, 安徽卫视=2, 东南卫视=1, 江西卫视=1, 山东卫视=1, 甘肃卫视=1, 新疆卫视=1
+- important satellite channels below independent URL minimum: 辽宁卫视=0, 河北卫视=0, 黑龙江卫视=0, 湖北卫视=0, 广西卫视=0, 海南卫视=0, 重庆卫视=0, 四川卫视=0, 贵州卫视=0, 云南卫视=0, 西藏卫视=0, 陕西卫视=0, 青海卫视=0, 宁夏卫视=0, 兵团卫视=0, 厦门卫视=0
+- core channels below independent host minimum: CCTV-4=0, CCTV-5+=0, 辽宁卫视=0, 河北卫视=0, 黑龙江卫视=0, 湖北卫视=0, 广西卫视=0, 海南卫视=0, 重庆卫视=0, 四川卫视=0, 贵州卫视=0, 云南卫视=0, 西藏卫视=0, 陕西卫视=0, 青海卫视=0, 宁夏卫视=0, 兵团卫视=0, 厦门卫视=0
+- core CCTV channels below independent URL warning target: CCTV-1=2, CCTV-2=2, CCTV-3=3, CCTV-5=2, CCTV-6=2, CCTV-7=2, CCTV-8=3, CCTV-9=2, CCTV-10=2, CCTV-11=2, CCTV-12=2, CCTV-13=2, CCTV-14=2, CCTV-15=3, CCTV-16=1, CCTV-17=2
+- important satellite channels below independent URL warning target: 河南卫视=1, 北京卫视=1, 东方卫视=2, 浙江卫视=2, 江苏卫视=1, 湖南卫视=2, 广东卫视=1, 深圳卫视=2, 天津卫视=1, 山西卫视=1, 内蒙古卫视=1, 吉林卫视=1, 安徽卫视=2, 东南卫视=1, 江西卫视=1, 山东卫视=1, 甘肃卫视=1, 新疆卫视=1
+- core channels below independent host warning target: CCTV-1=2, CCTV-2=2, CCTV-5=2, CCTV-6=2, CCTV-7=2, CCTV-9=2, CCTV-10=2, CCTV-11=2, CCTV-12=2, CCTV-13=2, CCTV-14=2, CCTV-16=1, CCTV-17=2, 河南卫视=1, 北京卫视=1, 东方卫视=1, 浙江卫视=2, 江苏卫视=1, 湖南卫视=2, 广东卫视=1, 深圳卫视=2, 天津卫视=1, 山西卫视=1, 内蒙古卫视=1, 吉林卫视=1, 安徽卫视=2, 东南卫视=1, 江西卫视=1, 山东卫视=1, 甘肃卫视=1, 新疆卫视=1
