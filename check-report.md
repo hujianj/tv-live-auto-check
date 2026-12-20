@@ -1,9 +1,9 @@
 # IPTV source verification report
 
-Generated: 2026-12-19 23:02:29
-Generated UTC: 2026-12-19T23:02:29Z
-Generated Beijing: 2026-12-20 07:02:29 Asia/Shanghai
-Elapsed: 63.5s
+Generated: 2026-12-20 14:34:24
+Generated UTC: 2026-12-20T14:34:24Z
+Generated Beijing: 2026-12-20 22:34:24 Asia/Shanghai
+Elapsed: 72.3s
 Sources configured: 43 (enabled=34, recovery=2, disabled=7)
 Sources probed: 36
 Sources fetched OK: 32
@@ -11,18 +11,18 @@ Sources with parsed rows (before policy filters): 28
 Sources with media-eligible candidates: 7
 Network scope: current_execution_environment; no region or home-broadband qualification
 Channel scope: domestic_chinese
-Parsed candidates: 31513
-Policy-excluded candidates (not media-checked): 30625
-Eligible candidates before URL deduplication: 888
-Unique name+URL candidates: 528
-Unique stream URLs: 514
-Checked unique stream URLs: 514
+Parsed candidates: 31461
+Policy-excluded candidates (not media-checked): 30593
+Eligible candidates before URL deduplication: 868
+Unique name+URL candidates: 517
+Unique stream URLs: 504
+Checked unique stream URLs: 504
 Checked all unique URLs: True
-Playable channel names: 264
-Playable unique URLs: 320
-Playable name+URL lines: 333
-Playable URLs found (legacy line count): 333
-Pre-curated published playable lines: 333
+Playable channel names: 285
+Playable unique URLs: 359
+Playable name+URL lines: 372
+Playable URLs found (legacy line count): 372
+Pre-curated published playable lines: 372
 
 ## Source fetch status
 
@@ -30,14 +30,14 @@ The legacy contributed CSV flag means parsed rows, not permission approval or fi
 
 | Source | Mode | Fetch | Has parsed rows | Parsed | Media eligible | Bytes | Truncated | Error |
 |---|---|---:|---:|---:|---:|---:|---:|---|
-| iyouhun_zb | enabled | OK | YES | 7263 | 0 | 542699 | False |  |
-| zbds_iptv4_txt | enabled | OK | YES | 432 | 422 | 37738 | False |  |
+| iyouhun_zb | enabled | OK | YES | 7265 | 0 | 542682 | False |  |
+| zbds_iptv4_txt | enabled | OK | YES | 421 | 411 | 36983 | False |  |
 | guovin_all | enabled | OK | YES | 1456 | 0 | 396412 | False |  |
 | guovin_ipv4 | enabled | OK | YES | 398 | 0 | 106329 | False |  |
 | guovin_ipv6 | enabled | OK | YES | 1215 | 0 | 330476 | False |  |
 | suxuang_ipv4 | enabled | OK | YES | 1189 | 0 | 268845 | False |  |
 | suxuang_ipv6 | enabled | OK | YES | 815 | 0 | 200521 | False |  |
-| zbds_iptv4_m3u | enabled | OK | YES | 328 | 321 | 79876 | False |  |
+| zbds_iptv4_m3u | enabled | OK | YES | 319 | 312 | 78118 | False |  |
 | burningc4_ipv4 | enabled | OK | YES | 58 | 58 | 8021 | False |  |
 | vamoschuck_m3u | enabled | OK | YES | 786 | 0 | 147124 | False |  |
 | zbds_iptv6_txt | enabled | OK | YES | 2 | 0 | 267 | False |  |
@@ -47,20 +47,20 @@ The legacy contributed CSV flag means parsed rows, not permission approval or fi
 | kimentanm_aptv | enabled | OK | YES | 121 | 0 | 22334 | False |  |
 | bigbiggrandg_gather | enabled | OK | YES | 1900 | 0 | 329793 | False |  |
 | yang_gather | enabled | OK | YES | 123 | 0 | 26227 | False |  |
-| iptv_org_all | enabled | OK | YES | 10829 | 18 | 2636913 | False |  |
-| epg_cn | enabled | OK | YES | 1748 | 0 | 551304 | False |  |
-| epg_hk | enabled | OK | YES | 45 | 0 | 14379 | False |  |
+| iptv_org_all | enabled | OK | YES | 10820 | 18 | 2632571 | False |  |
+| epg_cn | enabled | OK | YES | 1721 | 0 | 541373 | False |  |
+| epg_hk | enabled | OK | YES | 45 | 0 | 14392 | False |  |
 | epg_mo | enabled | OK | YES | 19 | 0 | 6134 | False |  |
-| epg_tw | enabled | OK | YES | 57 | 0 | 18033 | False |  |
+| epg_tw | enabled | OK | YES | 57 | 0 | 18037 | False |  |
 | iptv_org_tw | enabled | OK | YES | 31 | 0 | 5870 | False |  |
 | epg_sg | enabled | OK | YES | 14 | 0 | 4317 | False |  |
-| epg_my | enabled | OK | YES | 30 | 0 | 9587 | False |  |
+| epg_my | enabled | OK | YES | 32 | 0 | 10215 | False |  |
 | free_tv_world | enabled | OK | YES | 2189 | 20 | 588841 | False |  |
 | mursor_yy | enabled | FAIL | NO | 0 | 0 | 0 | False | PublicURLPolicyError('DNS resolution failed for gongdian.top: [Errno -5] No address associated with hostname') |
 | mursor_bililive | enabled | FAIL | NO | 0 | 0 | 0 | False | PublicURLPolicyError('DNS resolution failed for gongdian.top: [Errno -5] No address associated with hostname') |
 | freetv_huya | recovery | FAIL | NO | 0 | 0 | 0 | False | <HTTPError 402: 'Payment Required'> |
 | freetv_douyu | recovery | FAIL | NO | 0 | 0 | 0 | False | <HTTPError 402: 'Payment Required'> |
-| iptv_org_cn | enabled | OK | YES | 138 | 18 | 33673 | False |  |
+| iptv_org_cn | enabled | OK | YES | 138 | 18 | 33680 | False |  |
 | tvapp_catalog | enabled | OK | NO | 0 | 0 | 35750 | False | catalog only; child links not fetched or executed |
 | qist_catalog | enabled | OK | NO | 0 | 0 | 5067 | False | catalog only; child links not fetched or executed |
 | yingshitv_catalog | enabled | OK | NO | 0 | 0 | 2788 | False | catalog only; child links not fetched or executed |
@@ -71,8 +71,8 @@ The legacy contributed CSV flag means parsed rows, not permission approval or fi
 
 | Source | Lines |
 |---|---:|
-| zbds_iptv4_txt | 286 |
-| oktv_comprehensive_php | 30 |
+| zbds_iptv4_txt | 330 |
+| oktv_comprehensive_php | 25 |
 | iptv_org_cn | 10 |
 | free_tv_world | 7 |
 
@@ -85,10 +85,8 @@ The legacy contributed CSV flag means parsed rows, not permission approval or fi
 - 央视频道 / CCTV-11 / iptv_org_cn
 - 央视频道 / CCTV-11 / oktv_comprehensive_php
 - 央视频道 / CCTV-12 / iptv_org_cn
-- 央视频道 / CCTV-12 / oktv_comprehensive_php
 - 央视频道 / CCTV-13 / zbds_iptv4_txt
 - 央视频道 / CCTV-13 / iptv_org_cn
-- 央视频道 / CCTV-13 / oktv_comprehensive_php
 - 央视频道 / CCTV-14 / free_tv_world
 - 央视频道 / CCTV-14 / oktv_comprehensive_php
 - 央视频道 / CCTV-15 / iptv_org_cn
@@ -104,14 +102,10 @@ The legacy contributed CSV flag means parsed rows, not permission approval or fi
 - 央视频道 / CCTV-4中文国际（亚） / free_tv_world
 - 央视频道 / CCTV-4中文国际（欧） / free_tv_world
 - 央视频道 / CCTV-4亚洲 / oktv_comprehensive_php
-- 央视频道 / CCTV-5 / zbds_iptv4_txt
-- 央视频道 / CCTV-5 / oktv_comprehensive_php
-- 央视频道 / CCTV-5+ / oktv_comprehensive_php
 - 央视频道 / CCTV-6 / free_tv_world
 - 央视频道 / CCTV-6 / oktv_comprehensive_php
 - 央视频道 / CCTV-7 / iptv_org_cn
 - 央视频道 / CCTV-7 / oktv_comprehensive_php
-- 央视频道 / CCTV-8 / zbds_iptv4_txt
 - 央视频道 / CCTV-8 / iptv_org_cn
 - 央视频道 / CCTV-8 / oktv_comprehensive_php
 - 央视频道 / CCTV-9 / free_tv_world
@@ -126,35 +120,41 @@ The legacy contributed CSV flag means parsed rows, not permission approval or fi
 - 卫视频道 / 北京卫视 / oktv_comprehensive_php
 - 卫视频道 / 吉林卫视 / zbds_iptv4_txt
 - 卫视频道 / 天津卫视 / oktv_comprehensive_php
-- 卫视频道 / 安徽卫视 / zbds_iptv4_txt
 - 卫视频道 / 安徽卫视 / oktv_comprehensive_php
 - 卫视频道 / 山东卫视 / oktv_comprehensive_php
-- 卫视频道 / 山西卫视 / zbds_iptv4_txt
 - 卫视频道 / 广东卫视 / zbds_iptv4_txt
 - 卫视频道 / 广东卫视 / oktv_comprehensive_php
 - 卫视频道 / 延边卫视 / zbds_iptv4_txt
 - 卫视频道 / 延边卫视 / zbds_iptv4_txt
+- 卫视频道 / 延边卫视 / zbds_iptv4_txt
 - 卫视频道 / 江苏卫视 / oktv_comprehensive_php
-- 卫视频道 / 江西卫视 / zbds_iptv4_txt
-- 卫视频道 / 河南卫视 / oktv_comprehensive_php
 - 卫视频道 / 浙江卫视 / zbds_iptv4_txt
 - 卫视频道 / 浙江卫视 / zbds_iptv4_txt
 - 卫视频道 / 浙江卫视 / zbds_iptv4_txt
 - 卫视频道 / 浙江卫视 / zbds_iptv4_txt
 - 卫视频道 / 浙江卫视 / oktv_comprehensive_php
-- 卫视频道 / 深圳卫视 / zbds_iptv4_txt
 - 卫视频道 / 深圳卫视 / oktv_comprehensive_php
 - 卫视频道 / 湖南卫视 / zbds_iptv4_txt
 - 卫视频道 / 湖南卫视 / oktv_comprehensive_php
-- 卫视频道 / 甘肃卫视 / zbds_iptv4_txt
 - 地方频道 / FZTV-1News新闻综合频道 / free_tv_world
 - 地方频道 / 七台河新闻综合 / zbds_iptv4_txt
 - 地方频道 / 万荣综合 / zbds_iptv4_txt
+- 地方频道 / 上虞文化影院 / zbds_iptv4_txt
+- 地方频道 / 上虞新商都 / zbds_iptv4_txt
+- 地方频道 / 上虞新闻综合 / zbds_iptv4_txt
 - 地方频道 / 东莞新闻综合 / zbds_iptv4_txt
 - 地方频道 / 中国蓝新闻 / zbds_iptv4_txt
 - 地方频道 / 乐至综合 / zbds_iptv4_txt
 - 地方频道 / 九台综合 / zbds_iptv4_txt
+- 地方频道 / 云和新闻综合 / zbds_iptv4_txt
+- 地方频道 / 云和新闻综合 / zbds_iptv4_txt
 - 地方频道 / 云霄综合 / zbds_iptv4_txt
 - 地方频道 / 云霄综合 / zbds_iptv4_txt
 - 地方频道 / 云霄综合 / zbds_iptv4_txt
 - 地方频道 / 井研综合 / zbds_iptv4_txt
+- 地方频道 / 亳州农村 / zbds_iptv4_txt
+- 地方频道 / 亳州农村 / zbds_iptv4_txt
+- 地方频道 / 任丘综合 / zbds_iptv4_txt
+- 地方频道 / 余姚姚江文化 / zbds_iptv4_txt
+- 地方频道 / 余姚姚江文化 / zbds_iptv4_txt
+- 地方频道 / 余姚新闻综合 / zbds_iptv4_txt
