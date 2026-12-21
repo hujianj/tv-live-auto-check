@@ -2,37 +2,37 @@
 
 Status: ok
 Measurement scope: publication payload files only; summary, this report, and the manifest are checked separately
-Working-tree payload bytes: 296732
-Unique payload blob bytes: 239686
+Working-tree payload bytes: 308581
+Unique payload blob bytes: 250726
 Max unique payload blob bytes: 2500000
 TXT alias same hash: True
 Family TXT alias same hash: True
-Duplicate TXT working-tree bytes: 32786
+Duplicate TXT working-tree bytes: 33334
 
 ## Public files
 
 | File | Bytes | SHA256 | Git blob |
 |---|---:|---|---|
-| live-curated.txt | 16393 | ca21d850b3a3f3519901af66d1eebda7bb8d98b98c651be0cb2f59c072fe253a | 51088da049b860cbd15dbed94b8a8811b1bbcfa0 |
-| live.txt | 16393 | ca21d850b3a3f3519901af66d1eebda7bb8d98b98c651be0cb2f59c072fe253a | 51088da049b860cbd15dbed94b8a8811b1bbcfa0 |
-| live-verified.txt | 16393 | ca21d850b3a3f3519901af66d1eebda7bb8d98b98c651be0cb2f59c072fe253a | 51088da049b860cbd15dbed94b8a8811b1bbcfa0 |
-| ku9-live.txt | 19416 | 46b1eab307c9335a185cb848a4f8720993b163b3a9f57175721fbc1ec13d9682 | 61d706f446c7dd4d3a52f13bca7f655dfd0d87e9 |
-| live.m3u | 31936 | 74c5feae64285b49cd40e941906fae27ad0644374495d29cecd312f9da457a98 | c889bc5b07a3b12bc6eaee90ad32d55dcedd2cb2 |
-| ku9-family.txt | 16066 | 7e7249d57b046278628fcc260bca58e9da1434b2bc143ca4dd2455494bcca36a | d35d2140bcef3c8b1804cad68ce1eaf5047bcbd6 |
-| live-family.txt | 16066 | 7e7249d57b046278628fcc260bca58e9da1434b2bc143ca4dd2455494bcca36a | d35d2140bcef3c8b1804cad68ce1eaf5047bcbd6 |
-| family.m3u | 31302 | a0fab09190e9aa340534091f9fef66625399ae57e7ad34526bbfe28c5f8ab9a6 | aef87c4779b6cc14be6de2a1dbea34380b2c6c46 |
-| final-publish-report.md | 10970 | a4337adf628b379cf6c6012ed9766817a15e62b2640ca9f93c04b55471e9f85a | 6f6f8b83db78ca9e36af77121ccaec722af71c9c |
-| coverage-report.md | 2185 | 2dbe55eeea4d98cf3bc3e29a3d05d27e355b2dde371a36581c4798c09523d21e | 498ad75ca3bb08e433a59718b0476dc7148426fb |
-| quality-audit-report.md | 4682 | 410380a48215d294216a16a6fb65787b812b2beb0b50f5d4c56ed951059766e5 | 890c0a6a70232b28ac178d949020c47dc1b188dd |
-| publish-guard-report.md | 1519 | 309bdfb68705277b2c4ad284a7e6df1ebe6ffbb9982146f43370a30f1390a22b | a22f3a6a46a0c4caa6fb0cf1017986f64174c0d7 |
-| published-recheck-report.md | 23210 | ca5324b1328c85633a19b03f3a8f9d193bb5996127efa46c912055151cf0d2a0 | 1d43e6d2b613bcb1598baffa6afb6bb4b4bc1901 |
-| source-report.md | 8194 | d4e08e4292fad41572b78dcf492808545c40c88dcded5ddb8f29d19b3c36fd4e | 67f8b3515ae41790f52555deb2dfc499d88cc8f8 |
-| check-report.md | 8194 | d4e08e4292fad41572b78dcf492808545c40c88dcded5ddb8f29d19b3c36fd4e | 67f8b3515ae41790f52555deb2dfc499d88cc8f8 |
-| curated-report.md | 1834 | e29be898effaf9eb6d0ae7f187af7aff58773ca62249c65ecd1b4c8cd3d72bcb | 608b81cd8cfcec422143a4cee0adaa34570949d0 |
-| sources_status.csv | 4243 | 07bfbf9f3e7f50d2cd4d785441ce45264d48334d393802660efb95da97f2ae2f | 77ccad609c93d427bac88013c3ee5b3b271bfda2 |
-| tv-coverage.m3u | 44483 | a95c456b8cc92cc651faea44b058f74dfc76f0a69ee7b74f1cd4b82b2dadd7b8 | 4a1777c5e6f36ce45597d2a257c30a173ae4446c |
-| tv-review-report.json | 14619 | 72b7d2764a9a397a5512daa37013c736d8e90e3cc9452a57313c5da4704d4e7d | cfe5e9b10316aa432334f6ed3cc4412e8b1db9f5 |
-| tv-review-report.md | 8634 | a053e39c49e0a0d32ffa130929fd08575ddeaab22e3c2ef9ddc6d4507f18edd6 | 0afac86036dce674b4f9426176618ba67d65cacc |
+| live-curated.txt | 16667 | 5a7cc1fb1ae4bc24d00b3ad3b462dd7e0cc8bec62d229ea903a16b9a14333fcd | 597e151cb9bd42c8f0384284a43222dd8ee6d326 |
+| live.txt | 16667 | 5a7cc1fb1ae4bc24d00b3ad3b462dd7e0cc8bec62d229ea903a16b9a14333fcd | 597e151cb9bd42c8f0384284a43222dd8ee6d326 |
+| live-verified.txt | 16667 | 5a7cc1fb1ae4bc24d00b3ad3b462dd7e0cc8bec62d229ea903a16b9a14333fcd | 597e151cb9bd42c8f0384284a43222dd8ee6d326 |
+| ku9-live.txt | 20187 | 10068e6d46bda70a4676f1f2cab46c9b68f132feb333baf611de5046743f7398 | d1826b3c6dfc131ee3dce93283677886dae2ff0c |
+| live.m3u | 32336 | d259ba24b7e40081685d0b67d6a0354ed1e904d417c36f608f26148e00792e9c | 63d45d3a2350ebc7836ac9f0d317894ed15cb888 |
+| ku9-family.txt | 16397 | d1d0f9712f1106fd5f58d99c968b298685028ef85252d68996ea36bd5b8370b8 | bae9b5584635f10091ba49afff19ddf7f2750225 |
+| live-family.txt | 16397 | d1d0f9712f1106fd5f58d99c968b298685028ef85252d68996ea36bd5b8370b8 | bae9b5584635f10091ba49afff19ddf7f2750225 |
+| family.m3u | 31821 | 697536b1e0b123a24c1f0433c5e209ca78e286d3ae8f03d56a73e36b21be60a9 | 62a9ae5b8e01703d3e23eb8c012378d3dbd598ff |
+| final-publish-report.md | 11386 | 7b32c1be5bf3cb841415ccd66bf446b95a17404446910679af237cdfa5b91b3d | d5125c18f54690897e0d078bdf0982aca87058d8 |
+| coverage-report.md | 2200 | 2c422ce9df0788112f8837bc72b1fc92759f083c8edacd1235a88e559daafb47 | dcdc4ba10a5aabb8ad6619e3ef03f4625b36d7a7 |
+| quality-audit-report.md | 4705 | 276639ea6b71871feeff5d84457cf751cef640ce0ea62f1219828e3d754feac3 | f1b1227d70a7b74a290eb0a61b2bc2e34eced2dd |
+| publish-guard-report.md | 1484 | dbbc92ee52d4167a491225d5d9a5fe2a563d8a05df893a7bcac9e963dff5f20b | 7773429bc5f501f4a32ad37e0e0e61f410606a02 |
+| published-recheck-report.md | 26884 | e05ae5e6370257bfba4348ec34126f7112e92160dfc7c6e7e11e43cfa393654b | 67f16dc8ba80c54e797f638c9777f6ab55be3c50 |
+| source-report.md | 8124 | dcbe8e5d4b04c6d6c2cb2246dd6228346a828d986ed21702ca2359054f301401 | 635dc451be76b47a790d08b975eaf747ecdf2f84 |
+| check-report.md | 8124 | dcbe8e5d4b04c6d6c2cb2246dd6228346a828d986ed21702ca2359054f301401 | 635dc451be76b47a790d08b975eaf747ecdf2f84 |
+| curated-report.md | 1834 | eb8771043a7dfde786d86e7de02fb7f280d4f7714d8f99e3ca2c692e34671934 | fde3fc12a309cdd99a2ba8823fc9cc8809bca76e |
+| sources_status.csv | 4183 | 27292a6b25023d0bdf2b2b68369c24b13c8d70f5761ed6d77fda09134c5514e9 | 7e2872272959a96881fd7d8a17b9c55dc019f786 |
+| tv-coverage.m3u | 45983 | d8427b25a156b1ceb6311d859f6a164c05ed6a8109f05190e8125fb621878799 | 9dc03aabdf5de19e260c94ade6cc7c095dce8bd5 |
+| tv-review-report.json | 16845 | 49f5c310eee37df425fc5fec3e9014cdff2cfef00da0c54bf5b4d9f63277a126 | c0ccb6717529a81f586a57751c91a69500f2320b |
+| tv-review-report.md | 9690 | 23dfbad4cf60d31359d1ee4d7a62cd6de449fcce858f03745d3b502a9193f183 | fe44370ce840825c83b513e27f39c7a5e1f613e1 |
 
 ## Warnings
 
