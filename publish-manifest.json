@@ -4,99 +4,99 @@
   "manifest_file": "publish-manifest.json",
   "manifest_self_hash_excluded": true,
   "source_summary": {
-    "generated_utc": "2026-12-21T17:56:44Z",
-    "generated_beijing": "2026-12-22 01:56:44 Asia/Shanghai",
-    "final_primary_published_lines": 252
+    "generated_utc": "2026-12-22T02:10:39Z",
+    "generated_beijing": "2026-12-22 10:10:39 Asia/Shanghai",
+    "final_primary_published_lines": 233
   },
   "file_count": 22,
   "files": {
     "live-curated.txt": {
-      "bytes": 16667,
-      "sha256": "5a7cc1fb1ae4bc24d00b3ad3b462dd7e0cc8bec62d229ea903a16b9a14333fcd"
+      "bytes": 15259,
+      "sha256": "15698a42eb65666590c59b948e2fec5397a71c3f77bc9c172be61a66896a2c9e"
     },
     "live.txt": {
-      "bytes": 16667,
-      "sha256": "5a7cc1fb1ae4bc24d00b3ad3b462dd7e0cc8bec62d229ea903a16b9a14333fcd"
+      "bytes": 15259,
+      "sha256": "15698a42eb65666590c59b948e2fec5397a71c3f77bc9c172be61a66896a2c9e"
     },
     "live-verified.txt": {
-      "bytes": 16667,
-      "sha256": "5a7cc1fb1ae4bc24d00b3ad3b462dd7e0cc8bec62d229ea903a16b9a14333fcd"
+      "bytes": 15259,
+      "sha256": "15698a42eb65666590c59b948e2fec5397a71c3f77bc9c172be61a66896a2c9e"
     },
     "ku9-live.txt": {
-      "bytes": 20187,
-      "sha256": "10068e6d46bda70a4676f1f2cab46c9b68f132feb333baf611de5046743f7398"
+      "bytes": 18510,
+      "sha256": "d1ee4fc71bc0614e33d35bfab026a4dbbcf6740754d22e626a5e9fa41e54e0e8"
     },
     "live.m3u": {
-      "bytes": 32336,
-      "sha256": "d259ba24b7e40081685d0b67d6a0354ed1e904d417c36f608f26148e00792e9c"
+      "bytes": 29661,
+      "sha256": "ebda6b220d59778f437f548c658d946e7ce2887124fb508ec8e84f633cf517ac"
     },
     "ku9-family.txt": {
-      "bytes": 16397,
-      "sha256": "d1d0f9712f1106fd5f58d99c968b298685028ef85252d68996ea36bd5b8370b8"
+      "bytes": 15001,
+      "sha256": "2946bdfddf638dbefd4a707add5a392f4c400abbc5be1b1cb68c8cee5fcdf83f"
     },
     "live-family.txt": {
-      "bytes": 16397,
-      "sha256": "d1d0f9712f1106fd5f58d99c968b298685028ef85252d68996ea36bd5b8370b8"
+      "bytes": 15001,
+      "sha256": "2946bdfddf638dbefd4a707add5a392f4c400abbc5be1b1cb68c8cee5fcdf83f"
     },
     "family.m3u": {
-      "bytes": 31821,
-      "sha256": "697536b1e0b123a24c1f0433c5e209ca78e286d3ae8f03d56a73e36b21be60a9"
+      "bytes": 29158,
+      "sha256": "ec6f6350fa653252917339f91805cfb10e855cb1cac52f62b4ed834dfaeb197b"
     },
     "final-publish-report.md": {
-      "bytes": 11386,
-      "sha256": "7b32c1be5bf3cb841415ccd66bf446b95a17404446910679af237cdfa5b91b3d"
+      "bytes": 11345,
+      "sha256": "f72d7faaa2d085b6d251426651d77c437c5b082e74aef3cc792f4303e2c2a71c"
     },
     "coverage-report.md": {
-      "bytes": 2200,
-      "sha256": "2c422ce9df0788112f8837bc72b1fc92759f083c8edacd1235a88e559daafb47"
+      "bytes": 2195,
+      "sha256": "7c434635543214fc958968d2eec9f00a15a50d08fe8547a1ed98d3511898c5e7"
     },
     "quality-audit-report.md": {
-      "bytes": 4705,
-      "sha256": "276639ea6b71871feeff5d84457cf751cef640ce0ea62f1219828e3d754feac3"
+      "bytes": 4749,
+      "sha256": "31bae16f4ee1bf3ac89242a440cd479aa60bebb1c491839f4c3ef5951e666a9e"
     },
     "publish-guard-report.md": {
-      "bytes": 1484,
-      "sha256": "dbbc92ee52d4167a491225d5d9a5fe2a563d8a05df893a7bcac9e963dff5f20b"
+      "bytes": 1508,
+      "sha256": "a94e18d5e3c9b39872f3d3ad5a264b85f0da83ed844ba7bc173701353dff4b4a"
     },
     "published-recheck-report.md": {
-      "bytes": 26884,
-      "sha256": "e05ae5e6370257bfba4348ec34126f7112e92160dfc7c6e7e11e43cfa393654b"
+      "bytes": 26780,
+      "sha256": "8ebe4554c038472c2969b8d0567d952ea76579a97d2c14ba61b4b8edf6547057"
     },
     "source-report.md": {
-      "bytes": 8124,
-      "sha256": "dcbe8e5d4b04c6d6c2cb2246dd6228346a828d986ed21702ca2359054f301401"
+      "bytes": 8189,
+      "sha256": "521fbf5e8a4fb92e6caef2087aa999307169fe219f5412e5e10eec7250cf9f5b"
     },
     "check-report.md": {
-      "bytes": 8124,
-      "sha256": "dcbe8e5d4b04c6d6c2cb2246dd6228346a828d986ed21702ca2359054f301401"
+      "bytes": 8189,
+      "sha256": "521fbf5e8a4fb92e6caef2087aa999307169fe219f5412e5e10eec7250cf9f5b"
     },
     "curated-report.md": {
       "bytes": 1834,
-      "sha256": "eb8771043a7dfde786d86e7de02fb7f280d4f7714d8f99e3ca2c692e34671934"
+      "sha256": "9b0860a4c0a3a2ffd06d84b5e725393b9e3c6bb7a4f040dc8b498ed1677ba471"
     },
     "sources_status.csv": {
-      "bytes": 4183,
-      "sha256": "27292a6b25023d0bdf2b2b68369c24b13c8d70f5761ed6d77fda09134c5514e9"
+      "bytes": 4243,
+      "sha256": "a98daabfc8583b5aed942c9484f663d0a93e4b816aeefd42c9a84a4d807e3508"
     },
     "tv-coverage.m3u": {
-      "bytes": 45983,
-      "sha256": "d8427b25a156b1ceb6311d859f6a164c05ed6a8109f05190e8125fb621878799"
+      "bytes": 42259,
+      "sha256": "c3b5f575c2c81cc0a0a82d84f1dc85a29b81aef63a35fd0fb6608cca8b7a621e"
     },
     "tv-review-report.json": {
-      "bytes": 16845,
-      "sha256": "49f5c310eee37df425fc5fec3e9014cdff2cfef00da0c54bf5b4d9f63277a126"
+      "bytes": 15190,
+      "sha256": "3a8db553bc42d6b5168f9d81e828c4f5f5e0f68e3f76ff9db5099b523bb49b78"
     },
     "tv-review-report.md": {
-      "bytes": 9690,
-      "sha256": "23dfbad4cf60d31359d1ee4d7a62cd6de449fcce858f03745d3b502a9193f183"
+      "bytes": 8620,
+      "sha256": "189453c7eef5f260885480d90552d5c400f07534ba4ac6c304607c123f31bb5a"
     },
     "full-check-summary.json": {
-      "bytes": 67105,
-      "sha256": "106c108eec267792b8a49c6541f007e2088d7aff6b63448a138484271ce596a5"
+      "bytes": 66896,
+      "sha256": "ddbec2c89f09759fa515929ec82315e665d8f39ba5db85ed574386de7671a14e"
     },
     "publish-size-report.md": {
       "bytes": 3367,
-      "sha256": "0e1cbb16c30c48678b3f8a4bb727c7f5e134c3522901f9f55d25b8b28df6869b"
+      "sha256": "490f0fcbb2ee066b913a9baa26f63372a88c506ac86dd0078c30d33bcd040e71"
     }
   }
 }
