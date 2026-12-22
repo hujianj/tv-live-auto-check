@@ -26,7 +26,7 @@ Fail on missing important satellite: False
 | CCTV-12 | 1 | 1 | OK |
 | CCTV-13 | 1 | 1 | OK |
 | CCTV-14 | 2 | 2 | OK |
-| CCTV-15 | 3 | 3 | OK |
+| CCTV-15 | 2 | 2 | OK |
 | CCTV-16 | 1 | 1 | OK |
 | CCTV-17 | 2 | 2 | OK |
 | CCTV-5+ | 0 | 0 | MISSING |
@@ -50,7 +50,7 @@ Fail on missing important satellite: False
 | 内蒙古卫视 | 1 | 1 | OK |
 | 吉林卫视 | 1 | 1 | OK |
 | 黑龙江卫视 | 0 | 0 | MISSING |
-| 安徽卫视 | 1 | 1 | OK |
+| 安徽卫视 | 2 | 2 | OK |
 | 东南卫视 | 1 | 1 | OK |
 | 江西卫视 | 1 | 1 | OK |
 | 山东卫视 | 1 | 1 | OK |

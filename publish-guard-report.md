@@ -1,25 +1,25 @@
 # Publish guard report
 
 Status: ok
-Baseline lines: 252
-Current lines: 233
-Total drop ratio: 7.5%
+Baseline lines: 233
+Current lines: 238
+Total drop ratio: -2.1%
 Relative baseline comparable: True
 Relative guard migration: none
 Coverage metric: canonical_channels
-Independent channel coverage: {'total': 202, 'groups': {'央视频道': 18, '卫视频道': 18, '地方频道': 77, '影视剧场': 64, '少儿动漫': 2, '体育纪实': 16, '综合娱乐': 7}}
+Independent channel coverage: {'total': 204, 'groups': {'央视频道': 18, '卫视频道': 18, '地方频道': 78, '影视剧场': 64, '少儿动漫': 2, '体育纪实': 16, '音乐综艺': 1, '综合娱乐': 7}}
 
 ## Group deltas
 
 | Group | Baseline | Current | Delta | Drop | Minimum |
 |---|---:|---:|---:|---:|---:|
-| 央视频道 | 31 | 31 | 0 | 0.0% | 1 |
-| 卫视频道 | 23 | 24 | 1 | -4.3% | 1 |
-| 地方频道 | 106 | 86 | -20 | 18.9% | 1 |
+| 央视频道 | 31 | 30 | -1 | 3.2% | 1 |
+| 卫视频道 | 24 | 25 | 1 | -4.2% | 1 |
+| 地方频道 | 86 | 90 | 4 | -4.7% | 1 |
 | 影视剧场 | 65 | 65 | 0 | 0.0% | 0 |
 | 少儿动漫 | 2 | 2 | 0 | 0.0% | 0 |
 | 体育纪实 | 18 | 18 | 0 | 0.0% | 0 |
-| 音乐综艺 | 0 | 0 | 0 | n/a | 0 |
+| 音乐综艺 | 0 | 1 | 1 | n/a | 0 |
 | 生活休闲 | 0 | 0 | 0 | n/a | 0 |
 | 综合娱乐 | 7 | 7 | 0 | 0.0% | 0 |
 | 港澳台频道 | 0 | 0 | 0 | n/a | 0 |
