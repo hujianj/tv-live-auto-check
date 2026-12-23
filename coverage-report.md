@@ -19,14 +19,14 @@ Fail on missing important satellite: False
 | CCTV-5 | 1 | 1 | OK |
 | CCTV-6 | 2 | 2 | OK |
 | CCTV-7 | 2 | 2 | OK |
-| CCTV-8 | 2 | 2 | OK |
+| CCTV-8 | 3 | 3 | OK |
 | CCTV-9 | 1 | 1 | OK |
 | CCTV-10 | 2 | 2 | OK |
 | CCTV-11 | 2 | 2 | OK |
 | CCTV-12 | 1 | 1 | OK |
 | CCTV-13 | 1 | 1 | OK |
 | CCTV-14 | 2 | 2 | OK |
-| CCTV-15 | 2 | 2 | OK |
+| CCTV-15 | 3 | 3 | OK |
 | CCTV-16 | 1 | 1 | OK |
 | CCTV-17 | 2 | 2 | OK |
 | CCTV-5+ | 0 | 0 | MISSING |
