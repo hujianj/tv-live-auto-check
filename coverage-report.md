@@ -1,6 +1,6 @@
 # Core channel coverage report
 
-Coverage status: incomplete (29/52 target channels)
+Coverage status: incomplete (30/52 target channels)
 A successful maintenance job does not mean all requested channels are available.
 
 Minimum independent URLs per important channel: 1
@@ -16,10 +16,10 @@ Fail on missing important satellite: False
 | CCTV-2 | 2 | 2 | OK |
 | CCTV-3 | 2 | 2 | OK |
 | CCTV-4 | 0 | 0 | MISSING |
-| CCTV-5 | 1 | 1 | OK |
+| CCTV-5 | 0 | 0 | MISSING |
 | CCTV-6 | 2 | 2 | OK |
 | CCTV-7 | 2 | 2 | OK |
-| CCTV-8 | 3 | 3 | OK |
+| CCTV-8 | 2 | 2 | OK |
 | CCTV-9 | 1 | 1 | OK |
 | CCTV-10 | 2 | 2 | OK |
 | CCTV-11 | 2 | 2 | OK |
@@ -36,7 +36,7 @@ Fail on missing important satellite: False
 | Channel | Published rows | Unique URLs | Status |
 |---|---:|---:|---|
 | 辽宁卫视 | 0 | 0 | MISSING |
-| 河北卫视 | 0 | 0 | MISSING |
+| 河北卫视 | 1 | 1 | OK |
 | 河南卫视 | 0 | 0 | MISSING |
 | 北京卫视 | 1 | 1 | OK |
 | 东方卫视 | 3 | 3 | OK |
@@ -47,7 +47,7 @@ Fail on missing important satellite: False
 | 深圳卫视 | 1 | 1 | OK |
 | 天津卫视 | 1 | 1 | OK |
 | 山西卫视 | 0 | 0 | MISSING |
-| 内蒙古卫视 | 0 | 0 | MISSING |
+| 内蒙古卫视 | 1 | 1 | OK |
 | 吉林卫视 | 0 | 0 | MISSING |
 | 黑龙江卫视 | 0 | 0 | MISSING |
 | 安徽卫视 | 2 | 2 | OK |
