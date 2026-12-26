@@ -16,18 +16,18 @@ Fail on missing important satellite: False
 | CCTV-2 | 2 | 2 | OK |
 | CCTV-3 | 2 | 2 | OK |
 | CCTV-4 | 0 | 0 | MISSING |
-| CCTV-5 | 0 | 0 | MISSING |
+| CCTV-5 | 1 | 1 | OK |
 | CCTV-6 | 2 | 2 | OK |
 | CCTV-7 | 2 | 2 | OK |
 | CCTV-8 | 3 | 3 | OK |
-| CCTV-9 | 2 | 2 | OK |
+| CCTV-9 | 1 | 1 | OK |
 | CCTV-10 | 2 | 2 | OK |
 | CCTV-11 | 2 | 2 | OK |
 | CCTV-12 | 1 | 1 | OK |
 | CCTV-13 | 1 | 1 | OK |
 | CCTV-14 | 2 | 2 | OK |
 | CCTV-15 | 3 | 3 | OK |
-| CCTV-16 | 1 | 1 | OK |
+| CCTV-16 | 2 | 2 | OK |
 | CCTV-17 | 2 | 2 | OK |
 | CCTV-5+ | 0 | 0 | MISSING |
 
@@ -47,7 +47,7 @@ Fail on missing important satellite: False
 | 深圳卫视 | 1 | 1 | OK |
 | 天津卫视 | 1 | 1 | OK |
 | 山西卫视 | 0 | 0 | MISSING |
-| 内蒙古卫视 | 1 | 1 | OK |
+| 内蒙古卫视 | 0 | 0 | MISSING |
 | 吉林卫视 | 0 | 0 | MISSING |
 | 黑龙江卫视 | 0 | 0 | MISSING |
 | 安徽卫视 | 2 | 2 | OK |
