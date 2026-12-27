@@ -107,6 +107,8 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226476/index.m3u8
 http://173.208.212.130:8181/720p/cctv15.m3u8
 #EXTINF:-1 tvg-id="CCTV15.cn@SD" tvg-logo="https://i.imgur.com/CCV0eRG.png" x-check-status="unverified" x-sources="free_tv_world,iptv_org_all,iptv_org_cn" tvg-name="CCTV-15" group-title="央视频道",CCTV-15
 http://74.91.26.218:82/live/cctv15hd.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="CCTV-16" group-title="央视频道",CCTV-16
+http://gmxw.7766.org:808/hls/169/index.m3u8
 #EXTINF:-1 tvg-id="cctv16" x-check-status="unverified" x-sources="burningc4_ipv4" tvg-name="CCTV-16" group-title="央视频道",CCTV-16
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8
 #EXTINF:-1 tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV16.png" x-check-status="unverified" x-sources="oktv_comprehensive_php" tvg-name="CCTV-16" group-title="央视频道",CCTV-16
@@ -145,11 +147,11 @@ https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226345/index.m3u8
 #EXTINF:-1 tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方卫视.png" x-check-status="unverified" x-sources="oktv_comprehensive_php" tvg-name="东方卫视" group-title="卫视频道",东方卫视
 http://173.208.212.130:8181/720p/dfws.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
 http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
-http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
+http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
 https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
@@ -209,6 +211,8 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226459/index.m3u8
 http://173.208.212.130:8181/720p/tjws.m3u8
 #EXTINF:-1 tvg-id="ningxia" x-check-status="unverified" x-sources="burningc4_ipv4" tvg-name="宁夏卫视" group-title="卫视频道",宁夏卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225632/index.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
+http://gmxw.7766.org:808/hls/40/index.m3u8
 #EXTINF:-1 tvg-id="anhui" x-check-status="unverified" x-sources="burningc4_ipv4" tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226391/index.m3u8
 #EXTINF:-1 tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/安徽卫视.png" x-check-status="unverified" x-sources="oktv_comprehensive_php" tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
@@ -219,26 +223,32 @@ https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226456/index.m3u8
 #EXTINF:-1 tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东卫视.png" x-check-status="unverified" x-sources="oktv_comprehensive_php" tvg-name="山东卫视" group-title="卫视频道",山东卫视
 http://173.208.212.130:8181/720p/sdws.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="山西卫视" group-title="卫视频道",山西卫视
+http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
 #EXTINF:-1 tvg-id="shan1xi" x-check-status="unverified" x-sources="burningc4_ipv4" tvg-name="山西卫视" group-title="卫视频道",山西卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225624/index.m3u8
 #EXTINF:-1 tvg-id="guangxi" x-check-status="unverified" x-sources="burningc4_ipv4" tvg-name="广西卫视" group-title="卫视频道",广西卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226549/index.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="延边卫视" group-title="卫视频道",延边卫视
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="延边卫视" group-title="卫视频道",延边卫视
 http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="延边卫视" group-title="卫视频道",延边卫视
 https://srs.iyb983.cn/video/CYS/index.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="延边卫视" group-title="卫视频道",延边卫视
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="延边卫视" group-title="卫视频道",延边卫视
 https://srs.iyb983.cn:443/video/CYS/index.m3u8
 #EXTINF:-1 tvg-id="yanbian" x-check-status="unverified" x-sources="burningc4_ipv4" tvg-name="延边卫视" group-title="卫视频道",延边卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226516/index.m3u8
 #EXTINF:-1 tvg-id="xinjiang" x-check-status="unverified" x-sources="burningc4_ipv4" tvg-name="新疆卫视" group-title="卫视频道",新疆卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225635/index.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="江西卫视" group-title="卫视频道",江西卫视
+http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="jiangxi" x-check-status="unverified" x-sources="burningc4_ipv4" tvg-name="江西卫视" group-title="卫视频道",江西卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226344/index.m3u8
 #EXTINF:-1 tvg-id="travel" x-check-status="unverified" x-sources="burningc4_ipv4" tvg-name="海南卫视" group-title="卫视频道",海南卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
 #EXTINF:-1 tvg-id="hubei" x-check-status="unverified" x-sources="burningc4_ipv4" tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
+http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
 #EXTINF:-1 tvg-id="gansu" x-check-status="unverified" x-sources="burningc4_ipv4" tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225633/index.m3u8
 #EXTINF:-1 tvg-id="xizang" x-check-status="unverified" x-sources="burningc4_ipv4" tvg-name="西藏卫视" group-title="卫视频道",西藏卫视
@@ -261,8 +271,6 @@ http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8
 http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="七台河新闻综合" group-title="地方频道",七台河新闻综合
 http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="万州三峡移民" group-title="地方频道",万州三峡移民
-http://123.146.162.24:8017/c2F0hmi/1000/live.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="万荣综合" group-title="地方频道",万荣综合
 http://60.222.246.220:19433/hls1.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="上虞文化影院" group-title="地方频道",上虞文化影院
@@ -287,9 +295,9 @@ https://hwapi.yntv.net/62hdvf/rjwt14.m3u8
 http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="云和新闻综合" group-title="地方频道",云和新闻综合
 http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="云霄综合" group-title="地方频道",云霄综合
-http://live.zzyxxw.com:85/live/xwzh.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="云霄综合" group-title="地方频道",云霄综合
+http://live.zzyxxw.com:85/live/xwzh.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="云霄综合" group-title="地方频道",云霄综合
 http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="云霄综合" group-title="地方频道",云霄综合
 https://live.zzyxxw.com:2443/live/xwzh.m3u8
@@ -301,23 +309,23 @@ http://zbbf2.ahbztv.com/live/418.m3u8
 http://zbbf2.ahbztv.com/live/418.m3u8?zanhd
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="任丘综合" group-title="地方频道",任丘综合
 https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="余姚姚江文化" group-title="地方频道",余姚姚江文化
-http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="余姚姚江文化" group-title="地方频道",余姚姚江文化
+http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="余姚姚江文化" group-title="地方频道",余姚姚江文化
 https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="余姚新闻综合" group-title="地方频道",余姚新闻综合
-http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="余姚新闻综合" group-title="地方频道",余姚新闻综合
-http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="余姚综合" group-title="地方频道",余姚综合
 http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="余姚新闻综合" group-title="地方频道",余姚新闻综合
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="余姚综合" group-title="地方频道",余姚综合
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="余姚综合" group-title="地方频道",余姚综合
 http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="余姚综合" group-title="地方频道",余姚综合
 https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="余杭未来E" group-title="地方频道",余杭未来E
-http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="余杭未来E" group-title="地方频道",余杭未来E
+http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="余杭未来E" group-title="地方频道",余杭未来E
 http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="余杭综合" group-title="地方频道",余杭综合
 http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
@@ -365,10 +373,8 @@ https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/i
 https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" x-check-status="unverified" x-sources="iptv_org_all,iptv_org_cn" tvg-name="哈尔滨新闻综合" group-title="地方频道",哈尔滨新闻综合
 http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="嘉兴新闻综合" group-title="地方频道",嘉兴新闻综合
-http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="嘉兴新闻综合" group-title="地方频道",嘉兴新闻综合
-http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
+http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="嘉峪关综合" group-title="地方频道",嘉峪关综合
 http://play.kankanlive.com/live/1720583434627241.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="四川科教" group-title="地方频道",四川科教
@@ -413,7 +419,7 @@ http://live1.gatv.com.cn:85/live/GGPD.m3u8
 http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="广安公共" group-title="地方频道",广安公共
 http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd
-#EXTINF:-1 tvg-id="GuangzhouTV.cn@SD" tvg-logo="https://i.imgur.com/ff3KQXp.png" x-check-status="unverified" x-sources="iptv_org_all,iptv_org_cn" tvg-name="广州综合" group-title="地方频道",广州综合
+#EXTINF:-1 x-check-status="unverified" x-sources="iptv_org_all,iptv_org_cn,zbds_iptv4_txt" tvg-name="广州综合" group-title="地方频道",广州综合
 https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="广德生活" group-title="地方频道",广德生活
 https://live.gdtv.ah.cn/live/newsTV.m3u8
@@ -423,9 +429,9 @@ https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f4906
 http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="庆元新闻综合" group-title="地方频道",庆元新闻综合
 http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="庆元综合" group-title="地方频道",庆元综合
-http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="庆元综合" group-title="地方频道",庆元综合
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="庆元综合" group-title="地方频道",庆元综合
 http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="延边2" group-title="地方频道",延边2
 http://stream5.jlntv.cn/wq/playlist.m3u8
@@ -475,26 +481,26 @@ http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8
 http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="昌黎综合" group-title="地方频道",昌黎综合
 https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="普陀电视台" group-title="地方频道",普陀电视台
-http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="普陀电视台" group-title="地方频道",普陀电视台
+http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="普陀电视台" group-title="地方频道",普陀电视台
 https://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="朝天综合" group-title="地方频道",朝天综合
+https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="来宾综合" group-title="地方频道",来宾综合
 http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="松潘新闻综合" group-title="地方频道",松潘新闻综合
 http://live.spccmc.com:90/live/spxwzh.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="松潘新闻综合" group-title="地方频道",松潘新闻综合
 http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="松阳综合" group-title="地方频道",松阳综合
-http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="松阳综合" group-title="地方频道",松阳综合
+http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="松阳综合" group-title="地方频道",松阳综合
 http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?zzhed?
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="武义新闻综合" group-title="地方频道",武义新闻综合
 http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="武义新闻综合" group-title="地方频道",武义新闻综合
 http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="武进新闻" group-title="地方频道",武进新闻
-https://live.wjyanghu.com/live/CH1.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="永嘉新闻综合" group-title="地方频道",永嘉新闻综合
 http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="永城综合" group-title="地方频道",永城综合
@@ -517,13 +523,15 @@ http://stream5.jlntv.cn/wq/sd/live.m3u8
 http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="汾西综合" group-title="地方频道",汾西综合
 https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="沐川综合" group-title="地方频道",沐川综合
+http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="河北农民" group-title="地方频道",河北农民
 https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="泸县新闻综合" group-title="地方频道",泸县新闻综合
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="泸县新闻综合" group-title="地方频道",泸县新闻综合
 http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="泸县新闻综合" group-title="地方频道",泸县新闻综合
 http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8?zsicd
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="泸县新闻综合" group-title="地方频道",泸县新闻综合
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="泸县新闻综合" group-title="地方频道",泸县新闻综合
 http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="泸县新闻综合" group-title="地方频道",泸县新闻综合
 https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
@@ -535,25 +543,25 @@ http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?
 http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江休闲台" group-title="地方频道",浙江休闲台
 http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江公共新闻" group-title="地方频道",浙江公共新闻
-http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江公共新闻" group-title="地方频道",浙江公共新闻
+http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江公共新闻" group-title="地方频道",浙江公共新闻
 http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江公共新闻" group-title="地方频道",浙江公共新闻
 https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江国际" group-title="地方频道",浙江国际
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江国际" group-title="地方频道",浙江国际
 http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江国际" group-title="地方频道",浙江国际
 http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江国际" group-title="地方频道",浙江国际
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江国际" group-title="地方频道",浙江国际
 http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江国际" group-title="地方频道",浙江国际
 https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江少儿" group-title="地方频道",浙江少儿
 http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江少儿" group-title="地方频道",浙江少儿
-http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江少儿" group-title="地方频道",浙江少儿
+http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江少儿" group-title="地方频道",浙江少儿
 https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江教科" group-title="地方频道",浙江教科
 http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
@@ -585,23 +593,23 @@ http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8
 http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江民生" group-title="地方频道",浙江民生
 https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江民生休闲" group-title="地方频道",浙江民生休闲
-http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江民生休闲" group-title="地方频道",浙江民生休闲
+http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江民生休闲" group-title="地方频道",浙江民生休闲
 https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江留学" group-title="地方频道",浙江留学
 http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江经济" group-title="地方频道",浙江经济
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江经济" group-title="地方频道",浙江经济
 http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江经济" group-title="地方频道",浙江经济
 http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江经济" group-title="地方频道",浙江经济
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江经济" group-title="地方频道",浙江经济
 https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江经济生活" group-title="地方频道",浙江经济生活
 http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江经济生活" group-title="地方频道",浙江经济生活
-http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江经济生活" group-title="地方频道",浙江经济生活
+http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江经济生活" group-title="地方频道",浙江经济生活
 http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江经济生活" group-title="地方频道",浙江经济生活
 https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
@@ -613,15 +621,15 @@ https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江钱江" group-title="地方频道",浙江钱江
 http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江钱江" group-title="地方频道",浙江钱江
-http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江钱江" group-title="地方频道",浙江钱江
+http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江钱江" group-title="地方频道",浙江钱江
 https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江钱江都市" group-title="地方频道",浙江钱江都市
 http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江钱江都市" group-title="地方频道",浙江钱江都市
-http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="浙江钱江都市" group-title="地方频道",浙江钱江都市
+http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="浙江钱江都市" group-title="地方频道",浙江钱江都市
 https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="海宁新闻综合" group-title="地方频道",海宁新闻综合
 https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
@@ -633,23 +641,27 @@ http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
 http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="璧山综合" group-title="地方频道",璧山综合
 http://222.179.42.129:8181/hls1.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="甘孜综合" group-title="地方频道",甘孜综合
+http://tv.drs.ganzitv.com:8100/channellive/gztv.flv
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="番禺综合" group-title="地方频道",番禺综合
 http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="白银综合" group-title="地方频道",白银综合
 http://play.kankanlive.com/live/1720408089419110.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="睢宁综合" group-title="地方频道",睢宁综合
-https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="祁门综合" group-title="地方频道",祁门综合
 http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="福州生活" group-title="地方频道",福州生活
 http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-id="FujianComprehensiveChannel.cn@SD" tvg-logo="https://i.imgur.com/rePTGa6.png" x-check-status="unverified" x-sources="iptv_org_all,iptv_org_cn" tvg-name="福建综合" group-title="地方频道",福建综合
 http://120.39.52.202:5140/福建综合
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="绍兴公共" group-title="地方频道",绍兴公共
+http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="绍兴电视台公共" group-title="地方频道",绍兴电视台公共
+http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="缙云新闻综合" group-title="地方频道",缙云新闻综合
 http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="缙云综合" group-title="地方频道",缙云综合
-http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="缙云综合" group-title="地方频道",缙云综合
+http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="缙云综合" group-title="地方频道",缙云综合
 http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="苍南新闻综合" group-title="地方频道",苍南新闻综合
 https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
@@ -663,21 +675,23 @@ https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
 https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="苏州社会经济" group-title="地方频道",苏州社会经济
 https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="荆门新闻综合" group-title="地方频道",荆门新闻综合
-http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="荥经综合" group-title="地方频道",荥经综合
 https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="荥阳综合" group-title="地方频道",荥阳综合
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="荥阳综合" group-title="地方频道",荥阳综合
 http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="荥阳综合" group-title="地方频道",荥阳综合
 http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?zhend
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="营山电视台" group-title="地方频道",营山电视台
+http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="营山电视台" group-title="地方频道",营山电视台
+http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="萧山新闻综合" group-title="地方频道",萧山新闻综合
 https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="萧山生活" group-title="地方频道",萧山生活
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="萧山生活" group-title="地方频道",萧山生活
-http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="萧山生活" group-title="地方频道",萧山生活
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="萧山生活" group-title="地方频道",萧山生活
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed?
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="萧山生活" group-title="地方频道",萧山生活
 https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
@@ -691,7 +705,7 @@ https://play.kankanlive.com/live/1683944827526991.m3u8
 http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="诸暨新闻综合" group-title="地方频道",诸暨新闻综合
 https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="象山综合" group-title="地方频道",象山综合
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="象山新闻综合" group-title="地方频道",象山新闻综合
 http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
 #EXTINF:-1 tvg-id="ChifengComprehensiveNewsChanel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg" x-check-status="unverified" x-sources="iptv_org_all,iptv_org_cn" tvg-name="赤峰新闻综合" group-title="地方频道",赤峰新闻综合
 http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
@@ -707,7 +721,7 @@ https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
 http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="邢台综合" group-title="地方频道",邢台综合
 https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="邯郸公共" group-title="地方频道",邯郸公共
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="邯郸公共频道" group-title="地方频道",邯郸公共频道
 https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="邯郸新闻" group-title="地方频道",邯郸新闻
 https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
@@ -719,14 +733,14 @@ http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
 http://139.203.180.9:90/live/zhxw.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_txt" tvg-name="金川新闻综合" group-title="地方频道",金川新闻综合
 http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="铜梁综合" group-title="地方频道",铜梁综合
+http://183.64.174.171:40123/ch1.m3u8?zzhongqd
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="镇江二套社会民生" group-title="地方频道",镇江二套社会民生
 http://zjtv-wshls.homecdn.com/live/2aa16.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="镇江新闻综合" group-title="地方频道",镇江新闻综合
 http://cm-wshls.homecdn.com/live/2aa50.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="长子综合" group-title="地方频道",长子综合
 https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="长白山电视台" group-title="地方频道",长白山电视台
-http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="雅安新闻综合" group-title="地方频道",雅安新闻综合
 https://play.yunxya.com/channellive/xinwen.m3u8
 #EXTINF:-1 tvg-id="QTV1.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/qdtv1.jpg" x-check-status="unverified" x-sources="iptv_org_all,iptv_org_cn" tvg-name="青岛新闻综合" group-title="地方频道",青岛新闻综合
@@ -783,6 +797,10 @@ https://live.metshop.top/huya/11342428
 https://live.metshop.top/huya/29465848
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="寻秦记" group-title="影视剧场",寻秦记
 https://live.metshop.top/huya/30080146
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="封神榜" group-title="影视剧场",封神榜
+https://live.metshop.top/huya/29465849
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="射雕英雄传" group-title="影视剧场",射雕英雄传
+https://live.metshop.top/huya/23824164
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="强森电影" group-title="影视剧场",强森电影
 https://live.metshop.top/huya/21059581
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="怪兽电影" group-title="影视剧场",怪兽电影
@@ -887,6 +905,8 @@ http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225654/index.m3u8
 #EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn@SD" tvg-logo="https://i.imgur.com/t8X4wPZ.png" x-check-status="unverified" x-sources="iptv_org_all,iptv_org_cn" tvg-name="卡酷少儿" group-title="少儿动漫",卡酷少儿
 http://221.120.140.115:8000/play/a01f
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="海绵宝宝" group-title="少儿动漫",海绵宝宝
+https://live.metshop.top/douyu/3949681
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="福州少儿" group-title="少儿动漫",福州少儿
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="东丰" group-title="体育纪实",东丰
@@ -921,6 +941,8 @@ http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild
 http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="通化县" group-title="体育纪实",通化县
 http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
+#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="长白山电视台" group-title="体育纪实",长白山电视台
+http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="靖宇" group-title="体育纪实",靖宇
 http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="龙井" group-title="体育纪实",龙井
@@ -961,8 +983,6 @@ https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTNfNDAzMDAxOTl
 https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTRfNDAzMDAxOTlfOTI4OTY2ODE2MTBfMF8z_b_B11a778e34390a21de42d407e94f45b91.mp4
 #EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="AMC音乐" group-title="音乐综艺",AMC音乐
 https://AMChls.wns.live/hls/stream.m3u8
-#EXTINF:-1 x-check-status="unverified" x-sources="zbds_iptv4_m3u,zbds_iptv4_txt" tvg-name="音乐欣赏" group-title="音乐综艺",音乐欣赏
-http://61.221.215.25:8800/hls/49/index.m3u8
 #EXTINF:-1 tvg-id="FZTV3.cn" tvg-logo="https://i.imgur.com/jt7CWDT.png" tvg-country="CN" x-check-status="unverified" x-sources="free_tv_world" tvg-name="FZTV-3LifestyleChannel生活频道" group-title="生活休闲",FZTV-3LifestyleChannel生活频道
 http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-id="LanzhouCultureTourismChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/lanzhou.jpg" x-check-status="unverified" x-sources="iptv_org_all,iptv_org_cn" tvg-name="兰州文化旅游" group-title="生活休闲",兰州文化旅游
