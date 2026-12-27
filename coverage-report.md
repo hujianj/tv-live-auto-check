@@ -1,6 +1,6 @@
 # Core channel coverage report
 
-Coverage status: incomplete (30/52 target channels)
+Coverage status: incomplete (29/52 target channels)
 A successful maintenance job does not mean all requested channels are available.
 
 Minimum independent URLs per important channel: 1
@@ -12,22 +12,22 @@ Fail on missing important satellite: False
 
 | Channel | Published rows | Unique URLs | Status |
 |---|---:|---:|---|
-| CCTV-1 | 1 | 1 | OK |
+| CCTV-1 | 2 | 2 | OK |
 | CCTV-2 | 2 | 2 | OK |
 | CCTV-3 | 2 | 2 | OK |
 | CCTV-4 | 0 | 0 | MISSING |
 | CCTV-5 | 0 | 0 | MISSING |
 | CCTV-6 | 2 | 2 | OK |
-| CCTV-7 | 1 | 1 | OK |
+| CCTV-7 | 2 | 2 | OK |
 | CCTV-8 | 2 | 2 | OK |
 | CCTV-9 | 1 | 1 | OK |
-| CCTV-10 | 1 | 1 | OK |
-| CCTV-11 | 1 | 1 | OK |
+| CCTV-10 | 2 | 2 | OK |
+| CCTV-11 | 2 | 2 | OK |
 | CCTV-12 | 1 | 1 | OK |
-| CCTV-13 | 1 | 1 | OK |
+| CCTV-13 | 2 | 2 | OK |
 | CCTV-14 | 2 | 2 | OK |
-| CCTV-15 | 2 | 2 | OK |
-| CCTV-16 | 2 | 2 | OK |
+| CCTV-15 | 3 | 3 | OK |
+| CCTV-16 | 1 | 1 | OK |
 | CCTV-17 | 2 | 2 | OK |
 | CCTV-5+ | 0 | 0 | MISSING |
 
@@ -66,7 +66,7 @@ Fail on missing important satellite: False
 | 甘肃卫视 | 0 | 0 | MISSING |
 | 青海卫视 | 0 | 0 | MISSING |
 | 宁夏卫视 | 0 | 0 | MISSING |
-| 新疆卫视 | 1 | 1 | OK |
+| 新疆卫视 | 0 | 0 | MISSING |
 | 兵团卫视 | 0 | 0 | MISSING |
 | 厦门卫视 | 0 | 0 | MISSING |
 
