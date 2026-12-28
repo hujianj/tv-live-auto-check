@@ -2,47 +2,47 @@
   "schema_version": 1,
   "playback_verified": false,
   "media_requests": 0,
-  "snapshot_generated_utc": "2026-12-28T01:41:36.281767+00:00",
+  "snapshot_generated_utc": "2026-12-28T20:19:15.935663+00:00",
   "scope": "configured publication-allowed domestic Chinese TV candidates; includes retained upstream snapshots",
-  "channels": 362,
-  "addresses": 516,
-  "unique_urls": 501,
+  "channels": 376,
+  "addresses": 561,
+  "unique_urls": 545,
   "groups": {
     "央视频道": {
-      "channels": 21,
-      "addresses": 61
+      "channels": 22,
+      "addresses": 67
     },
     "卫视频道": {
-      "channels": 36,
-      "addresses": 73
+      "channels": 37,
+      "addresses": 96
     },
     "地方频道": {
-      "channels": 180,
-      "addresses": 251
+      "channels": 191,
+      "addresses": 266
     },
     "影视剧场": {
-      "channels": 67,
-      "addresses": 68
+      "channels": 65,
+      "addresses": 66
     },
     "少儿动漫": {
       "channels": 4,
       "addresses": 5
     },
     "体育纪实": {
-      "channels": 16,
-      "addresses": 18
+      "channels": 18,
+      "addresses": 20
     },
     "音乐综艺": {
-      "channels": 18,
-      "addresses": 18
+      "channels": 17,
+      "addresses": 17
     },
     "生活休闲": {
       "channels": 3,
       "addresses": 3
     },
     "综合娱乐": {
-      "channels": 13,
-      "addresses": 15
+      "channels": 15,
+      "addresses": 17
     },
     "港澳台频道": {
       "channels": 4,
@@ -51,12 +51,12 @@
   },
   "files": {
     "chinese-unverified.txt": {
-      "bytes": 39374,
-      "sha256": "65392136036121183000026d8816795e9cef09bce3c1f9609f521aef5bbe35c4"
+      "bytes": 42183,
+      "sha256": "054bf5bbe2e54b63aa734829217ba5c90738cda9ae43763151704c30412f01f7"
     },
     "chinese-unverified.m3u": {
-      "bytes": 113407,
-      "sha256": "cdb05a761458832ebc0686b19c4654ed8bcb111948bbeca13a7adea5ba0a6104"
+      "bytes": 122006,
+      "sha256": "eb8d662d86c3dc68bb8a6f6e60d01deca1b0eb5a3bb74e29b1574be4aadbf100"
     }
   },
   "sources": {
@@ -159,12 +159,12 @@
     },
     "iptv_org_all": {
       "state": "fetched",
-      "parsed": 10470,
+      "parsed": 10474,
       "transport": "direct",
       "config_sha256": "b5e3bbd2b068c0f7936543731c875153085eb9b8ff0086e296ec367e7e2eb0cd",
       "selected": 52,
       "excluded": {
-        "foreign_channel_origin": 10250,
+        "foreign_channel_origin": 10254,
         "chinese_channel_identity_unconfirmed": 152,
         "foreign_or_non_chinese_channel": 9,
         "foreign_cgtn_stream": 6,
@@ -296,10 +296,10 @@
     },
     "zbds_iptv4_m3u": {
       "state": "fetched",
-      "parsed": 297,
+      "parsed": 331,
       "transport": "direct",
       "config_sha256": "9f52df58b82765518e2ebefa257e9d61ac849a48e67ce11f34ab7dfd428e5ac2",
-      "selected": 290,
+      "selected": 324,
       "excluded": {
         "foreign_cgtn_stream": 5,
         "foreign_or_non_chinese_channel": 1,
@@ -308,10 +308,10 @@
     },
     "zbds_iptv4_txt": {
       "state": "fetched",
-      "parsed": 388,
+      "parsed": 430,
       "transport": "direct",
       "config_sha256": "a803d8363693fa6fdf7de9ef2db036c22c8b57d5b28da1cd087bcdf0097cc7d7",
-      "selected": 378,
+      "selected": 420,
       "excluded": {
         "foreign_cgtn_stream": 7,
         "foreign_or_non_chinese_channel": 1,
