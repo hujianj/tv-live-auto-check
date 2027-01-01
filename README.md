@@ -29,7 +29,15 @@
 
 ### 中文频道全量候选订阅（不验证播放，供电视自行试播）
 
-2026-11-10 新增独立订阅，酷9「列表订阅」可填写：
+**同台多线路 TXT**（每台一行，线路间用 `#` 分隔）：
+
+```text
+https://gh-proxy.com/raw.githubusercontent.com/hujianj/tv-live-auto-check/main/chinese-unverified-multi.txt
+```
+
+按 [超级直播的自定义列表格式](https://www.aliiptv.com/custom#txt) 输出，例如 `CCTV-1,https://a.example/1.m3u8#https://b.example/1.m3u8`。电视菜单 → 设置 → 自定义 → 网络导入；也可按[使用说明](https://www.aliiptv.com/guide.html#custom)用同一局域网的手机助手添加网络订阅。网站是播放器说明及下载站，不是本项目的上游列表。
+
+酷9 可在「列表设置 → 列表订阅」中作为新列表添加。若当前版本只识别第一条线路或不支持 `#`，保留并改用下面的**同台多行 TXT**。是否自动切线取决于播放器。
 
 ```text
 https://gh-proxy.com/raw.githubusercontent.com/hujianj/tv-live-auto-check/main/chinese-unverified.txt
@@ -45,10 +53,10 @@ https://gh-proxy.com/raw.githubusercontent.com/hujianj/tv-live-auto-check/main/c
 
 - 全量范围：`config/sources.json` 中已启用且允许发布的来源所提供的国内中文频道，包括明确中文的港澳台频道。不是全网穷尽目录；来源许可待确认、国外/外语、广播、私网、敏感参数与鉴权依赖仍依照现有规则排除。静态排除 YouTube 网页链接（非普通播放器直接流）及误标为央视中文的 CGTN 流，不做播放探测。
 - 只获取上游**列表文档**，不请求频道媒体地址，不做 DNS/TCP 媒体检测、分片检测、解码、测速或历史稳定性筛选。保留全部不同地址，不设每台线路配额；上游 `Not 24/7` 标记也不作为淘汰理由。标记 `unverified` 不代表检测通过。
-- 分类与现有规则一致：央视、卫视、地方、影视剧场、少儿动漫、体育纪实、音乐综艺、生活休闲、综合娱乐、港澳台。空分类不输出；央视按数字排序，来源仍优先 `zbds_iptv4_txt`，同台多行供播放器合并/切换。
-- 工作流 `Collect unverified Chinese TV subscription` 每天北京时间 **05:40、17:40** 计划运行，可手动触发；不依赖严格检测流程成功。与原维护工作流共用写入锁，只提交有变化的三个独立文件，发布后校验固定代理地址返回字节。GitHub 调度可能延迟。
+- 分类与现有规则一致：央视、卫视、地方、影视剧场、少儿动漫、体育纪实、音乐综艺、生活休闲、综合娱乐、港澳台。空分类不输出；央视按数字排序，来源仍优先 `zbds_iptv4_txt`。两种 TXT 和 M3U 来自同一份数据，发布前展开核对每条分类、台名、地址和顺序。
+- 工作流 `Collect unverified Chinese TV subscription` 每天北京时间 **05:40、17:40** 计划运行，可手动触发；不依赖严格检测流程成功。与原维护工作流共用写入锁，只提交三份订阅和报告中有变化的文件，发布后逐一校验三个固定代理地址返回的字节。GitHub 调度可能延迟。
 - 单个上游失败/空结果时，保留该来源之前已采集的候选；来源配置或许可变化后重新评估，不跨配置沿用。没有任何候选时停止并保留旧文件。可能含失效地址，这是本订阅供电视自行验证的用途。
-- `chinese-unverified-report.json` 记录来源状态、分类数量、线路数、快照时间与文件哈希；每次执行的检查时间和下载证据保存在 Actions artifact 14 天。不向严格可播放数量和稳定历史写入任何成功记录。
+- `chinese-unverified-report.json` 记录来源状态、分类数量、线路数、多线路频道数、单台最多线路数、快照时间与文件哈希；每次执行的检查时间和下载证据保存在 Actions artifact 14 天。不向严格可播放数量和稳定历史写入任何成功记录。
 - 本地生成：`python scripts/unverified/build.py`；回归测试：`python -m unittest discover -s scripts/unverified -p 'test_*.py' -v`；仅检查订阅下载：`python scripts/unverified/build.py --check-endpoint`。这些命令无需安装解码器，也不验证节目播放。
 
 ### 2026-10-29 按可播放保留全部线路与重点频道待复核

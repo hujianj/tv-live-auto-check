@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
 import build
 from source_adapters import Channel
@@ -39,7 +39,66 @@ class UnverifiedTests(unittest.TestCase):
         self.assertEqual(len([r for r in rows if r['name'] == 'CCTV-1']), 15)
         self.assertEqual([r['name'] for r in rows][15:17], ['CCTV-2', 'CCTV-10'])
         self.assertEqual(list(dict.fromkeys(r['group'] for r in rows)), ['央视频道', '卫视频道', '少儿动漫', '港澳台频道'])
-        build.render(rows)
+        payloads = build.render(rows)
+        lines = payloads[build.MULTI].decode().splitlines()
+        self.assertEqual(lines[:4], [
+            '央视频道,#genre#', 'CCTV-1,' + '#'.join(r['url'] for r in rows[:15]),
+            'CCTV-2,https://tv.test/2', 'CCTV-10,https://tv.test/10'])
+        self.assertEqual([line for line in lines if line.endswith(',#genre#')],
+                         ['央视频道,#genre#', '卫视频道,#genre#', '少儿动漫,#genre#', '港澳台频道,#genre#'])
+        self.assertEqual(len(lines), 4 + 6)
+        self.assertEqual(len(payloads[build.TXT].decode().splitlines()), 4 + 20)
+
+    def test_multiline_preserves_escaped_hash_and_rejects_malformed_routes(self):
+        first, second = 'http://tv.test/a%23b', 'https://tv.test/c'
+        channels = [Channel('CCTV-1', url) for url in (first, second)]
+        payloads = build.render([build.normalize(channel, self.spec)[0] for channel in channels])
+        prefix = '央视频道,#genre#\nCCTV-1,'
+        self.assertEqual(payloads[build.MULTI], (prefix + first + '#' + second + '\n').encode())
+        for routes in (first, second + '#' + first, first + '##' + second,
+                       first + '#' + second + '#', first + '#' + first + '#' + second,
+                       first + '\nCCTV-1,' + second):
+            with self.subTest(routes=routes), self.assertRaises(ValueError):
+                build.validate_documents({**payloads, build.MULTI: (prefix + routes + '\n').encode()})
+
+    def test_legacy_snapshot_upgrades_and_derived_file_self_repairs(self):
+        channels = [Channel('吉林卫视', 'https://tv.test/a'), Channel('吉林卫视', 'https://tv.test/b')]
+        def fetcher(spec):
+            return channels, {'state': 'fetched', 'parsed': 2}
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            report = build.build(root, [self.spec], fetcher)
+            original = {name: (root / name).read_bytes() for name in build.PLAYLISTS}
+            del report['files'][build.MULTI], report['multi_address_channels'], report['max_addresses_per_channel']
+            (root / build.REPORT).write_text(json.dumps(report), encoding='utf-8')
+            (root / build.MULTI).unlink()
+            updated = build.build(root, [self.spec], fetcher)
+            self.assertEqual(updated['multi_address_channels'], 1)
+            self.assertEqual(updated['max_addresses_per_channel'], 2)
+            self.assertEqual(set(updated['files']), set(build.PLAYLISTS))
+            self.assertEqual(original, {name: (root / name).read_bytes() for name in build.PLAYLISTS})
+            (root / build.MULTI).write_bytes(b'damaged')
+            build.build(root, [self.spec], fetcher)
+            self.assertEqual((root / build.MULTI).read_bytes(), original[build.MULTI])
+
+    def test_fixed_endpoint_detects_stale_multiline_only(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            build.build(root, [self.spec], lambda s: ([Channel('CCTV-1', 'https://tv.test/1')],
+                                                      {'state': 'fetched', 'parsed': 1}))
+            def response(request, timeout):
+                name = request.full_url.rsplit('/', 1)[1]
+                reply = MagicMock(status=200, headers={})
+                reply.__enter__.return_value = reply
+                reply.geturl.return_value = request.full_url
+                reply.read.return_value = b'stale' if name == build.MULTI else (root / name).read_bytes()
+                return reply
+            with patch.object(build, 'public_urlopen', side_effect=response), patch.object(
+                    build.time, 'sleep'), self.assertRaisesRegex(ValueError, 'endpoint not current'):
+                build.check_endpoint(root, 'owner/repo', 'main')
+            report = json.loads((root / 'output/unverified/endpoint-report.json').read_bytes())
+            self.assertEqual([r['current'] for r in report], [True, True, False])
+            self.assertTrue(report[-1]['url'].endswith('/' + build.MULTI))
 
     def test_chinese_scope_and_sensitive_urls_still_filtered(self):
         rejected = [Channel('BBC', 'https://tv.test/bbc'), Channel('明珠台', 'https://tv.test/pearl'),
@@ -120,13 +179,13 @@ class UnverifiedTests(unittest.TestCase):
             for name in build.FILES:
                 (root / name).write_bytes(b'old')
             original = Path.replace
-            def fail_second(path, destination):
-                if str(path).endswith(build.M3U + '.tmp'):
+            def fail_last(path, destination):
+                if str(path).endswith(build.REPORT + '.tmp'):
                     raise OSError('synthetic replacement failure')
                 return original(path, destination)
-            with patch.object(Path, 'replace', fail_second), self.assertRaises(OSError):
+            with patch.object(Path, 'replace', fail_last), self.assertRaises(OSError):
                 build.atomic_snapshot(root, {name: b'new' for name in build.FILES})
-            self.assertEqual([b'old'] * 3, [(root / name).read_bytes() for name in build.FILES])
+            self.assertEqual([b'old'] * len(build.FILES), [(root / name).read_bytes() for name in build.FILES])
 
     def test_user_selected_exact_url_scope_unchanged(self):
         spec = SourceSpec('selection', 'https://catalog.test/list', True, rights_status='user_requested',

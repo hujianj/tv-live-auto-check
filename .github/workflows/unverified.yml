@@ -52,7 +52,7 @@ jobs:
         if: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
         run: |
           set -euo pipefail
-          git add -- chinese-unverified.txt chinese-unverified.m3u chinese-unverified-report.json
+          git add -- chinese-unverified.txt chinese-unverified.m3u chinese-unverified-multi.txt chinese-unverified-report.json
           if git diff --cached --quiet; then
             echo "No snapshot changes."
             exit 0
@@ -83,5 +83,5 @@ jobs:
         if: ${{ always() && github.event_name != 'pull_request' }}
         run: |
           if [ -f output/unverified/run-report.json ]; then
-            python -c "import json; d=json.load(open('output/unverified/run-report.json')); print('Unverified Chinese TV: %s channels / %s addresses. Media requests: 0. Actual playback is for manual TV testing.' % (d['channels'], d['addresses']))" >> "$GITHUB_STEP_SUMMARY"
+            python -c "import json; d=json.load(open('output/unverified/run-report.json')); print('Unverified Chinese TV: %s channels / %s addresses / %s channels with multiple routes. Media requests: 0. Actual playback is for manual TV testing.' % (d['channels'], d['addresses'], d['multi_address_channels']))" >> "$GITHUB_STEP_SUMMARY"
           fi

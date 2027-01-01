@@ -40,8 +40,10 @@ from verify_sources import decode_bytes, fetch_url, github_content_url, MAX_CAND
 
 TXT = 'chinese-unverified.txt'
 M3U = 'chinese-unverified.m3u'
+MULTI = 'chinese-unverified-multi.txt'
 REPORT = 'chinese-unverified-report.json'
-FILES = (TXT, M3U, REPORT)
+PLAYLISTS = (TXT, M3U, MULTI)
+FILES = (*PLAYLISTS, REPORT)
 MAX_OUTPUT_BYTES = 15_000_000
 GROUPS = [group for group in get_group_order() if group != G_OVERSEA]
 
@@ -138,6 +140,8 @@ def read_previous(root):
     report = json.loads((root / REPORT).read_text(encoding='utf-8'))
     if report.get('playback_verified') is not False or report.get('schema_version') != 1:
         raise ValueError('invalid prior unverified report')
+    # MULTI is a derived view, not restoration evidence. Older snapshots do
+    # not have it; a missing or damaged copy can be rebuilt from these inputs.
     for filename in (TXT, M3U):
         data = (root / filename).read_bytes()
         if hashlib.sha256(data).hexdigest() != report['files'][filename]['sha256']:
@@ -183,6 +187,21 @@ def ordered_rows(rows):
     return sorted(result, key=key)
 
 
+def render_multiline(triples):
+    """One row per station, keeping the original order of stations and routes."""
+    stations = defaultdict(list)
+    for group, name, url in triples:
+        stations[group, name].append(url)
+    lines = []
+    last_group = None
+    for (group, name), urls in stations.items():
+        if group != last_group:
+            lines.append(group + ',#genre#')
+            last_group = group
+        lines.append(name + ',' + '#'.join(urls))
+    return ('\n'.join(lines) + '\n').encode('utf-8')
+
+
 def render(rows):
     txt, m3u = [], ['#EXTM3U']
     last_group = None
@@ -198,18 +217,19 @@ def render(rows):
         m3u.append(format_extinf(row['name'], row['group']).replace('#EXTINF:-1 ', f'#EXTINF:-1 {prefix} ', 1))
         m3u.append(row['url'])
     payloads = {TXT: ('\n'.join(txt) + '\n').encode('utf-8'),
-                M3U: ('\n'.join(m3u) + '\n').encode('utf-8')}
+                M3U: ('\n'.join(m3u) + '\n').encode('utf-8'),
+                MULTI: render_multiline((r['group'], r['name'], r['url']) for r in rows)}
     validate_documents(payloads, rows)
     return payloads
 
 
 def validate_documents(payloads, expected=None):
     documents = []
-    for filename, format in ((TXT, 'txt'), (M3U, 'm3u')):
+    for filename in PLAYLISTS:
         data = payloads[filename]
         if not data or len(data) > MAX_OUTPUT_BYTES:
             raise ValueError(f'empty/oversized output: {filename}')
-        channels = parse(data.decode('utf-8'), format)
+        channels = parse(data.decode('utf-8'), 'm3u' if filename == M3U else 'txt')
         if not channels:
             raise ValueError(f'no channels in {filename}')
         for channel in channels:
@@ -218,11 +238,15 @@ def validate_documents(payloads, expected=None):
             if channel.group not in GROUPS or domestic_chinese_issue(channel.name, channel.group):
                 raise ValueError(f'invalid output scope in {filename}')
         documents.append([(c.group, c.name, c.url) for c in channels])
-    if documents[0] != documents[1] or (expected is not None and documents[0] != [
+    if any(doc != documents[0] for doc in documents[1:]) or (expected is not None and documents[0] != [
             (r['group'], r['name'], r['url']) for r in expected]):
-        raise ValueError('TXT/M3U round-trip lost, changed or reordered rows')
+        raise ValueError('TXT/M3U/multiline round-trip lost, changed or reordered rows')
     if len(documents[0]) != len(set(documents[0])):
         raise ValueError('duplicate output rows')
+    # The upstream TXT parser tolerates duplicate URLs, trailing '#' and split
+    # station rows. Require canonical bytes for the TV-facing multiline file.
+    if payloads[MULTI] != render_multiline(documents[0]):
+        raise ValueError('noncanonical multiline TXT')
     return documents[0]
 
 
@@ -294,10 +318,13 @@ def build(root=ROOT, specs=None, fetcher=fetch_document):
         raise ValueError('no Chinese candidates; prior subscription left untouched')
     rows = ordered_rows(rows)
     payloads = render(rows)
+    counts = Counter(canonical_channel_key(r['name']) for r in rows)
     report = {'schema_version': 1, 'playback_verified': False, 'media_requests': 0,
               'snapshot_generated_utc': datetime.now(timezone.utc).isoformat(),
               'scope': 'configured publication-allowed domestic Chinese TV candidates; includes retained upstream snapshots',
-              'channels': len({canonical_channel_key(r['name']) for r in rows}), 'addresses': len(rows),
+              'channels': len(counts), 'addresses': len(rows),
+              'multi_address_channels': sum(count > 1 for count in counts.values()),
+              'max_addresses_per_channel': max(counts.values()),
               'unique_urls': len({r['url'] for r in rows}),
               'groups': {g: {'channels': len({r['name'] for r in rows if r['group'] == g}),
                              'addresses': sum(r['group'] == g for r in rows)} for g in GROUPS if any(r['group'] == g for r in rows)},
@@ -306,7 +333,8 @@ def build(root=ROOT, specs=None, fetcher=fetch_document):
     evidence = root / 'output/unverified'
     evidence.mkdir(parents=True, exist_ok=True)
     (evidence / 'run-report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    if semantic_report(report) == semantic_report(previous_report):
+    if (semantic_report(report) == semantic_report(previous_report)
+            and (root / MULTI).is_file() and (root / MULTI).read_bytes() == payloads[MULTI]):
         print('No subscription or source-state change; no new snapshot commit required.', flush=True)
         return report
     payloads[REPORT] = (json.dumps(report, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
@@ -318,10 +346,10 @@ def build(root=ROOT, specs=None, fetcher=fetch_document):
 def check_endpoint(root, repo, branch):
     if not re.fullmatch(r'[\w.-]+/[\w.-]+', repo) or not re.fullmatch(r'[\w.-]+', branch):
         raise ValueError('invalid repository/branch')
-    expected = {name: (root / name).read_bytes() for name in (TXT, M3U)}
+    expected = {name: (root / name).read_bytes() for name in PLAYLISTS}
     validate_documents(expected)
     results = []
-    for name in (TXT, M3U):
+    for name in PLAYLISTS:
         url = f'https://gh-proxy.com/raw.githubusercontent.com/{repo}/{branch}/{name}'
         result = {'url': url, 'current': False}
         for attempt in range(4):
