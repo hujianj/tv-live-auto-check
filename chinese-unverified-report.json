@@ -2,31 +2,31 @@
   "schema_version": 1,
   "playback_verified": false,
   "media_requests": 0,
-  "snapshot_generated_utc": "2027-01-01T02:07:05.365309+00:00",
+  "snapshot_generated_utc": "2027-01-01T03:25:54.624099+00:00",
   "scope": "configured publication-allowed domestic Chinese TV candidates; includes retained upstream snapshots",
-  "channels": 360,
-  "addresses": 516,
-  "unique_urls": 500,
+  "channels": 441,
+  "addresses": 658,
+  "unique_urls": 637,
   "groups": {
     "央视频道": {
-      "channels": 21,
-      "addresses": 62
+      "channels": 22,
+      "addresses": 79
     },
     "卫视频道": {
       "channels": 36,
-      "addresses": 76
+      "addresses": 114
     },
     "地方频道": {
-      "channels": 178,
-      "addresses": 247
+      "channels": 237,
+      "addresses": 312
     },
     "影视剧场": {
-      "channels": 65,
-      "addresses": 66
+      "channels": 67,
+      "addresses": 68
     },
     "少儿动漫": {
-      "channels": 4,
-      "addresses": 5
+      "channels": 6,
+      "addresses": 8
     },
     "体育纪实": {
       "channels": 18,
@@ -37,12 +37,12 @@
       "addresses": 18
     },
     "生活休闲": {
-      "channels": 3,
-      "addresses": 3
+      "channels": 7,
+      "addresses": 7
     },
     "综合娱乐": {
-      "channels": 13,
-      "addresses": 15
+      "channels": 26,
+      "addresses": 28
     },
     "港澳台频道": {
       "channels": 4,
@@ -51,12 +51,12 @@
   },
   "files": {
     "chinese-unverified.txt": {
-      "bytes": 39417,
-      "sha256": "e90c7ddfb01899afcd6698b97f67a70af0a1c45f60834a084eb9caf613150069"
+      "bytes": 50071,
+      "sha256": "e4e53a9f454d4db011a326fbfb6ad4463f72420a3625066848f8e9775a968905"
     },
     "chinese-unverified.m3u": {
-      "bytes": 113518,
-      "sha256": "4c57f06ca53327137b46e004bb014dd349b748d39a250c8e2f2dba53fa46b4ad"
+      "bytes": 141477,
+      "sha256": "e5b332b858929f507f088841318142a0ab15c2a7b052c97231cfaa4bfc0966d0"
     }
   },
   "sources": {
@@ -249,6 +249,16 @@
       "state": "not_enabled_for_publication",
       "rights_status": "restricted",
       "config_sha256": "4c8b309f54c0a2d5b113ec3a332d9fcd26bcca1ceacfde9d8af331e6939a712f"
+    },
+    "shangyan_gitv_m3u": {
+      "state": "fetched",
+      "parsed": 146,
+      "transport": "direct",
+      "config_sha256": "bde321e2522ea644128a46621476d2e6aa3bb6a0299d62c8a818d4ea65b6e4f5",
+      "selected": 145,
+      "excluded": {
+        "outside user-requested exact public URL selection": 1
+      }
     },
     "suxuang_ipv4": {
       "state": "not_enabled_for_publication",
