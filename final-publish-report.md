@@ -2,35 +2,35 @@
 
 This report describes the final playlist after curation and after the second full published-URL recheck.
 
-Rows: 366
-Unique channel names: 291
-Unique URLs: 366
-Failed unique URLs after slow retry: 73
-Slow retry attempted unique URLs: 83
-Slow retry recovered unique URLs: 10
-Refilled rows from checked candidate pool: 33
-Unresolved refill rows: 89
+Rows: 378
+Unique channel names: 300
+Unique URLs: 378
+Failed unique URLs after slow retry: 103
+Slow retry attempted unique URLs: 110
+Slow retry recovered unique URLs: 7
+Refilled rows from checked candidate pool: 16
+Unresolved refill rows: 107
 Core live-progress check required: True
 Broadcast live-progress check required: True
 Live-progress groups: 卫视频道, 地方频道, 央视频道
-Final recheck elapsed: 734.1s
+Final recheck elapsed: 883.0s
 Source map available: True
-Stability tracked URLs after pending observation: 618
-Pending stability OK/fail updates: 366/89
+Stability tracked URLs after pending observation: 627
+Pending stability OK/fail updates: 378/107
 Strict quality filter dropped rows before recheck: 0
 Channel limit trimmed rows before recheck: 0
 Group limit trimmed rows before recheck: 0
-Family compact playlist: 359 rows / 291 names / 359 URLs
+Family compact playlist: 371 rows / 300 names / 371 URLs
 
 ## Groups
 
 | Group | Rows |
 |---|---:|
 | 央视频道 | 49 |
-| 卫视频道 | 62 |
-| 地方频道 | 144 |
-| 影视剧场 | 65 |
-| 少儿动漫 | 5 |
+| 卫视频道 | 59 |
+| 地方频道 | 158 |
+| 影视剧场 | 67 |
+| 少儿动漫 | 4 |
 | 体育纪实 | 19 |
 | 生活休闲 | 4 |
 | 综合娱乐 | 18 |
@@ -39,17 +39,17 @@ Family compact playlist: 359 rows / 291 names / 359 URLs
 
 - TXT files: ku9-family.txt, live-family.txt
 - M3U file: family.m3u
-- Rows: 359
-- Unique names: 291
-- Unique URLs: 359
+- Rows: 371
+- Unique names: 300
+- Unique URLs: 371
 
 | Group | Rows |
 |---|---:|
 | 央视频道 | 49 |
-| 卫视频道 | 62 |
-| 地方频道 | 140 |
-| 影视剧场 | 64 |
-| 少儿动漫 | 5 |
+| 卫视频道 | 59 |
+| 地方频道 | 154 |
+| 影视剧场 | 66 |
+| 少儿动漫 | 4 |
 | 体育纪实 | 17 |
 | 生活休闲 | 4 |
 | 综合娱乐 | 18 |
@@ -58,8 +58,8 @@ Family compact playlist: 359 rows / 291 names / 359 URLs
 
 | Source | Rows |
 |---|---:|
-| zbds_iptv4_txt | 207 |
-| shangyan_gitv_m3u | 121 |
+| zbds_iptv4_txt | 221 |
+| shangyan_gitv_m3u | 119 |
 | oktv_comprehensive_php | 22 |
 | iptv_org_cn | 10 |
 | free_tv_world | 6 |
@@ -75,20 +75,20 @@ Family compact playlist: 359 rows / 291 names / 359 URLs
 
 ### 卫视频道
 - shangyan_gitv_m3u: 38
-- zbds_iptv4_txt: 14
+- zbds_iptv4_txt: 11
 - oktv_comprehensive_php: 10
 
 ### 地方频道
-- zbds_iptv4_txt: 98
-- shangyan_gitv_m3u: 46
+- zbds_iptv4_txt: 115
+- shangyan_gitv_m3u: 43
 
 ### 影视剧场
-- zbds_iptv4_txt: 63
+- zbds_iptv4_txt: 65
 - shangyan_gitv_m3u: 2
 
 ### 少儿动漫
 - shangyan_gitv_m3u: 3
-- zbds_iptv4_txt: 2
+- zbds_iptv4_txt: 1
 
 ### 体育纪实
 - zbds_iptv4_txt: 19
@@ -97,8 +97,8 @@ Family compact playlist: 359 rows / 291 names / 359 URLs
 - shangyan_gitv_m3u: 4
 
 ### 综合娱乐
-- shangyan_gitv_m3u: 11
-- zbds_iptv4_txt: 7
+- shangyan_gitv_m3u: 12
+- zbds_iptv4_txt: 6
 
 ## First 80 final published rows
 
@@ -110,6 +110,7 @@ Family compact playlist: 359 rows / 291 names / 359 URLs
 - 央视频道 / CCTV-2 / shangyan_gitv_m3u / http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 - 央视频道 / CCTV-3 / iptv_org_cn / http://74.91.26.218:82/live/cctv3hd.m3u8
 - 央视频道 / CCTV-3 / oktv_comprehensive_php / http://173.208.212.130:8181/720p/cctv3.m3u8
+- 央视频道 / CCTV-3 / zbds_iptv4_txt / http://gmxw.7766.org:808/hls/91/index.m3u8
 - 央视频道 / CCTV-3 / shangyan_gitv_m3u / http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 - 央视频道 / CCTV-4 / shangyan_gitv_m3u / http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 - 央视频道 / CCTV-4中文国际（亚） / free_tv_world / http://74.91.26.218:82/live/cctv4hd.m3u8
@@ -123,7 +124,6 @@ Family compact playlist: 359 rows / 291 names / 359 URLs
 - 央视频道 / CCTV-7 / iptv_org_cn / http://74.91.26.218:82/live/cctv7hd.m3u8
 - 央视频道 / CCTV-7 / oktv_comprehensive_php / http://173.208.212.130:8181/720p/cctv7.m3u8
 - 央视频道 / CCTV-7 / shangyan_gitv_m3u / http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
-- 央视频道 / CCTV-8 / zbds_iptv4_txt / http://gmxw.7766.org:808/hls/96/index.m3u8
 - 央视频道 / CCTV-8 / iptv_org_cn / http://74.91.26.218:82/live/cctv8hd.m3u8
 - 央视频道 / CCTV-8 / oktv_comprehensive_php / http://173.208.212.130:8181/720p/cctv8.m3u8
 - 央视频道 / CCTV-8 / shangyan_gitv_m3u / http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
@@ -156,10 +156,8 @@ Family compact playlist: 359 rows / 291 names / 359 URLs
 - 卫视频道 / 河南卫视 / shangyan_gitv_m3u / http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
 - 卫视频道 / 北京卫视 / oktv_comprehensive_php / http://173.208.212.130:8181/720p/bjws.m3u8
 - 卫视频道 / 北京卫视 / shangyan_gitv_m3u / http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
-- 卫视频道 / 东方卫视 / zbds_iptv4_txt / http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 - 卫视频道 / 东方卫视 / oktv_comprehensive_php / http://173.208.212.130:8181/720p/dfws.m3u8
 - 卫视频道 / 东方卫视 / shangyan_gitv_m3u / http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
-- 卫视频道 / 东方卫视 / zbds_iptv4_txt / https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 - 卫视频道 / 浙江卫视 / zbds_iptv4_txt / http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 - 卫视频道 / 浙江卫视 / oktv_comprehensive_php / http://173.208.212.130:8181/720p/zjws.m3u8
 - 卫视频道 / 浙江卫视 / shangyan_gitv_m3u / http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
@@ -182,13 +180,15 @@ Family compact playlist: 359 rows / 291 names / 359 URLs
 - 卫视频道 / 兵团卫视 / shangyan_gitv_m3u / http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8
 - 卫视频道 / 内蒙古卫视 / zbds_iptv4_txt / http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 - 卫视频道 / 内蒙古卫视 / shangyan_gitv_m3u / http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
+- 卫视频道 / 厦门卫视 / shangyan_gitv_m3u / http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8
+- 卫视频道 / 吉林卫视 / shangyan_gitv_m3u / http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
 
 ## Playback and backup evidence
 
-- Single-line channels: 241
-- Channels with distinct-host backups: 34
-- Line-count distribution: {'1': 241, '2': 31, '3': 13, '4': 6}
-- Media measurement types: {'complete_segment': 55, 'partial_segment_estimate': 233, 'unmeasured': 78}
+- Single-line channels: 244
+- Channels with distinct-host backups: 36
+- Line-count distribution: {'1': 244, '2': 39, '3': 12, '4': 5}
+- Media measurement types: {'partial_segment_estimate': 219, 'complete_segment': 82, 'unmeasured': 77}
 - Selection mode: availability. Availability mode keeps all verified URLs and ignores runner/local speed; configured source/history preference and independent hosts determine order.
 - Temporary local priority: {'active': False, 'observed_urls': 0, 'published_urls_covered': 0, 'generated_at_utc': '2026-10-29T08:16:23.521454+00:00', 'expires_at_utc': '2026-10-31T08:16:23.521454Z', 'scope': 'current local computer; not television', 'stale_reason': 'expires_at_utc reached'}
 - Partial-segment estimates are not full-segment or prolonged TV playback tests. Failed lines are never retained as backups.

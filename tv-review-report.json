@@ -1,20 +1,31 @@
 {
   "schema_version": 1,
-  "generated_utc": "2027-01-01T03:12:36Z",
+  "generated_utc": "2027-01-01T16:43:26Z",
   "subscription": "ku9-live.txt",
   "verified_subscription": "live-curated.txt",
-  "channel_count": 291,
-  "line_count": 366,
-  "verified_lines": 366,
-  "verified_channels": 291,
-  "review_lines": 0,
-  "review_channels": 0,
+  "channel_count": 301,
+  "line_count": 379,
+  "verified_lines": 378,
+  "verified_channels": 300,
+  "review_lines": 1,
+  "review_channels": 1,
   "missing_required_channels": [],
   "classification": "verified and pending_tv_review are counted separately",
   "selection": "all verified URLs; all eligible real URLs only for core channels without verified URLs",
   "speed_filter_enabled": false,
-  "review_rows": [],
+  "review_rows": [
+    {
+      "group": "央视频道",
+      "name": "CCTV-4K",
+      "url": "http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8",
+      "source": "zbds_iptv4_txt",
+      "checked_at": "2027-01-01T16:42:29.544937+00:00",
+      "check_ok": false,
+      "check_detail": "segment bad 200 application/octet-stream; charset=utf-8 bytes=131072 checked=1 expansions=2 unknown/mpeg-ts: TS packets found but PAT/PMT video track not observed",
+      "status": "pending_tv_review"
+    }
+  ],
   "excluded_candidate_rows": {
-    "ambiguous_url_identity": 36
+    "ambiguous_url_identity": 33
   }
 }

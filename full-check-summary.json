@@ -1,17 +1,17 @@
 {
-  "generated": "2027-01-01 03:12:36",
-  "generated_utc": "2027-01-01T03:12:36Z",
-  "generated_beijing": "2027-01-01 11:12:36 Asia/Shanghai",
+  "generated": "2027-01-01 16:43:26",
+  "generated_utc": "2027-01-01T16:43:26Z",
+  "generated_beijing": "2027-01-02 00:43:26 Asia/Shanghai",
   "source_config_sha256": "5823017802afc9b314be81be985217736a5932718b889953b8afc3482c323798",
   "sources_configured_total": 44,
   "sources_enabled_total": 35,
   "sources_recovery_total": 2,
   "sources_disabled_total": 7,
   "sources_total": 37,
-  "sources_fetched_ok": 35,
-  "sources_contributing": 31,
+  "sources_fetched_ok": 33,
+  "sources_contributing": 29,
   "sources_contributing_semantics": "legacy: fetched and parsed rows before permission/scope filtering; not media-eligible or finally published sources",
-  "upstream_fetch_bytes": 6525560,
+  "upstream_fetch_bytes": 6163424,
   "resource_budgets": {
     "max_candidates_per_source": 50000,
     "max_total_candidates": 250000,
@@ -22,18 +22,18 @@
   },
   "probe_scheduling": {
     "strategy": "host_aware_bounded_futures",
-    "initial_host_count": 120,
+    "initial_host_count": 116,
     "workers": 192,
     "workers_per_host": 8
   },
-  "parsed_candidates": 32203,
-  "eligible_candidates": 963,
-  "policy_excluded_candidates": 31240,
+  "parsed_candidates": 30322,
+  "eligible_candidates": 958,
+  "policy_excluded_candidates": 29364,
   "policy_exclusions": {
-    "source permission pending or restricted": 18198,
-    "foreign_or_non_chinese_channel": 147,
+    "source permission pending or restricted": 16318,
+    "foreign_or_non_chinese_channel": 146,
     "chinese_channel_identity_unconfirmed": 407,
-    "foreign_channel_origin": 12320,
+    "foreign_channel_origin": 12325,
     "cgtn_url": 1,
     "latin_noise_name": 9,
     "outside user-requested exact public URL selection": 158
@@ -46,13 +46,13 @@
   "sources_media_eligible": 8,
   "same_run_successful_probes_reused": 0,
   "url_budget_seconds": 60,
-  "unique_candidates": 608,
-  "unique_name_url_candidates": 627,
-  "checked_candidates": 608,
-  "broad_media_probe_checked": 608,
+  "unique_candidates": 607,
+  "unique_name_url_candidates": 624,
+  "checked_candidates": 607,
+  "broad_media_probe_checked": 607,
   "broad_checked_all_unique": true,
-  "strict_video_checked_unique": 455,
-  "strict_progress_checked_unique": 326,
+  "strict_video_checked_unique": 485,
+  "strict_progress_checked_unique": 355,
   "checked_all_unique": true,
   "first_pass_validation": {
     "require_video_track": false,
@@ -60,23 +60,23 @@
     "hls_segment_checks": 2,
     "core_hls_segment_checks": 3
   },
-  "playable_channel_names": 343,
-  "playable_unique_urls": 421,
-  "playable_name_url_lines": 438,
-  "playable_urls_found": 438,
-  "all_playable_lines": 438,
-  "pre_curated_published_lines": 437,
-  "primary_published_lines": 366,
+  "playable_channel_names": 384,
+  "playable_unique_urls": 481,
+  "playable_name_url_lines": 498,
+  "playable_urls_found": 498,
+  "all_playable_lines": 498,
+  "pre_curated_published_lines": 498,
+  "primary_published_lines": 378,
   "full_catalog": true,
   "limits_applied_after_strict_recheck": false,
-  "pre_recheck_curated_lines": 406,
-  "pre_recheck_curated_channel_names": 323,
+  "pre_recheck_curated_lines": 465,
+  "pre_recheck_curated_channel_names": 362,
   "pre_recheck_curated_groups": {
-    "央视频道": 46,
-    "卫视频道": 65,
-    "地方频道": 166,
-    "影视剧场": 65,
-    "少儿动漫": 5,
+    "央视频道": 47,
+    "卫视频道": 62,
+    "地方频道": 226,
+    "影视剧场": 67,
+    "少儿动漫": 4,
     "体育纪实": 19,
     "音乐综艺": 17,
     "生活休闲": 4,
@@ -85,16 +85,16 @@
   "pre_recheck_curated_sources": {
     "iptv_org_cn": 10,
     "oktv_comprehensive_php": 22,
-    "shangyan_gitv_m3u": 125,
-    "free_tv_world": 6,
-    "zbds_iptv4_txt": 243
+    "shangyan_gitv_m3u": 133,
+    "zbds_iptv4_txt": 294,
+    "free_tv_world": 6
   },
   "pre_recheck_per_group_unique_names": {
     "央视频道": 21,
-    "卫视频道": 36,
-    "地方频道": 140,
-    "影视剧场": 64,
-    "少儿动漫": 5,
+    "卫视频道": 35,
+    "地方频道": 179,
+    "影视剧场": 66,
+    "少儿动漫": 4,
     "体育纪实": 17,
     "音乐综艺": 17,
     "生活休闲": 4,
@@ -103,14 +103,14 @@
     "海外华语频道": 0
   },
   "stability_history_loaded": true,
-  "stability_history_urls": 493,
+  "stability_history_urls": 618,
   "home_priority": {
     "enabled": false,
     "configured": true,
     "active": false,
     "fresh": false,
     "stale_reason": "expires_at_utc reached",
-    "age_hours": 1530.937,
+    "age_hours": 1544.451,
     "max_age_hours": 48,
     "generated_at_utc": "2026-10-29T08:16:23.521454+00:00",
     "expires_at_utc": "2026-10-31T08:16:23.521454Z",
@@ -134,18 +134,18 @@
       "地方频道",
       "央视频道"
     ],
-    "previous_rows_eligible": 172,
-    "added_to_candidate_pool": 49,
+    "previous_rows_eligible": 259,
+    "added_to_candidate_pool": 20,
     "requires_current_media_recheck": true
   },
-  "curated_published_lines": 366,
-  "curated_channel_names": 291,
+  "curated_published_lines": 378,
+  "curated_channel_names": 300,
   "curated_groups": {
     "央视频道": 49,
-    "卫视频道": 62,
-    "地方频道": 144,
-    "影视剧场": 65,
-    "少儿动漫": 5,
+    "卫视频道": 59,
+    "地方频道": 158,
+    "影视剧场": 67,
+    "少儿动漫": 4,
     "体育纪实": 19,
     "生活休闲": 4,
     "综合娱乐": 18
@@ -153,16 +153,16 @@
   "curated_sources": {
     "iptv_org_cn": 10,
     "oktv_comprehensive_php": 22,
-    "shangyan_gitv_m3u": 121,
-    "free_tv_world": 6,
-    "zbds_iptv4_txt": 207
+    "shangyan_gitv_m3u": 119,
+    "zbds_iptv4_txt": 221,
+    "free_tv_world": 6
   },
   "per_group_unique_names": {
     "央视频道": 21,
     "卫视频道": 36,
-    "地方频道": 126,
-    "影视剧场": 64,
-    "少儿动漫": 5,
+    "地方频道": 134,
+    "影视剧场": 66,
+    "少儿动漫": 4,
     "体育纪实": 17,
     "音乐综艺": 0,
     "生活休闲": 4,
@@ -171,8 +171,8 @@
     "海外华语频道": 0
   },
   "alias_resolution": {
-    "conflicting_urls_excluded": 15,
-    "conflicting_alias_rows_excluded": 32,
+    "conflicting_urls_excluded": 16,
+    "conflicting_alias_rows_excluded": 33,
     "report_file": "alias-conflict-report.md",
     "candidate_pool_file": "curated-candidate-pool.csv"
   },
@@ -183,7 +183,7 @@
     "group_limit_trimmed_counts": {},
     "strict_filter_dropped_rows": 0,
     "drop_counts": {
-      "ambiguous_url_identity": 32
+      "ambiguous_url_identity": 33
     },
     "top_strict_drop_reasons": {},
     "group_max_rows": {
@@ -213,27 +213,27 @@
     }
   },
   "final_primary_file": "live-curated.txt",
-  "final_primary_published_lines": 366,
+  "final_primary_published_lines": 378,
   "publication_policy": "available_channels",
   "curated_group_sources": {
     "央视频道|iptv_org_cn": 10,
     "央视频道|oktv_comprehensive_php": 12,
     "央视频道|shangyan_gitv_m3u": 17,
-    "央视频道|free_tv_world": 6,
     "央视频道|zbds_iptv4_txt": 4,
+    "央视频道|free_tv_world": 6,
     "卫视频道|shangyan_gitv_m3u": 38,
     "卫视频道|oktv_comprehensive_php": 10,
-    "卫视频道|zbds_iptv4_txt": 14,
-    "地方频道|zbds_iptv4_txt": 98,
-    "地方频道|shangyan_gitv_m3u": 46,
+    "卫视频道|zbds_iptv4_txt": 11,
+    "地方频道|zbds_iptv4_txt": 115,
+    "地方频道|shangyan_gitv_m3u": 43,
     "影视剧场|shangyan_gitv_m3u": 2,
-    "影视剧场|zbds_iptv4_txt": 63,
+    "影视剧场|zbds_iptv4_txt": 65,
     "少儿动漫|shangyan_gitv_m3u": 3,
-    "少儿动漫|zbds_iptv4_txt": 2,
+    "少儿动漫|zbds_iptv4_txt": 1,
     "体育纪实|zbds_iptv4_txt": 19,
     "生活休闲|shangyan_gitv_m3u": 4,
-    "综合娱乐|zbds_iptv4_txt": 7,
-    "综合娱乐|shangyan_gitv_m3u": 11
+    "综合娱乐|zbds_iptv4_txt": 6,
+    "综合娱乐|shangyan_gitv_m3u": 12
   },
   "per_group_unique_names_semantics": "final_published_playlist",
   "final_publish_report_file": "final-publish-report.md",
@@ -244,15 +244,15 @@
       "live-family.txt"
     ],
     "m3u_file": "family.m3u",
-    "lines": 359,
-    "unique_names": 291,
-    "unique_urls": 359,
+    "lines": 371,
+    "unique_names": 300,
+    "unique_urls": 371,
     "groups": {
       "央视频道": 49,
-      "卫视频道": 62,
-      "地方频道": 140,
-      "影视剧场": 64,
-      "少儿动漫": 5,
+      "卫视频道": 59,
+      "地方频道": 154,
+      "影视剧场": 66,
+      "少儿动漫": 4,
       "体育纪实": 17,
       "生活休闲": 4,
       "综合娱乐": 18
@@ -265,20 +265,20 @@
     "history_file": "stability-state.json",
     "state_artifact_only": true,
     "state_update_mode": "deferred_until_maintenance_success",
-    "observation_id": "53080375874:1864f73d70b20409f9bef8fc90fd93e46593b49d",
+    "observation_id": "53167618332:6072b4649842180b99b881099f30b8dc1fca7dd5",
     "observation_applied": false,
-    "tracked_urls_before": 493,
-    "tracked_urls_after": 618,
+    "tracked_urls_before": 618,
+    "tracked_urls_after": 627,
     "max_entries": 5000,
     "evidence_counter_cap": 20,
     "streak_cap": 10,
     "last_seen_granularity": "beijing_week_start",
-    "new_urls": 125,
-    "updated_urls": 455,
-    "ok_updates": 366,
-    "fail_updates": 89,
+    "new_urls": 9,
+    "updated_urls": 485,
+    "ok_updates": 378,
+    "fail_updates": 107,
     "trimmed_urls": 0,
-    "last_updated_beijing": "2027-01-01T11:24:51+08:00",
+    "last_updated_beijing": "2027-01-02T00:58:10+08:00",
     "current_adjustment_min": -90,
     "current_adjustment_max": 140,
     "observation_pending": true
@@ -287,26 +287,26 @@
     "publication_policy": "available_channels",
     "backup_trimmed_rows": 0,
     "failure_ratio_is_blocking": false,
-    "post_retry_failed_url_ratio": 0.17980295566502463,
+    "post_retry_failed_url_ratio": 0.221505376344086,
     "warnings": [],
     "enabled": true,
     "status": "ok",
     "outputs_rewritten": true,
-    "candidate_after_rows": 366,
+    "candidate_after_rows": 378,
     "policy_version": 1,
-    "checked_unique_urls": 455,
-    "initial_checked_unique_urls": 406,
-    "before_rows": 406,
-    "after_rows": 366,
-    "removed_rows": 73,
-    "net_row_delta": -40,
-    "first_pass_failed_unique_urls": 83,
-    "slow_retry_attempted_unique_urls": 83,
-    "slow_retry_recovered_unique_urls": 10,
-    "post_retry_failed_unique_urls": 73,
-    "initial_failed_unique_urls": 73,
-    "refill_failed_unique_urls": 16,
-    "failed_unique_urls": 89,
+    "checked_unique_urls": 485,
+    "initial_checked_unique_urls": 465,
+    "before_rows": 465,
+    "after_rows": 378,
+    "removed_rows": 103,
+    "net_row_delta": -87,
+    "first_pass_failed_unique_urls": 110,
+    "slow_retry_attempted_unique_urls": 110,
+    "slow_retry_recovered_unique_urls": 7,
+    "post_retry_failed_unique_urls": 103,
+    "initial_failed_unique_urls": 103,
+    "refill_failed_unique_urls": 4,
+    "failed_unique_urls": 107,
     "core_progress_required": true,
     "broadcast_progress_required": true,
     "progress_required_groups": [
@@ -317,36 +317,36 @@
     "require_video_track": true,
     "require_frame_decode": true,
     "minimum_decoded_frames": 3,
-    "frame_decoded_unique_urls": 366,
-    "video_track_verified_unique_urls": 366,
+    "frame_decoded_unique_urls": 378,
+    "video_track_verified_unique_urls": 378,
     "audio_only_rejected_unique_urls": 0,
-    "unknown_track_rejected_unique_urls": 1,
+    "unknown_track_rejected_unique_urls": 0,
     "public_network_policy_enabled": true,
     "refill": {
       "enabled": true,
       "channels_with_deficit": 94,
-      "target_rows": 122,
-      "attempted_unique_urls": 49,
-      "playable_unique_urls": 33,
-      "refilled_rows": 33,
-      "unresolved_rows": 89,
-      "historical_candidates_available": 49,
-      "historical_target_rows": 49,
-      "historical_attempted_unique_urls": 49,
-      "historical_playable_unique_urls": 33,
-      "historical_refilled_rows": 33,
+      "target_rows": 123,
+      "attempted_unique_urls": 20,
+      "playable_unique_urls": 16,
+      "refilled_rows": 16,
+      "unresolved_rows": 107,
+      "historical_candidates_available": 20,
+      "historical_target_rows": 20,
+      "historical_attempted_unique_urls": 20,
+      "historical_playable_unique_urls": 16,
+      "historical_refilled_rows": 16,
       "initial_retry": {
         "configured_attempts": 1,
         "timeout_seconds": 14,
         "workers": 8,
-        "first_pass_failed_unique_urls": 83,
-        "initial_failed_unique_urls": 83,
-        "attempted_unique_urls": 83,
-        "recovered_unique_urls": 10,
-        "still_failed_unique_urls": 73
+        "first_pass_failed_unique_urls": 110,
+        "initial_failed_unique_urls": 110,
+        "attempted_unique_urls": 110,
+        "recovered_unique_urls": 7,
+        "still_failed_unique_urls": 103
       },
-      "initial_failed_url_ratio": 0.17980295566502463,
-      "unresolved_target_row_ratio": 0.1956043956043956
+      "initial_failed_url_ratio": 0.221505376344086,
+      "unresolved_target_row_ratio": 0.22061855670103092
     },
     "historical_fallback": {
       "enabled": true,
@@ -355,67 +355,64 @@
         "地方频道",
         "央视频道"
       ],
-      "candidates_available": 49,
-      "target_rows": 49,
-      "attempted_unique_urls": 49,
-      "playable_unique_urls": 33,
-      "refilled_rows": 33
+      "candidates_available": 20,
+      "target_rows": 20,
+      "attempted_unique_urls": 20,
+      "playable_unique_urls": 16,
+      "refilled_rows": 16
     },
     "slow_retry": {
       "configured_attempts": 1,
       "timeout_seconds": 14,
       "workers": 8,
-      "first_pass_failed_unique_urls": 83,
-      "initial_failed_unique_urls": 83,
-      "attempted_unique_urls": 83,
-      "recovered_unique_urls": 10,
-      "still_failed_unique_urls": 73
+      "first_pass_failed_unique_urls": 110,
+      "initial_failed_unique_urls": 110,
+      "attempted_unique_urls": 110,
+      "recovered_unique_urls": 7,
+      "still_failed_unique_urls": 103
     },
-    "elapsed_seconds": 734.1
+    "elapsed_seconds": 883.0
   },
   "playback_redundancy": {
-    "channel_count": 291,
-    "line_count": 366,
+    "channel_count": 300,
+    "line_count": 378,
     "channels_by_line_count": {
-      "1": 241,
-      "2": 31,
-      "3": 13,
-      "4": 6
+      "1": 244,
+      "2": 39,
+      "3": 12,
+      "4": 5
     },
-    "single_line_channels": 241,
-    "channels_with_independent_host_backups": 34,
+    "single_line_channels": 244,
+    "channels_with_independent_host_backups": 36,
     "primary_host_counts": {
-      "live.metshop.top": 69,
+      "live.metshop.top": 68,
       "shangyan-livod-cdn.cmsrict.com": 28,
+      "l.cztvcloud.com": 19,
       "play1-qk.nmtv.cn": 18,
       "hwapi.yntv.net": 14,
-      "74.91.26.218": 12,
-      "l.cztvcloud.com": 11,
+      "74.91.26.218": 13,
+      "jwcdnqx.hebyun.com.cn": 10,
       "stream5.jlntv.cn": 10,
-      "qnhi-hls.gzstv.com": 7,
+      "173.208.212.130": 8,
       "stream8.jlntv.cn": 7,
-      "173.208.212.130": 6,
+      "qnhi-hls.gzstv.com": 7,
       "live.gstv.com.cn": 6,
-      "jwcdnqx.hebyun.com.cn": 6,
       "live-auth.51kandianshi.com": 6,
-      "gmxw.7766.org": 5,
       "play.kankanlive.com": 5,
       "live.zohi.tv": 4,
-      "gd.wsd.gd.cn": 4,
+      "gmxw.7766.org": 3,
       "stream10.jlntv.cn": 3,
       "jrlive.jrntv.com": 3,
-      "zjtv-wshls.homecdn.com": 3,
       "ali-xwl.cztv.com": 2,
       "zbbf2.ahbztv.com": 2,
-      "liveout.btzx.com.cn": 2,
       "nklive.nbs.cn": 2,
-      "8.138.7.223": 2,
+      "zjtv-wshls.homecdn.com": 2,
       "live.xysrmt.cn": 2,
       "live.spccmc.com": 2,
       "jwplay.hebyun.com.cn": 2,
+      "yztv-wshls.yzbtv.cn": 2,
       "dash2.antik.sk": 1,
       "69.30.245.50": 1,
-      "bp-resource-dfl.bestv.cn": 1,
       "hlsal-ldvt.qing.mgtv.com": 1,
       "61.216.67.119": 1,
       "119.39.9.8": 1,
@@ -430,6 +427,7 @@
       "hwapi.yntv.cn": 1,
       "live.zzyxxw.com": 1,
       "tvfile.jyrmt.cn": 1,
+      "liveout.btzx.com.cn": 1,
       "615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn": 1,
       "l2fpdktp.live.sxmty.com": 1,
       "m3u8channel-bx.yunxya.com": 1,
@@ -444,28 +442,32 @@
       "zb.gxlbamc.com": 1,
       "live.wjyanghu.com": 1,
       "59.175.226.142": 1,
+      "qmmqvzoz.live.sxmty.com": 1,
       "m3u8channel.ganzitv.com": 1,
       "play.jinnantv.top": 1,
       "p2hs.vzan.com": 1,
       "222.179.42.129": 1,
       "tylive.kan0512.com": 1,
       "m3u8channel-yj.yunxya.com": 1,
+      "live.jinchuanrmt.com": 1,
       "139.203.180.9": 1,
       "183.64.174.171": 1,
+      "cm-wshls.homecdn.com": 1,
       "www.wxhcgbds.com": 1,
       "play.yunxya.com": 1,
       "qcfile.qcrmt.com": 1,
+      "gd.wsd.gd.cn": 1,
       "hls.nntv.cn": 1,
+      "8.138.7.223": 1,
       "ali-m-l.cztv.com": 1,
       "222.179.155.21": 1,
       "iswtv.swrtv.com": 1,
-      "yztv-wshls.homecdn.com": 1,
-      "yztv-wshls.yzbtv.cn": 1
+      "yztv-wshls.homecdn.com": 1
     },
     "media_measurements": {
-      "complete_segment": 55,
-      "partial_segment_estimate": 233,
-      "unmeasured": 78
+      "partial_segment_estimate": 219,
+      "complete_segment": 82,
+      "unmeasured": 77
     },
     "measurement_scope": "current runner network; worst sampled HLS segment margin, not TV playback guarantee",
     "selection_mode": "availability",
@@ -505,9 +507,9 @@
       },
       {
         "name": "CCTV-3",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "count": 3
+        "published_rows": 4,
+        "unique_urls": 4,
+        "count": 4
       },
       {
         "name": "CCTV-4",
@@ -535,9 +537,9 @@
       },
       {
         "name": "CCTV-8",
-        "published_rows": 4,
-        "unique_urls": 4,
-        "count": 4
+        "published_rows": 3,
+        "unique_urls": 3,
+        "count": 3
       },
       {
         "name": "CCTV-9",
@@ -641,9 +643,9 @@
       },
       {
         "name": "东方卫视",
-        "published_rows": 4,
-        "unique_urls": 4,
-        "count": 4
+        "published_rows": 2,
+        "unique_urls": 2,
+        "count": 2
       },
       {
         "name": "浙江卫视",
@@ -707,9 +709,9 @@
       },
       {
         "name": "安徽卫视",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "count": 3
+        "published_rows": 2,
+        "unique_urls": 2,
+        "count": 2
       },
       {
         "name": "东南卫视",
@@ -828,16 +830,16 @@
     "status": "ok",
     "channel_scope_violation_count": 0,
     "channel_scope_violation_sample": [],
-    "rows": 366,
-    "unique_channel_identities": 291,
-    "unique_names": 291,
-    "unique_urls": 366,
+    "rows": 378,
+    "unique_channel_identities": 300,
+    "unique_names": 300,
+    "unique_urls": 378,
     "groups": {
       "央视频道": 49,
-      "卫视频道": 62,
-      "地方频道": 144,
-      "影视剧场": 65,
-      "少儿动漫": 5,
+      "卫视频道": 59,
+      "地方频道": 158,
+      "影视剧场": 67,
+      "少儿动漫": 4,
       "体育纪实": 19,
       "生活休闲": 4,
       "综合娱乐": 18
@@ -861,10 +863,10 @@
       },
       {
         "name": "CCTV-3",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "unique_hosts": 3,
-        "count": 3
+        "published_rows": 4,
+        "unique_urls": 4,
+        "unique_hosts": 4,
+        "count": 4
       },
       {
         "name": "CCTV-4",
@@ -896,10 +898,10 @@
       },
       {
         "name": "CCTV-8",
-        "published_rows": 4,
-        "unique_urls": 4,
-        "unique_hosts": 4,
-        "count": 4
+        "published_rows": 3,
+        "unique_urls": 3,
+        "unique_hosts": 3,
+        "count": 3
       },
       {
         "name": "CCTV-9",
@@ -1003,10 +1005,10 @@
       },
       {
         "name": "东方卫视",
-        "published_rows": 4,
-        "unique_urls": 4,
-        "unique_hosts": 3,
-        "count": 4
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "浙江卫视",
@@ -1080,10 +1082,10 @@
       },
       {
         "name": "安徽卫视",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "unique_hosts": 3,
-        "count": 3
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "东南卫视",
@@ -1230,13 +1232,6 @@
         "count": 3
       },
       {
-        "name": "CCTV-3",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "unique_hosts": 3,
-        "count": 3
-      },
-      {
         "name": "CCTV-4",
         "published_rows": 1,
         "unique_urls": 1,
@@ -1259,6 +1254,13 @@
       },
       {
         "name": "CCTV-7",
+        "published_rows": 3,
+        "unique_urls": 3,
+        "unique_hosts": 3,
+        "count": 3
+      },
+      {
+        "name": "CCTV-8",
         "published_rows": 3,
         "unique_urls": 3,
         "unique_hosts": 3,
@@ -1358,6 +1360,13 @@
         "count": 2
       },
       {
+        "name": "东方卫视",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
         "name": "江苏卫视",
         "published_rows": 2,
         "unique_urls": 2,
@@ -1415,10 +1424,10 @@
       },
       {
         "name": "安徽卫视",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "unique_hosts": 3,
-        "count": 3
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "东南卫视",
@@ -1548,9 +1557,9 @@
       }
     ],
     "host_diversity": {
-      "unique_hosts": 79,
-      "top_host_share": 0.1912568306010929,
-      "top5_host_share": 0.5027322404371585,
+      "unique_hosts": 81,
+      "top_host_share": 0.18253968253968253,
+      "top5_host_share": 0.5132275132275133,
       "max_top_host_share": 0.5,
       "max_top5_host_share": 0.8,
       "warn_top_host_share": 0.3,
@@ -1561,53 +1570,53 @@
       "top_hosts": [
         {
           "host": "live.metshop.top",
-          "rows": 70,
-          "share": 0.1912568306010929
+          "rows": 69,
+          "share": 0.18253968253968253
         },
         {
           "host": "shangyan-livod-cdn.cmsrict.com",
           "rows": 57,
-          "share": 0.1557377049180328
+          "share": 0.15079365079365079
+        },
+        {
+          "host": "l.cztvcloud.com",
+          "rows": 28,
+          "share": 0.07407407407407407
         },
         {
           "host": "173.208.212.130",
           "rows": 22,
-          "share": 0.060109289617486336
+          "share": 0.0582010582010582
         },
         {
           "host": "play1-qk.nmtv.cn",
           "rows": 18,
-          "share": 0.04918032786885246
-        },
-        {
-          "host": "l.cztvcloud.com",
-          "rows": 17,
-          "share": 0.04644808743169399
+          "share": 0.047619047619047616
         },
         {
           "host": "74.91.26.218",
           "rows": 14,
-          "share": 0.03825136612021858
+          "share": 0.037037037037037035
         },
         {
           "host": "hwapi.yntv.net",
           "rows": 14,
-          "share": 0.03825136612021858
+          "share": 0.037037037037037035
+        },
+        {
+          "host": "jwcdnqx.hebyun.com.cn",
+          "rows": 10,
+          "share": 0.026455026455026454
         },
         {
           "host": "stream5.jlntv.cn",
           "rows": 10,
-          "share": 0.0273224043715847
-        },
-        {
-          "host": "qnhi-hls.gzstv.com",
-          "rows": 7,
-          "share": 0.01912568306010929
+          "share": 0.026455026455026454
         },
         {
           "host": "stream8.jlntv.cn",
-          "rows": 7,
-          "share": 0.01912568306010929
+          "rows": 8,
+          "share": 0.021164021164021163
         }
       ]
     },
@@ -1698,6 +1707,13 @@
         "count": 2
       },
       {
+        "name": "东方卫视",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
+      },
+      {
         "name": "江苏卫视",
         "published_rows": 2,
         "unique_urls": 2,
@@ -1752,6 +1768,13 @@
         "unique_urls": 1,
         "unique_hosts": 1,
         "count": 1
+      },
+      {
+        "name": "安徽卫视",
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "东南卫视",
@@ -1893,25 +1916,25 @@
     "url_identity_conflict_count": 0,
     "failures": [],
     "warnings": [
-      "core CCTV channels below independent URL warning target: CCTV-1=3, CCTV-2=3, CCTV-3=3, CCTV-4=1, CCTV-5=2, CCTV-6=3, CCTV-7=3, CCTV-9=2, CCTV-10=3, CCTV-11=3, CCTV-12=2, CCTV-13=2, CCTV-14=3, CCTV-16=2, CCTV-17=2, CCTV-5+=1",
-      "important satellite channels below independent URL warning target: 辽宁卫视=1, 河北卫视=1, 河南卫视=1, 北京卫视=2, 江苏卫视=2, 广东卫视=2, 深圳卫视=2, 天津卫视=2, 山西卫视=2, 内蒙古卫视=2, 吉林卫视=1, 黑龙江卫视=1, 安徽卫视=3, 东南卫视=2, 江西卫视=2, 山东卫视=2, 湖北卫视=1, 广西卫视=1, 海南卫视=1, 重庆卫视=1, 四川卫视=1, 贵州卫视=2, 云南卫视=1, 西藏卫视=1, 陕西卫视=1, 甘肃卫视=1, 青海卫视=1, 宁夏卫视=1, 新疆卫视=2, 兵团卫视=1, 厦门卫视=1",
-      "core channels below independent host warning target: CCTV-4=1, CCTV-5=2, CCTV-9=2, CCTV-12=2, CCTV-13=2, CCTV-16=2, CCTV-17=2, CCTV-5+=1, 辽宁卫视=1, 河北卫视=1, 河南卫视=1, 北京卫视=2, 江苏卫视=2, 广东卫视=2, 深圳卫视=2, 天津卫视=2, 山西卫视=2, 内蒙古卫视=2, 吉林卫视=1, 黑龙江卫视=1, 东南卫视=2, 江西卫视=2, 山东卫视=2, 湖北卫视=1, 广西卫视=1, 海南卫视=1, 重庆卫视=1, 四川卫视=1, 贵州卫视=2, 云南卫视=1, 西藏卫视=1, 陕西卫视=1, 甘肃卫视=1, 青海卫视=1, 宁夏卫视=1, 新疆卫视=2, 兵团卫视=1, 厦门卫视=1"
+      "core CCTV channels below independent URL warning target: CCTV-1=3, CCTV-2=3, CCTV-4=1, CCTV-5=2, CCTV-6=3, CCTV-7=3, CCTV-8=3, CCTV-9=2, CCTV-10=3, CCTV-11=3, CCTV-12=2, CCTV-13=2, CCTV-14=3, CCTV-16=2, CCTV-17=2, CCTV-5+=1",
+      "important satellite channels below independent URL warning target: 辽宁卫视=1, 河北卫视=1, 河南卫视=1, 北京卫视=2, 东方卫视=2, 江苏卫视=2, 广东卫视=2, 深圳卫视=2, 天津卫视=2, 山西卫视=2, 内蒙古卫视=2, 吉林卫视=1, 黑龙江卫视=1, 安徽卫视=2, 东南卫视=2, 江西卫视=2, 山东卫视=2, 湖北卫视=1, 广西卫视=1, 海南卫视=1, 重庆卫视=1, 四川卫视=1, 贵州卫视=2, 云南卫视=1, 西藏卫视=1, 陕西卫视=1, 甘肃卫视=1, 青海卫视=1, 宁夏卫视=1, 新疆卫视=2, 兵团卫视=1, 厦门卫视=1",
+      "core channels below independent host warning target: CCTV-4=1, CCTV-5=2, CCTV-9=2, CCTV-12=2, CCTV-13=2, CCTV-16=2, CCTV-17=2, CCTV-5+=1, 辽宁卫视=1, 河北卫视=1, 河南卫视=1, 北京卫视=2, 东方卫视=2, 江苏卫视=2, 广东卫视=2, 深圳卫视=2, 天津卫视=2, 山西卫视=2, 内蒙古卫视=2, 吉林卫视=1, 黑龙江卫视=1, 安徽卫视=2, 东南卫视=2, 江西卫视=2, 山东卫视=2, 湖北卫视=1, 广西卫视=1, 海南卫视=1, 重庆卫视=1, 四川卫视=1, 贵州卫视=2, 云南卫视=1, 西藏卫视=1, 陕西卫视=1, 甘肃卫视=1, 青海卫视=1, 宁夏卫视=1, 新疆卫视=2, 兵团卫视=1, 厦门卫视=1"
     ]
   },
   "family_quality_audit": {
     "publication_policy": "available_channels",
     "warnings": [],
     "status": "ok",
-    "rows": 359,
-    "unique_names": 291,
-    "unique_channel_identities": 291,
-    "unique_urls": 359,
+    "rows": 371,
+    "unique_names": 300,
+    "unique_channel_identities": 300,
+    "unique_urls": 371,
     "groups": {
       "央视频道": 49,
-      "卫视频道": 62,
-      "地方频道": 140,
-      "影视剧场": 64,
-      "少儿动漫": 5,
+      "卫视频道": 59,
+      "地方频道": 154,
+      "影视剧场": 66,
+      "少儿动漫": 4,
       "体育纪实": 17,
       "生活休闲": 4,
       "综合娱乐": 18
@@ -1933,10 +1956,10 @@
       },
       {
         "name": "CCTV-3",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "unique_hosts": 3,
-        "count": 3
+        "published_rows": 4,
+        "unique_urls": 4,
+        "unique_hosts": 4,
+        "count": 4
       },
       {
         "name": "CCTV-4",
@@ -1968,10 +1991,10 @@
       },
       {
         "name": "CCTV-8",
-        "published_rows": 4,
-        "unique_urls": 4,
-        "unique_hosts": 4,
-        "count": 4
+        "published_rows": 3,
+        "unique_urls": 3,
+        "unique_hosts": 3,
+        "count": 3
       },
       {
         "name": "CCTV-9",
@@ -2075,10 +2098,10 @@
       },
       {
         "name": "东方卫视",
-        "published_rows": 4,
-        "unique_urls": 4,
-        "unique_hosts": 3,
-        "count": 4
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "浙江卫视",
@@ -2152,10 +2175,10 @@
       },
       {
         "name": "安徽卫视",
-        "published_rows": 3,
-        "unique_urls": 3,
-        "unique_hosts": 3,
-        "count": 3
+        "published_rows": 2,
+        "unique_urls": 2,
+        "unique_hosts": 2,
+        "count": 2
       },
       {
         "name": "东南卫视",
@@ -2294,28 +2317,28 @@
   },
   "tv_coverage": {
     "schema_version": 1,
-    "generated_utc": "2027-01-01T03:12:36Z",
+    "generated_utc": "2027-01-01T16:43:26Z",
     "subscription": "ku9-live.txt",
     "verified_subscription": "live-curated.txt",
-    "channel_count": 291,
-    "line_count": 366,
-    "verified_lines": 366,
-    "verified_channels": 291,
-    "review_lines": 0,
-    "review_channels": 0,
+    "channel_count": 301,
+    "line_count": 379,
+    "verified_lines": 378,
+    "verified_channels": 300,
+    "review_lines": 1,
+    "review_channels": 1,
     "missing_required_channels": [],
     "classification": "verified and pending_tv_review are counted separately",
     "selection": "all verified URLs; all eligible real URLs only for core channels without verified URLs",
     "speed_filter_enabled": false
   },
   "guard_channel_coverage": {
-    "total": 291,
+    "total": 300,
     "groups": {
       "央视频道": 21,
       "卫视频道": 36,
-      "地方频道": 126,
-      "影视剧场": 64,
-      "少儿动漫": 5,
+      "地方频道": 134,
+      "影视剧场": 66,
+      "少儿动漫": 4,
       "体育纪实": 17,
       "生活休闲": 4,
       "综合娱乐": 18
@@ -2326,13 +2349,13 @@
     "schema_version": 3,
     "coverage_metric": "canonical_channels",
     "channel_coverage": {
-      "total": 291,
+      "total": 300,
       "groups": {
         "央视频道": 21,
         "卫视频道": 36,
-        "地方频道": 126,
-        "影视剧场": 64,
-        "少儿动漫": 5,
+        "地方频道": 134,
+        "影视剧场": 66,
+        "少儿动漫": 4,
         "体育纪实": 17,
         "生活休闲": 4,
         "综合娱乐": 18
@@ -2346,9 +2369,9 @@
     },
     "source_outages_block_publication": false,
     "status": "ok",
-    "baseline_lines": 259,
-    "current_lines": 366,
-    "total_drop_ratio": -0.41312741312741313,
+    "baseline_lines": 366,
+    "current_lines": 378,
+    "total_drop_ratio": -0.03278688524590164,
     "min_lines": 1,
     "max_total_drop_ratio": 0.2,
     "max_failed_sources": 5,
@@ -2364,34 +2387,34 @@
     "recheck_policy_version": 1,
     "group_deltas": {
       "央视频道": {
-        "baseline": 37,
+        "baseline": 49,
         "current": 49,
-        "delta": 12,
-        "drop_ratio": -0.32432432432432434
+        "delta": 0,
+        "drop_ratio": 0.0
       },
       "卫视频道": {
-        "baseline": 25,
-        "current": 62,
-        "delta": 37,
-        "drop_ratio": -1.48
+        "baseline": 62,
+        "current": 59,
+        "delta": -3,
+        "drop_ratio": 0.04838709677419355
       },
       "地方频道": {
-        "baseline": 105,
-        "current": 144,
-        "delta": 39,
-        "drop_ratio": -0.37142857142857144
+        "baseline": 144,
+        "current": 158,
+        "delta": 14,
+        "drop_ratio": -0.09722222222222222
       },
       "影视剧场": {
-        "baseline": 64,
-        "current": 65,
-        "delta": 1,
-        "drop_ratio": -0.015625
+        "baseline": 65,
+        "current": 67,
+        "delta": 2,
+        "drop_ratio": -0.03076923076923077
       },
       "少儿动漫": {
-        "baseline": 2,
-        "current": 5,
-        "delta": 3,
-        "drop_ratio": -1.5
+        "baseline": 5,
+        "current": 4,
+        "delta": -1,
+        "drop_ratio": 0.2
       },
       "体育纪实": {
         "baseline": 19,
@@ -2406,16 +2429,16 @@
         "drop_ratio": null
       },
       "生活休闲": {
-        "baseline": 0,
+        "baseline": 4,
         "current": 4,
-        "delta": 4,
-        "drop_ratio": null
+        "delta": 0,
+        "drop_ratio": 0.0
       },
       "综合娱乐": {
-        "baseline": 7,
+        "baseline": 18,
         "current": 18,
-        "delta": 11,
-        "drop_ratio": -1.5714285714285714
+        "delta": 0,
+        "drop_ratio": 0.0
       },
       "港澳台频道": {
         "baseline": 0,
@@ -2441,12 +2464,14 @@
     "invalid_mode_sources": [],
     "candidate_failed_sources": [
       "mursor_yy",
-      "mursor_bililive"
+      "mursor_bililive",
+      "freetv_huya",
+      "freetv_douyu"
     ],
     "candidate_zero_parsed_sources": [],
     "failures": [],
     "warnings": [
-      "candidate-only sources unavailable (non-blocking): ['mursor_yy', 'mursor_bililive']"
+      "candidate-only sources unavailable (non-blocking): ['mursor_yy', 'mursor_bililive', 'freetv_huya', 'freetv_douyu']"
     ]
   },
   "publish_size": {
@@ -2459,41 +2484,41 @@
     ],
     "manifest_file": "publish-manifest.json",
     "files": {
-      "live-curated.txt": 25483,
-      "live.txt": 25483,
-      "live-verified.txt": 25483,
-      "ku9-live.txt": 25476,
-      "live.m3u": 48329,
-      "ku9-family.txt": 24998,
-      "live-family.txt": 24998,
-      "family.m3u": 47413,
-      "final-publish-report.md": 11924,
+      "live-curated.txt": 26574,
+      "live.txt": 26574,
+      "live-verified.txt": 26574,
+      "ku9-live.txt": 26633,
+      "live.m3u": 50209,
+      "ku9-family.txt": 26089,
+      "live-family.txt": 26089,
+      "family.m3u": 49293,
+      "final-publish-report.md": 11981,
       "coverage-report.md": 2113,
-      "quality-audit-report.md": 4312,
-      "publish-guard-report.md": 1489,
-      "published-recheck-report.md": 26737,
-      "source-report.md": 8106,
-      "check-report.md": 8106,
+      "quality-audit-report.md": 4364,
+      "publish-guard-report.md": 1536,
+      "published-recheck-report.md": 30525,
+      "source-report.md": 8218,
+      "check-report.md": 8218,
       "curated-report.md": 2064,
-      "sources_status.csv": 4265,
-      "tv-coverage.m3u": 57845,
-      "tv-review-report.json": 633,
-      "tv-review-report.md": 695
+      "sources_status.csv": 4385,
+      "tv-coverage.m3u": 60195,
+      "tv-review-report.json": 1117,
+      "tv-review-report.md": 982
     },
     "txt_alias_same_hash": true,
     "family_txt_alias_same_hash": true,
     "txt_alias_hashes": {
-      "live-curated.txt": "aebfd9ffedbf012ab7112c9319ad989a7bb76baf24a2d034850b030ae5ce34dc",
-      "live.txt": "aebfd9ffedbf012ab7112c9319ad989a7bb76baf24a2d034850b030ae5ce34dc",
-      "live-verified.txt": "aebfd9ffedbf012ab7112c9319ad989a7bb76baf24a2d034850b030ae5ce34dc"
+      "live-curated.txt": "f63e843e0af098312d01d75d212b88c8d7a3580e92d98920f9bdf829be3194a0",
+      "live.txt": "f63e843e0af098312d01d75d212b88c8d7a3580e92d98920f9bdf829be3194a0",
+      "live-verified.txt": "f63e843e0af098312d01d75d212b88c8d7a3580e92d98920f9bdf829be3194a0"
     },
     "family_txt_alias_hashes": {
-      "ku9-family.txt": "168a6ed96c286742d3d276e890cf87bb836a4f29d43529a02b4b7abe4998ea76",
-      "live-family.txt": "168a6ed96c286742d3d276e890cf87bb836a4f29d43529a02b4b7abe4998ea76"
+      "ku9-family.txt": "ccf3b2ab20d5b160ba0d8636a44c66412fd477726790f73698f4d9b5e070ee17",
+      "live-family.txt": "ccf3b2ab20d5b160ba0d8636a44c66412fd477726790f73698f4d9b5e070ee17"
     },
-    "working_tree_payload_bytes": 375952,
-    "unique_payload_blob_bytes": 291882,
-    "duplicate_txt_worktree_bytes": 50966,
+    "working_tree_payload_bytes": 393733,
+    "unique_payload_blob_bytes": 306278,
+    "duplicate_txt_worktree_bytes": 53148,
     "max_unique_payload_blob_bytes": 2500000,
     "forbidden_tracked_artifacts": [],
     "failures": [],
