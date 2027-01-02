@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_utc": "2027-01-01T16:43:26Z",
+  "generated_utc": "2027-01-02T01:14:22Z",
   "subscription": "ku9-live.txt",
   "verified_subscription": "live-curated.txt",
-  "channel_count": 301,
-  "line_count": 379,
-  "verified_lines": 378,
-  "verified_channels": 300,
+  "channel_count": 294,
+  "line_count": 376,
+  "verified_lines": 375,
+  "verified_channels": 293,
   "review_lines": 1,
   "review_channels": 1,
   "missing_required_channels": [],
@@ -19,13 +19,13 @@
       "name": "CCTV-4K",
       "url": "http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8",
       "source": "zbds_iptv4_txt",
-      "checked_at": "2027-01-01T16:42:29.544937+00:00",
+      "checked_at": "2027-01-02T01:13:25.532836+00:00",
       "check_ok": false,
       "check_detail": "segment bad 200 application/octet-stream; charset=utf-8 bytes=131072 checked=1 expansions=2 unknown/mpeg-ts: TS packets found but PAT/PMT video track not observed",
       "status": "pending_tv_review"
     }
   ],
   "excluded_candidate_rows": {
-    "ambiguous_url_identity": 33
+    "ambiguous_url_identity": 36
   }
 }

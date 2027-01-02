@@ -2,9 +2,9 @@
 
 This report is generated immediately after curation and before the final published URL recheck. See `final-publish-report.md` for the TV-facing result after recheck.
 
-Pre-recheck candidate lines: 465
-Published channel names: 362
-Stability history URLs loaded: 618
+Pre-recheck candidate lines: 475
+Published channel names: 366
+Stability history URLs loaded: 627
 Home priority URLs loaded: ok=0, failed=0, enabled=False
 
 ## Quality filters and limits
@@ -16,71 +16,71 @@ Home priority URLs loaded: ok=0, failed=0, enabled=False
 
 ### Drop counts
 
-- ambiguous_url_identity: 33
+- ambiguous_url_identity: 36
 
 ### Group limit trims
 
 - none
 
 ## Groups
-- 央视频道: 47
-- 卫视频道: 62
-- 地方频道: 226
-- 影视剧场: 67
-- 少儿动漫: 4
-- 体育纪实: 19
-- 音乐综艺: 17
+- 央视频道: 52
+- 卫视频道: 68
+- 地方频道: 222
+- 影视剧场: 68
+- 少儿动漫: 5
+- 体育纪实: 18
+- 音乐综艺: 18
 - 生活休闲: 4
-- 综合娱乐: 19
+- 综合娱乐: 20
 
 ## Final published lines by source
 
 | Source | Lines |
 |---|---:|
-| zbds_iptv4_txt | 294 |
-| shangyan_gitv_m3u | 133 |
-| oktv_comprehensive_php | 22 |
+| zbds_iptv4_txt | 299 |
+| shangyan_gitv_m3u | 131 |
+| oktv_comprehensive_php | 29 |
 | iptv_org_cn | 10 |
 | free_tv_world | 6 |
 
 ## Top sources per group
 
 ### 央视频道
+- oktv_comprehensive_php: 17
 - shangyan_gitv_m3u: 17
-- oktv_comprehensive_php: 12
 - iptv_org_cn: 10
 - free_tv_world: 6
 - zbds_iptv4_txt: 2
 
 ### 卫视频道
 - shangyan_gitv_m3u: 38
-- zbds_iptv4_txt: 14
-- oktv_comprehensive_php: 10
+- zbds_iptv4_txt: 18
+- oktv_comprehensive_php: 12
 
 ### 地方频道
-- zbds_iptv4_txt: 169
-- shangyan_gitv_m3u: 57
+- zbds_iptv4_txt: 167
+- shangyan_gitv_m3u: 55
 
 ### 影视剧场
-- zbds_iptv4_txt: 65
+- zbds_iptv4_txt: 66
 - shangyan_gitv_m3u: 2
 
 ### 少儿动漫
 - shangyan_gitv_m3u: 3
-- zbds_iptv4_txt: 1
+- zbds_iptv4_txt: 2
 
 ### 体育纪实
-- zbds_iptv4_txt: 19
+- zbds_iptv4_txt: 18
 
 ### 音乐综艺
-- zbds_iptv4_txt: 17
+- zbds_iptv4_txt: 18
 
 ### 生活休闲
 - shangyan_gitv_m3u: 4
 
 ### 综合娱乐
 - shangyan_gitv_m3u: 12
-- zbds_iptv4_txt: 7
+- zbds_iptv4_txt: 8
 
 
 ## Rules
